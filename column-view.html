@@ -3,154 +3,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>칼럼 상세 보기 - 안준석 한의원</title>
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <title>건강칼럼 | 안준석한의원</title>
+    <meta name="description" content="안준석한의원 건강칼럼">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232c2c2c'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23B69A7B' font-family='serif'%3E%E5%AE%89%3C/text%3E%3C/svg%3E">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="안준석한의원">
+    <meta property="og:title" content="건강칼럼 | 안준석한의원">
+    <meta property="og:description" content="안준석한의원 건강칼럼">
+    <meta property="og:image" content="https://ahnclinic-web.pages.dev/images/main/main_visual_01.jpg">
+    <link rel="canonical" href="https://ahnclinic-web.pages.dev/column.html">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
-    
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: { gold: '#B69A7B', dark: '#333333', graytext: '#666666', ivory: '#F9F7F3', lightBorder: '#EFEFEF' }
-                    },
-                    fontFamily: { sans: ['"Noto Sans KR"', 'sans-serif'], serif: ['"Nanum Myeongjo"', 'serif'] }
-                }
-            }
-        }
-    </script>
-
-    <style>
-        body { font-family: 'Noto Sans KR', sans-serif; background-color: #ffffff; color: #333; }
-        .font-serif { font-family: 'Nanum Myeongjo', serif; }
-        .mega-menu-panel { transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s; }
-        .sub-link { transition: all 0.2s ease; }
-        .sub-link:hover { color: #B69A7B; font-weight: 500; transform: translateY(-2px); }
-        
-        /* 에디터(Quill)에서 작성한 본문 디자인 예쁘게 나오도록 기본 설정 */
-        .post-content h2 { font-size: 1.5rem; font-weight: bold; margin-top: 2rem; margin-bottom: 1rem; color: #333; }
-        .post-content h3 { font-size: 1.25rem; font-weight: bold; margin-top: 1.5rem; margin-bottom: 0.75rem; color: #444; }
-        .post-content p { font-size: 1.05rem; line-height: 1.8; margin-bottom: 1rem; color: #555; }
-        .post-content img { max-width: 100%; border-radius: 0.5rem; margin: 2rem auto; display: block; }
-        .post-content ul { list-style-type: disc; padding-left: 1.5rem; margin-bottom: 1rem; }
-        .post-content ol { list-style-type: decimal; padding-left: 1.5rem; margin-bottom: 1rem; }
-        .post-content blockquote { border-left: 4px solid #B69A7B; padding-left: 1rem; color: #666; font-style: italic; background-color: #f9f9f9; padding: 1rem; margin-bottom: 1rem; }
-    </style>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/site.css">
 </head>
-<body class="antialiased selection:bg-brand-gold selection:text-white">
-
-    <!-- HEADER (column.html과 동일) -->
-    <div id="header-wrapper" class="fixed top-0 left-0 w-full z-50 group bg-white border-b border-brand-lightBorder shadow-sm">
-        <header class="relative z-20 h-24 flex items-center justify-between px-6 xl:px-12 max-w-screen-2xl mx-auto">
-            <a href="index.html" class="flex items-center gap-3 shrink-0 cursor-pointer">
-                <img src="images/logo_ansclinic.png" alt="안준석한의원 Ahn Junseok Oriental Medicine Clinic" width="254" height="56" style="height:48px;width:auto;max-width:60vw;display:block">
-            </a>
-            
-            <nav class="hidden lg:block w-[880px] xl:w-[1050px] mx-auto absolute left-1/2 -translate-x-1/2 h-full">
-                <ul class="grid grid-cols-8 h-full text-center">
-                    <li class="h-full flex items-center justify-center"><a href="2.html" class="text-brand-dark hover:text-brand-gold text-[15px] font-medium w-full h-full flex items-center justify-center transition-colors">한의원 소개</a></li>
-                    <li class="h-full flex items-center justify-center"><a href="3.html" class="text-brand-dark hover:text-brand-gold text-[15px] font-medium w-full h-full flex items-center justify-center transition-colors">목·허리 디스크</a></li>
-                    <li class="h-full flex items-center justify-center"><a href="4.html" class="text-brand-dark hover:text-brand-gold text-[15px] font-medium w-full h-full flex items-center justify-center transition-colors">이명/난청</a></li>
-                    <li class="h-full flex items-center justify-center"><a href="5.html" class="text-brand-dark hover:text-brand-gold text-[15px] font-medium w-full h-full flex items-center justify-center transition-colors">여성/다이어트</a></li>
-                    <li class="h-full flex items-center justify-center"><a href="6.html" class="text-brand-dark hover:text-brand-gold text-[15px] font-medium w-full h-full flex items-center justify-center transition-colors word-keep">교통사고후유증</a></li>
-                    <li class="h-full flex items-center justify-center"><a href="7.html" class="text-brand-dark hover:text-brand-gold text-[15px] font-medium w-full h-full flex items-center justify-center transition-colors">맞춤한약</a></li>
-                    <li class="h-full flex items-center justify-center"><a href="notice.html" class="text-brand-dark hover:text-brand-gold text-[15px] font-medium w-full h-full flex items-center justify-center transition-colors">공지사항</a></li>
-                    <li class="h-full flex items-center justify-center"><a href="column.html" class="text-brand-gold text-[15px] font-bold w-full h-full flex items-center justify-center transition-colors border-b-2 border-brand-gold">칼럼</a></li>
-                </ul>
-            </nav>
-            <a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener" class="hidden lg:inline-flex items-center bg-brand-dark text-white text-sm font-semibold px-6 py-3 rounded-full hover:bg-brand-gold transition-colors shrink-0">예약하기</a>
-        </header>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header id="hd">
+    <div class="hd-in">
+        <a href="index.html" class="hd-logo"><img src="images/logo_ansclinic.png" alt="안준석한의원" width="254" height="56"></a>
+        <nav class="gnb" aria-label="주 메뉴">
+            <a href="2.html">한의원 소개</a>
+            <a href="index.html#treat">진료안내</a>
+            <a href="2.html#section-doctor">의료진</a>
+            <a href="column.html">건강칼럼</a>
+            <a href="index.html#visit">오시는 길</a>
+        </nav>
+        <a class="hd-cta" href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener">진료 예약</a>
+        <button class="hd-menu" type="button" aria-label="전체 메뉴 열기" aria-expanded="false"><span></span><span></span></button>
     </div>
-
-    <!-- 메인 본문 영역 -->
-    <main class="pt-32 pb-24 min-h-[70vh]">
-        <article class="max-w-4xl mx-auto px-6">
-            <!-- 로딩 표시 -->
-            <div id="loading-indicator" class="text-center py-20 text-gray-400">
-                <i class="fa-solid fa-spinner fa-spin mr-2 text-2xl"></i><br><br>글을 불러오는 중입니다...
-            </div>
-
-            <!-- 진짜 데이터가 들어갈 공간 (초기에는 숨김) -->
-            <div id="post-content-container" class="hidden">
-                <header class="text-center mb-12 border-b border-gray-200 pb-8">
-                    <span id="post-category" class="text-sm text-brand-gold font-bold uppercase tracking-widest mb-4 block">CATEGORY</span>
-                    <h1 id="post-title" class="text-3xl md:text-4xl font-serif font-bold text-brand-dark mb-6 leading-tight">칼럼 제목이 들어갑니다</h1>
-                    <div class="text-sm text-gray-400 flex items-center justify-center gap-4">
-                        <span>안준석 한의원</span>
-                        <span class="w-1 h-1 rounded-full bg-gray-300"></span>
-                        <span id="post-date">2026.00.00</span>
-                    </div>
-                </header>
-
-                <div id="post-body" class="post-content mb-16">
-                    <!-- 본문 내용이 여기에 들어갑니다 -->
-                </div>
-
-                <div class="text-center pt-8 border-t border-gray-200">
-                    <a href="column.html" class="inline-flex items-center justify-center px-8 py-3 bg-brand-ivory hover:bg-brand-gold hover:text-white text-brand-dark font-medium rounded-full transition-colors border border-gray-200 hover:border-brand-gold">
-                        목록으로 돌아가기
-                    </a>
-                </div>
-            </div>
-        </article>
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="bg-brand-dark text-gray-400 py-16 border-t border-gray-800">
-        <div class="max-w-7xl mx-auto px-6 text-center text-sm">
-            <p>&copy; 2026 Ahn Junseok Oriental Clinic. All rights reserved.</p>
+    <div class="allmenu">
+        <div class="allmenu-in">
+            <div><h3>한의원 소개</h3><a href="2.html#section-greeting">인사말</a><a href="2.html#section-doctor">의료진 소개</a><a href="2.html#section-price">치료 금액</a><a href="2.html#section-location">오시는 길</a></div>
+            <div><h3>진료안내</h3><a href="3.html">목·허리 디스크</a><a href="4.html">이명/난청</a><a href="5.html">여성질환/다이어트</a><a href="6.html">교통사고후유증</a><a href="7.html">맞춤한약</a></div>
+            <div><h3>소식</h3><a href="column.html">건강칼럼</a><a href="notice.html">공지사항</a><a href="https://blog.naver.com/odoc" target="_blank" rel="noopener">네이버 블로그</a></div>
         </div>
-    </footer>
+    </div>
+</header>
 
-    <!-- 서버에서 데이터 불러오기 스크립트 -->
-    <script>
-        document.addEventListener('DOMContentLoaded', async () => {
-            // 주소창에서 id 번호 알아내기 (예: column-view.html?id=3)
-            const urlParams = new URLSearchParams(window.location.search);
-            const postId = urlParams.get('id');
+<main id="main">
+    <article class="article">
+        <nav class="crumb" aria-label="현재 위치"><a href="column.html">건강칼럼</a><span>›</span><a id="crumb-cat" href="column.html">전체</a></nav>
+        <h1 class="serif" id="post-title">글을 불러오는 중입니다</h1>
+        <div class="meta"><span class="cat" id="post-cat"></span><i></i><span id="post-date"></span><i></i><span>안준석 한의원</span></div>
+        <div class="post-content" id="post-body"></div>
+        <div id="post-after" hidden>
+            <p class="post-note">이 글은 일반적인 건강 정보이며, 개인의 증상과 체질에 따라 진단과 치료는 달라질 수 있습니다. 정확한 상태는 내원하셔서 진찰을 받아 보시기 바랍니다.</p>
+            <div class="post-cta">
+                <div><h3>증상이 비슷하다면, 진찰부터 받아 보세요</h3><p>평일 09:30–20:00 · 토·일·공휴일 09:30–16:00 · 365일 진료</p></div>
+                <div class="btns"><a class="btn-dark" href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener">네이버 예약하기</a><a class="btn-line" href="tel:02-2069-2500">02-2069-2500</a></div>
+            </div>
+            <nav class="post-nav" id="post-nav" aria-label="이전·다음 글"></nav>
+            <div class="back-list"><a class="link" href="column.html">목록으로 <span aria-hidden="true">→</span></a></div>
+        </div>
+    </article>
+    <section class="related" id="related" hidden>
+        <h2>함께 읽으면 좋은 글</h2>
+        <div class="col-grid" id="related-grid"></div>
+    </section>
+</main>
 
-            if (!postId) {
-                alert('잘못된 접근입니다.');
-                window.location.href = 'column.html';
-                return;
-            }
+<footer id="ft">
+    <div class="ft-in">
+        <img src="images/logo_ansclinic_white.png" alt="안준석한의원" width="254" height="56" class="ft-logo">
+        <div class="ft-info">
+            <p>주소 서울특별시 영등포구 당산로 83 한화포레나당산 108호 <i>|</i> 전화 <a href="tel:02-2069-2500">02-2069-2500</a></p>
+            <p>대표 안준석 <i>|</i> 사업자등록번호 775-96-01784</p>
+        </div>
+        <nav class="ft-link"><a href="2.html#section-price">치료 금액</a><a href="7.html">공진단</a><a href="notice.html">공지사항</a></nav>
+        <p class="copy">© 2026 Ahn Junseok Oriental Medical Clinic</p>
+    </div>
+</footer>
 
-            try {
-                // 해당 ID의 글만 서버에서 쏙 빼오기
-                const response = await fetch(`/api/posts?id=${postId}`);
-                const post = await response.json();
-
-                if (!post || post.error || post.is_published === 0) {
-                    alert('존재하지 않거나 비공개된 글입니다.');
-                    window.location.href = 'column.html';
-                    return;
-                }
-
-                // 카테고리 이름 변환
-                const categoryMap = { 'spine': '척추·관절 질환', 'tinnitus': '이명·난청', 'diet': '여성·다이어트', 'traffic': '교통사고 후유증' };
-                const catName = categoryMap[post.category] || '건강 칼럼';
-                const date = new Date(post.created_at).toLocaleDateString('ko-KR', { year: 'numeric', month: '2-digit', day: '2-digit' }).replace(/\.\s/g, '.').replace(/\.$/, '');
-
-                // 화면에 진짜 데이터 씌우기
-                document.getElementById('post-category').textContent = catName;
-                document.getElementById('post-title').textContent = post.title;
-                document.getElementById('post-date').textContent = date;
-                document.getElementById('post-body').innerHTML = post.content; // 에디터로 쓴 굵기, 사진, 색상 그대로 들어감
-
-                // 로딩 화면 숨기고 진짜 화면 보여주기
-                document.getElementById('loading-indicator').classList.add('hidden');
-                document.getElementById('post-content-container').classList.remove('hidden');
-
-            } catch (error) {
-                alert('글을 불러오는데 실패했습니다.');
-                window.location.href = 'column.html';
-            }
-        });
-    </script>
+<nav class="mbar" aria-label="빠른 메뉴">
+    <a href="tel:02-2069-2500">전화 문의</a>
+    <a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener" class="on">네이버 예약</a>
+    <a href="index.html#visit">오시는 길</a>
+</nav>
+<script src="assets/site.js"></script>
+<script>
+(async function(){
+    var id=new URLSearchParams(location.search).get('id');
+    var $=function(x){return document.getElementById(x)};
+    function fail(msg){$('post-title').textContent=msg;$('post-body').innerHTML='<p class="state"><a href="column.html">건강칼럼 목록으로 돌아가기</a></p>';document.title='건강칼럼 | 안준석한의원'}
+    if(!id){fail('글을 찾을 수 없습니다.');return}
+    try{
+        var post=await (await fetch('/api/posts?id='+encodeURIComponent(id))).json();
+        if(!post||post.error||post.is_published!==1){fail('존재하지 않거나 공개되지 않은 글입니다.');return}
+        var catName=CAT[post.category]||'건강칼럼';
+        $('post-title').textContent=post.title;
+        $('post-cat').textContent=catName;
+        $('post-date').textContent=fmtDate(post.created_at);
+        $('crumb-cat').textContent=catName;$('crumb-cat').href='column.html'+(CAT[post.category]?'?cat='+post.category:'');
+        $('post-body').innerHTML=post.content||'';
+        $('post-body').querySelectorAll('img').forEach(function(im,i){im.loading=i?'lazy':'eager';if(!im.alt)im.alt=''});
+        $('post-after').hidden=false;
+        document.title=post.title+' | 안준석한의원 건강칼럼';
+        var plain=($('post-body').textContent||'').replace(/\s+/g,' ').trim().slice(0,150);
+        var md=document.querySelector('meta[name="description"]');if(md)md.content=plain;
+        var cn=document.querySelector('link[rel="canonical"]');if(cn)cn.href='https://ahnclinic-web.pages.dev/column-view.html?id='+encodeURIComponent(post.id);
+        // 이전·다음 글, 관련 글
+        var list=await loadPostList(),i=list.findIndex(function(p){return String(p.id)===String(post.id)});
+        var newer=i>0?list[i-1]:null,older=i>=0&&i<list.length-1?list[i+1]:null;
+        $('post-nav').innerHTML=(older?'<a href="column-view.html?id='+older.id+'"><small>이전 글</small><b>'+esc(older.title)+'</b></a>':'<span></span>')+(newer?'<a href="column-view.html?id='+newer.id+'"><small>다음 글</small><b>'+esc(newer.title)+'</b></a>':'<span></span>');
+        var rel=list.filter(function(p){return p.category===post.category&&String(p.id)!==String(post.id)}).slice(0,3);
+        if(rel.length<3)rel=rel.concat(list.filter(function(p){return p.category!==post.category&&String(p.id)!==String(post.id)}).slice(0,3-rel.length));
+        if(rel.length){$('related-grid').innerHTML=rel.map(function(p){return '<a class="col-card reveal" href="column-view.html?id='+encodeURIComponent(p.id)+'"><div class="thumb"><img src="'+esc(p.thumb)+'" alt="" loading="lazy"></div><div class="meta"><span class="cat">'+esc(CAT[p.category]||'건강칼럼')+'</span><i></i><span>'+fmtDate(p.created_at)+'</span></div><h3>'+esc(p.title)+'</h3></a>'}).join('');$('related').hidden=false;siteReveal()}
+    }catch(e){console.error(e);fail('글을 불러오지 못했습니다.')}
+})();
+</script>
 </body>
 </html>

@@ -733,15 +733,17 @@ async function loadLatestColumns(){
     var grid=document.getElementById('latest-columns-grid');
     function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
     try{
-        var posts=await (await fetch('/api/posts')).json();
-        var list=posts.filter(function(p){return p.is_published===1}).slice(0,3);
+        var list=null;
+        try{var r=await fetch('/api/posts?summary=1');if(r.ok){var j=await r.json();if(Array.isArray(j)&&(!j.length||!('content' in j[0])))list=j.slice(0,3).map(function(p){p.thumb='/api/thumb?id='+encodeURIComponent(p.id);return p})}}catch(e){}
+        if(!list){
+            var posts=await (await fetch('/api/posts')).json();
+            list=posts.filter(function(p){return p.is_published===1}).slice(0,3).map(function(p){var t=document.createElement('div');t.innerHTML=p.content||'';var img=t.querySelector('img');return {id:p.id,title:p.title,created_at:p.created_at,thumb:img?img.src:'images/main/main_img_01.jpg'}});
+        }
         if(!list.length){grid.innerHTML='<p class="empty">등록된 칼럼이 없습니다.</p>';return;}
         grid.innerHTML=list.map(function(post){
-            var t=document.createElement('div');t.innerHTML=post.content||'';
-            var img=t.querySelector('img'),imgUrl=img?img.src:'images/main/main_img_01.jpg';
-            var d=post.created_at?new Date(post.created_at):new Date();
+            var d=post.created_at?new Date(String(post.created_at).replace(' ','T')):new Date();
             var date=d.getFullYear()+'. '+String(d.getMonth()+1).padStart(2,'0')+'. '+String(d.getDate()).padStart(2,'0');
-            return '<a href="column-view.html?id='+encodeURIComponent(post.id)+'" class="column-card"><div class="column-img"><img src="'+esc(imgUrl)+'" alt="" loading="lazy"></div><span class="date">'+date+'</span><h3>'+esc(post.title)+'</h3></a>';
+            return '<a href="column-view.html?id='+encodeURIComponent(post.id)+'" class="column-card"><div class="column-img"><img src="'+esc(post.thumb)+'" alt="" loading="lazy"></div><span class="date">'+date+'</span><h3>'+esc(post.title)+'</h3></a>';
         }).join('');
     }catch(e){
         console.error('칼럼 로드 실패:',e);
