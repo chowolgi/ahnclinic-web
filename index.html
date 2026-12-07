@@ -17,227 +17,9 @@
     <meta name='keywords' content='영등포한의원,안준석한의원,영등포 한의원,허리 목 디스크,이명,난청,여성질환,다이어트,교통사고후유증,맞춤한약,영등포 한의원 추천,교통사고 한의원,한의원,허리목디스크이명난청다이어트' />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="preload" as="image" href="images/main/main_visual_01.jpg">
-    <style>
-        :root{--txt:#3c3c3c;--gold:#B69A7B;--gold2:#c59a5b;--line:#e5e5e5;--bg:#f2f2f2}
-        *{margin:0;padding:0;box-sizing:border-box}
-        html{scroll-behavior:smooth}
-        body{font-family:'SUIT','Noto Sans KR',-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;color:var(--txt);letter-spacing:-0.035em;word-break:keep-all;background:#fff;-webkit-font-smoothing:antialiased}
-        body.noscroll{overflow:hidden}
-        a{color:inherit;text-decoration:none}
-        ul{list-style:none}
-        img{max-width:100%;display:block}
-        button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
-        .serif{font-family:'Noto Serif KR',serif;font-weight:500}
-        .skip{position:absolute;left:-9999px;top:0;z-index:2000;background:#000;color:#fff;padding:10px 16px}
-        .skip:focus{left:0}
-        .inner{max-width:1400px;margin:0 auto;padding:0 40px}
-
-        /* 헤더 */
-        #hd{position:fixed;top:0;left:0;width:100%;z-index:1000;transition:background .3s,box-shadow .3s}
-        .hd-in{max-width:1720px;margin:0 auto;height:96px;padding:0 40px;display:flex;align-items:center;justify-content:space-between;gap:30px}
-        .hd-logo{flex-shrink:0;display:block;position:relative}
-        .hd-logo img{height:48px;width:auto}
-        .hd-logo .logo-b{position:absolute;left:0;top:0;opacity:0}
-        .gnb ul{display:flex;gap:44px}
-        .gnb li{position:relative}
-        .gnb li>a{display:block;font-size:18px;font-weight:500;color:#fff;line-height:96px;transition:color .2s}
-        .gnb li>a:hover{color:var(--gold)}
-        .gnb .sub{position:absolute;top:84px;left:50%;transform:translate(-50%,8px);min-width:150px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 0;box-shadow:0 10px 25px rgba(0,0,0,.08);opacity:0;visibility:hidden;transition:all .25s}
-        .gnb li:hover .sub,.gnb li:focus-within .sub{opacity:1;visibility:visible;transform:translate(-50%,0)}
-        .gnb .sub a{display:block;padding:10px 20px;font-size:15px;color:#555;text-align:center;white-space:nowrap}
-        .gnb .sub a:hover{background:#faf8f3;color:var(--gold)}
-        .hd-menu{width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,.28);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0}
-        .hd-menu span{display:block;width:18px;height:2px;background:#fff;transition:all .3s}
-        #hd.fixed{background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.06)}
-        #hd.fixed .logo-w{opacity:0}
-        #hd.fixed .logo-b{opacity:1}
-        #hd.fixed .gnb li>a{color:var(--txt)}
-        #hd.fixed .gnb li>a:hover{color:var(--gold)}
-        #hd.fixed .hd-menu{background:#999}
-        #hd.open .hd-menu span:nth-child(1){transform:translateY(6px) rotate(45deg)}
-        #hd.open .hd-menu span:nth-child(2){opacity:0}
-        #hd.open .hd-menu span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-        .allmenu{display:none;position:absolute;top:96px;left:0;width:100%;background:#fff;border-top:1px solid var(--line);box-shadow:0 16px 30px rgba(0,0,0,.08);max-height:calc(100vh - 96px);overflow-y:auto}
-        #hd.open .allmenu{display:block}
-        .allmenu-in{max-width:1400px;margin:0 auto;padding:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
-        .allmenu h3{font-size:18px;font-weight:700;padding-bottom:12px;margin-bottom:10px;border-bottom:2px solid var(--txt)}
-        .allmenu a{display:block;padding:8px 0;color:#666;font-size:15px}
-        .allmenu a:hover{color:var(--gold)}
-
-        /* 메인 비주얼 */
-        .visual::after{content:"";position:absolute;left:0;right:0;top:0;height:200px;background:linear-gradient(180deg,rgba(0,0,0,.42),rgba(0,0,0,0));z-index:2;pointer-events:none}
-        .visual{position:relative;height:800px;max-height:100vh;min-height:560px;overflow:hidden;background:#ddd}
-        .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1s ease,transform 6s ease;transform:scale(1.04)}
-        .slide.on{opacity:1;transform:scale(1)}
-        .slide::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.18) 45%,rgba(0,0,0,0) 70%)}
-        .slide .txtW{position:absolute;left:0;right:0;top:34%;max-width:1400px;margin:0 auto;padding:0 40px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.25)}
-        .slide .ti{font-size:56px;font-weight:500;line-height:1.5}
-        .slide .ti strong{font-weight:800}
-        .slide .hanja{font-family:'Noto Serif KR',serif;font-weight:400;font-size:.62em;margin-left:6px;opacity:.95}
-        .slide .sub{font-size:32px;font-weight:500;margin-top:6px}
-        .slide.on .txtW{animation:up .9s ease both}
-        @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-        .pager{position:absolute;left:0;right:0;top:calc(34% + 175px);max-width:1400px;margin:0 auto;padding:0 40px;display:flex;align-items:center;gap:14px;color:#fff;font-size:15px;font-weight:600;z-index:5}
-        .pager button{font-size:26px;line-height:1;width:24px;height:30px;color:#fff;opacity:.85}
-        .pager button:hover{opacity:1}
-        .pager .bar{width:110px;height:2px;background:rgba(255,255,255,.35);position:relative;overflow:hidden}
-        .pager .bar i{position:absolute;left:0;top:0;height:100%;width:100%;background:#fff;transform-origin:left;animation:prog 5s linear}
-        @keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-        .pager .tot{opacity:.7}
-
-        /* 주요 진료과목 */
-        .clinic-wrap{position:relative;z-index:10;margin-top:-100px;padding:0 40px}
-        .clinic{max-width:1400px;margin:0 auto;background:var(--bg);border-radius:160px;box-shadow:-4px -4px 20px rgba(60,60,60,.1);display:flex;align-items:center;padding:45px 80px;gap:40px}
-        .clinic>.ti{font-size:28px;line-height:1.5;text-align:center;flex-shrink:0;width:110px}
-        .clinic ul{flex:1;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
-        .clinic li a{display:flex;flex-direction:column;align-items:center;gap:14px;transition:transform .25s}
-        .clinic li a:hover{transform:translateY(-6px)}
-        .clinic li img{width:84px;height:84px}
-        .clinic li p{font-size:18px;font-weight:500;text-align:center}
-
-        /* 소개 */
-        .about{padding:140px 0 130px;position:relative;overflow:hidden}
-        .about .inner{display:flex;align-items:center;gap:100px;position:relative}
-        .about .imgW{flex:0 0 680px;max-width:50%;border-radius:4px;overflow:hidden}
-        .about .tag{font-size:28px;margin-bottom:20px}
-        .about .ti{font-size:56px;font-weight:800;line-height:1.4;margin-bottom:36px;letter-spacing:-0.04em}
-        .about .desc{font-size:18px;line-height:1.8;color:#666}
-        .about .badge{position:absolute;right:40px;top:-90px;width:170px;height:170px;animation:spin 24s linear infinite;fill:#c9c9c9;font-size:13.2px;letter-spacing:2.6px;font-family:'Noto Serif KR',serif}
-        @keyframes spin{to{transform:rotate(360deg)}}
-
-        /* 건강칼럼 */
-        .column-section{padding:20px 40px 120px}
-        .sec-head{text-align:center;margin-bottom:50px}
-        .sec-head .ico{display:block;font-size:34px;color:#555;margin-bottom:8px}
-        .sec-head h2{font-size:28px;margin-bottom:14px}
-        .sec-head p{font-size:16px;color:#777}
-        .column-grid{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
-        .column-card{display:block;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:box-shadow .3s,transform .3s}
-        .column-card:hover{box-shadow:0 12px 30px rgba(0,0,0,.08);transform:translateY(-4px)}
-        .column-img{aspect-ratio:16/9;background-size:cover;background-position:center;background-color:#f3f3f3}
-        .column-info{padding:26px 28px 24px}
-        .column-info h3{font-size:19px;font-weight:700;line-height:1.45;margin-bottom:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-        .column-info p{font-size:15px;line-height:1.65;color:#777;height:3.3em;overflow:hidden;margin-bottom:14px}
-        .column-info .date{font-size:13px;color:#aaa}
-        .empty{grid-column:1/-1;text-align:center;color:#999;padding:40px 0}
-        .empty a{text-decoration:underline}
-        .more{text-align:center;margin-top:50px}
-        .more a{display:inline-block;padding:16px 44px;border:1px solid var(--txt);border-radius:12px;font-size:16px;color:#777;transition:all .2s}
-        .more a b{color:var(--txt)}
-        .more a:hover{background:var(--txt);color:#fff}
-        .more a:hover b{color:#fff}
-
-        /* 진료시간 */
-        .info{background:var(--bg);padding:70px 0}
-        .info .inner{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;flex-wrap:wrap}
-        .info h3{font-size:24px;margin-bottom:22px}
-        .info h3 em{font-style:normal;color:#4a6fa5}
-        .info dl{display:grid;grid-template-columns:auto 1fr;gap:12px 30px;font-size:16px}
-        .info dt{color:#777}
-        .info dd{font-weight:600}
-        .info .num{display:block;font-size:40px;font-weight:800;margin-bottom:18px;letter-spacing:-0.02em}
-        .info .tel p{font-size:15px;line-height:1.7;color:#666}
-        .info .btns{display:flex;flex-direction:column;gap:10px;align-self:center}
-        .info .btns a{display:block;width:260px;padding:16px;border-radius:12px;border:1px solid var(--txt);background:#fff;text-align:center;font-size:16px;color:#777;transition:all .2s}
-        .info .btns a b{color:var(--txt)}
-        .info .btns .b-blog{border-color:#03c75a}
-        .info .btns .b-blog b{color:#03c75a}
-        .info .btns a:hover{background:var(--txt);color:#fff}
-        .info .btns a:hover b{color:#fff}
-        .info .btns .b-blog:hover{background:#03c75a;border-color:#03c75a}
-
-        /* 하단 */
-        #ft{background:#333;color:#aaa;padding:50px 0 60px;font-size:14px}
-        #ft .inner{display:flex;align-items:flex-start;gap:40px}
-        .ft-logo{width:150px;height:auto;flex-shrink:0;opacity:.85}
-        .ft-info{flex:1}
-        .ft-info p{line-height:1.9}
-        .ft-info span{margin-right:24px;display:inline-block}
-        .ft-info a{color:#ddd}
-        .ft-info .copy{margin-top:14px;color:#777}
-        .ft-link{display:flex;gap:22px}
-        .ft-link a:hover{color:#fff}
-
-        /* 빠른 메뉴 */
-        .quick{position:fixed;right:30px;top:50%;transform:translateY(-50%);z-index:900;background:#fff;border-radius:40px;box-shadow:0 6px 24px rgba(0,0,0,.12);padding:18px 10px;display:flex;flex-direction:column;align-items:center;gap:16px}
-        .quick a{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;line-height:1.3;text-align:center;color:#555;width:56px}
-        .quick a i{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:15px;color:#333;transition:all .2s}
-        .quick a:hover i{background:var(--gold);border-color:var(--gold);color:#fff}
-        .quick .q-tel{display:none}
-        .q-top{width:40px;height:40px;border-radius:50%;background:#999;color:#fff;font-size:20px;line-height:1;padding-top:8px}
-
-        /* 위키 영역 여백 */
-        .wiki-wrap{padding:40px 24px 70px;background:#fff}
-
-        @media(max-width:1400px){
-            .gnb ul{gap:28px}
-            .gnb li>a{font-size:16px}
-            .clinic{padding:40px 50px}
-            .about .inner{gap:60px}
-            .about .ti{font-size:44px}
-            .quick{display:none}
-        }
-        @media(max-width:1100px){
-            .gnb{display:none}
-            .allmenu-in{grid-template-columns:repeat(2,1fr)}
-            .clinic{border-radius:40px;flex-direction:column;padding:36px 30px;gap:24px}
-            .clinic>.ti br{display:none}
-            .clinic>.ti{width:auto}
-            .about .inner{flex-direction:column;gap:40px}
-            .about .imgW{flex:none;max-width:100%}
-            .about .badge{display:none}
-            .column-grid{grid-template-columns:repeat(2,1fr)}
-            .quick{display:flex;top:auto;bottom:0;right:0;left:0;transform:none;flex-direction:row;justify-content:space-around;padding:8px 6px calc(8px + env(safe-area-inset-bottom));gap:0;border-radius:16px 16px 0 0;box-shadow:0 -4px 16px rgba(0,0,0,.08)}
-            .quick a{width:auto;flex:1;font-size:11px;gap:3px}
-            .quick a span br{display:none}
-            .quick a i{width:auto;height:22px;border:0;font-size:16px}
-            .quick a:hover i{background:none;color:var(--gold)}
-            body{padding-bottom:64px}
-            .quick .q-tel{display:flex}
-            .q-top{display:none}
-        }
-        @media(max-width:768px){
-            .inner,.hd-in{padding:0 20px}
-            .hd-in{height:70px}
-            .hd-logo img{height:38px}
-            .allmenu{top:70px;max-height:calc(100vh - 70px)}
-            .allmenu-in{grid-template-columns:1fr;padding:24px 20px;gap:22px}
-            .visual{height:560px;min-height:0}
-            .slide{background-position:68% center}
-            .slide::before{background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.15) 60%,rgba(0,0,0,.05))}
-            .slide .txtW{top:22%;padding:0 20px}
-            .slide .ti{font-size:34px}
-            .slide .sub{font-size:18px}
-            .pager{top:auto;bottom:130px;padding:0 20px}
-            .clinic-wrap{margin-top:-80px;padding:0 16px}
-            .clinic{padding:28px 16px;border-radius:28px}
-            .clinic>.ti{font-size:22px}
-            .clinic ul{grid-template-columns:repeat(3,1fr);row-gap:22px}
-            .clinic li img{width:64px;height:64px}
-            .clinic li p{font-size:14px}
-            .about{padding:70px 0}
-            .about .tag{font-size:20px}
-            .about .ti{font-size:34px}
-            .about .desc{font-size:16px}
-            .about .desc br{display:none}
-            .column-section{padding:10px 20px 80px}
-            .column-grid{grid-template-columns:1fr;gap:20px}
-            .info{padding:50px 0}
-            .info .inner{flex-direction:column}
-            .info .num{font-size:32px}
-            .info .btns{align-self:stretch}
-            .info .btns a{width:100%}
-            #ft{padding-bottom:50px}
-            #ft .inner{flex-direction:column;gap:20px}
-            .ft-link{flex-wrap:wrap}
-        }
-        @media(prefers-reduced-motion:reduce){.slide,.about .badge,.slide.on .txtW{transition:none;animation:none}}
-    </style>
-
     <style>
     /* 안준석한의원 위키형 본문 — 영등포한의원 키워드 17회 전략적 배치 */
     details.ahn-wiki,details.ahn-wiki *{box-sizing:border-box}
@@ -292,125 +74,333 @@
     .ahn-wiki .aw-links li{margin:7px 0}
     @media(max-width:767px){.ahn-wiki .aw-content{padding:22px 15px;font-size:14px}.ahn-wiki .aw-content h2{font-size:23px}.ahn-wiki .aw-content h3{font-size:20px}.ahn-wiki .aw-content h4{font-size:17px}.ahn-wiki .aw-toc{padding:18px 15px}.ahn-wiki .aw-carousel>li{flex-basis:185px}.ahn-wiki .aw-tile{min-height:235px}.ahn-wiki .aw-tile-media,.ahn-wiki .aw-tile-placeholder{height:119px}.ahn-wiki .aw-box{padding:16px}}
     </style>
+    <style>
+        :root{--ivory:#F7F4EE;--paper:#FBFAF7;--ink:#1F1E1C;--sub:#6B665E;--mute:#9A948A;--line:#E4DED3;--gold:#A8875A;--hd:84px}
+        *{margin:0;padding:0;box-sizing:border-box}
+        html{scroll-behavior:smooth;scroll-padding-top:var(--hd)}
+        body{font-family:'Pretendard Variable','Pretendard','Noto Sans KR',-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);background:var(--paper);letter-spacing:-0.02em;word-break:keep-all;-webkit-font-smoothing:antialiased;line-height:1.6}
+        a{color:inherit;text-decoration:none}
+        ul{list-style:none}
+        img{display:block;max-width:100%}
+        button{font:inherit;background:none;border:0;cursor:pointer;color:inherit}
+        .serif{font-family:'Noto Serif KR',serif;letter-spacing:-0.03em}
+        .skip{position:absolute;left:-9999px;z-index:2000;background:var(--ink);color:#fff;padding:10px 16px}
+        .skip:focus{left:0;top:0}
+        .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:18px}
+        .eyebrow.light{color:#C9AE85}
+        .link{font-size:15px;font-weight:600;border-bottom:1px solid var(--ink);padding-bottom:4px;display:inline-flex;gap:8px;transition:gap .25s,color .25s}
+        .link:hover{gap:14px;color:var(--gold);border-color:var(--gold)}
+        .btn-dark,.btn-line{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 28px;font-size:15px;font-weight:600;border-radius:2px;transition:all .25s}
+        .btn-dark{background:var(--ink);color:#fff}
+        .btn-dark:hover{background:var(--gold)}
+        .btn-line{border:1px solid var(--ink)}
+        .btn-line:hover{background:var(--ink);color:#fff}
+        .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+        .reveal.in{opacity:1;transform:none}
+        section{padding:140px 6vw}
+        .sec-head{margin-bottom:60px}
+        .sec-head h2,.doctor h2,.visit h2{font-size:40px;font-weight:500;line-height:1.35}
+        .sec-head.row{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+
+        /* 헤더 */
+        #hd{position:fixed;inset:0 0 auto 0;z-index:1000;background:rgba(251,250,247,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:box-shadow .3s}
+        #hd.scrolled{box-shadow:0 1px 0 var(--line)}
+        .hd-in{height:var(--hd);padding:0 6vw;display:flex;align-items:center;gap:48px}
+        .hd-logo img{height:42px;width:auto}
+        .gnb{display:flex;gap:40px;margin-left:auto}
+        .gnb a{font-size:15px;font-weight:500;color:var(--sub);position:relative;padding:6px 0}
+        .gnb a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--ink);transition:width .3s}
+        .gnb a:hover{color:var(--ink)}
+        .gnb a:hover::after{width:100%}
+        .hd-cta{font-size:14px;font-weight:600;padding:12px 22px;border:1px solid var(--ink);transition:all .25s}
+        .hd-cta:hover{background:var(--ink);color:#fff}
+        .hd-menu{display:none;width:40px;height:40px;position:relative}
+        .hd-menu span{position:absolute;left:9px;width:22px;height:1.5px;background:var(--ink);transition:all .3s}
+        .hd-menu span:first-child{top:15px}
+        .hd-menu span:last-child{top:24px}
+        #hd.open .hd-menu span:first-child{top:19px;transform:rotate(45deg)}
+        #hd.open .hd-menu span:last-child{top:19px;transform:rotate(-45deg)}
+        .allmenu{display:none;border-top:1px solid var(--line);background:var(--paper);max-height:calc(100vh - var(--hd));overflow-y:auto}
+        #hd.open .allmenu{display:block}
+        .allmenu-in{padding:36px 6vw 48px;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+        .allmenu h3{font-size:13px;letter-spacing:.1em;color:var(--gold);font-weight:600;margin-bottom:14px}
+        .allmenu a{display:block;padding:7px 0;font-size:17px}
+
+        /* 첫 화면 */
+        .hero{min-height:100vh;padding-top:calc(var(--hd) + 60px);padding-bottom:80px;display:grid;grid-template-columns:minmax(0,5.5fr) minmax(0,6.5fr);gap:5vw;align-items:center}
+        .hero h1{font-size:clamp(34px,3.3vw,52px);font-weight:500;line-height:1.3;margin-bottom:30px}
+        .hero .lead{font-size:17px;color:var(--sub);line-height:1.85;margin-bottom:44px}
+        .hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:56px}
+        .hero-meta{display:flex;gap:36px;padding-top:28px;border-top:1px solid var(--line)}
+        .hero-meta dt{font-size:12px;color:var(--mute);margin-bottom:4px}
+        .hero-meta dd{font-size:15px;font-weight:600}
+        .hero-img{position:relative;height:min(74vh,720px);overflow:hidden}
+        .hero-img img{width:100%;height:100%;object-fit:cover;object-position:62% center;animation:zoom 14s ease-out both}
+        @keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+        .hero-txt>*{animation:fade 1s ease both}
+        .hero-txt>*:nth-child(2){animation-delay:.12s}.hero-txt>*:nth-child(3){animation-delay:.24s}.hero-txt>*:nth-child(4){animation-delay:.36s}.hero-txt>*:nth-child(5){animation-delay:.48s}
+        @keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+
+        /* 철학 */
+        .philo{background:var(--ink);color:#EDE8DF}
+        .philo-in{display:grid;grid-template-columns:auto 1fr;gap:8vw;align-items:center;max-width:1200px;margin:0 auto}
+        .philo .hanja{writing-mode:vertical-rl;font-size:clamp(64px,7vw,104px);line-height:1.1;color:#C9AE85;letter-spacing:.12em;font-weight:400}
+        .philo h2{font-size:40px;font-weight:500;margin-bottom:26px;color:#fff}
+        .philo-txt p:not(.eyebrow){font-size:17px;line-height:1.95;color:#BDB6AA;max-width:620px;margin-bottom:36px}
+        .link-light{font-size:15px;font-weight:600;color:#fff;border-bottom:1px solid rgba(255,255,255,.5);padding-bottom:4px;display:inline-flex;gap:8px;transition:gap .25s}
+        .link-light:hover{gap:14px}
+        .stats{max-width:1200px;margin:110px auto 0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.14)}
+        .stats li{padding:36px 0 0;display:flex;flex-direction:column;gap:6px}
+        .stats li+li{padding-left:40px;border-left:1px solid rgba(255,255,255,.14)}
+        .stats b{font-size:54px;font-weight:400;color:#fff;line-height:1.1}
+        .stats small{font-size:22px;margin-left:2px}
+        .stats span{font-size:14px;color:#9C958A}
+
+        /* 진료안내 */
+        .treat{max-width:1400px;margin:0 auto}
+        .treat-list{border-top:1px solid var(--ink)}
+        .treat-list li{border-bottom:1px solid var(--line)}
+        .treat-list a{display:grid;grid-template-columns:80px 1fr 1fr 40px;align-items:center;gap:20px;padding:34px 8px;transition:background .3s,padding .3s}
+        .treat-list .no{font-size:13px;color:var(--mute);font-weight:600;letter-spacing:.1em}
+        .treat-list .name{font-size:26px;font-weight:500}
+        .treat-list .desc{font-size:15px;color:var(--sub)}
+        .treat-list .arrow{font-size:22px;justify-self:end;transition:transform .3s}
+        .treat-list a:hover{background:var(--ivory);padding-left:24px}
+        .treat-list a:hover .arrow{transform:translateX(6px);color:var(--gold)}
+        .treat-float{position:fixed;left:0;top:0;width:280px;height:210px;pointer-events:none;z-index:50;opacity:0;transition:opacity .3s;overflow:hidden}
+        .treat-float.on{opacity:1}
+        .treat-float img{width:100%;height:100%;object-fit:cover}
+
+        /* 의료진 */
+        .doctor{background:var(--ivory);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:8vw;align-items:center}
+        .doc-img{max-width:440px;justify-self:end;width:100%;aspect-ratio:4/5;overflow:hidden;background:#e9e4da}
+        .doc-img img{width:100%;height:100%;object-fit:cover;object-position:center top}
+        .doctor h2{margin-bottom:34px}
+        .doctor h2 b{font-weight:600}
+        .doc-txt ul{margin-bottom:40px;border-top:1px solid var(--line)}
+        .doc-txt li{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px;color:var(--sub)}
+
+        /* 건강칼럼 */
+        .column-section{max-width:1400px;margin:0 auto}
+        .column-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+        .column-card{display:block}
+        .column-img{aspect-ratio:4/3;overflow:hidden;background:var(--ivory);margin-bottom:22px}
+        .column-img img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+        .column-card:hover .column-img img{transform:scale(1.05)}
+        .column-card .date{font-size:13px;color:var(--mute);display:block;margin-bottom:10px}
+        .column-card h3{font-family:'Noto Serif KR',serif;font-size:20px;font-weight:500;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+        .column-card:hover h3{color:var(--gold)}
+        .empty{grid-column:1/-1;text-align:center;color:var(--mute);padding:40px 0}
+        .empty a{text-decoration:underline}
+
+        /* 진료시간·오시는 길 */
+        .visit{border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:6vw;align-items:start;max-width:1400px;margin:0 auto}
+        .visit h2{margin-bottom:40px}
+        .hours{display:grid;grid-template-columns:110px 1fr;gap:14px 20px;padding:28px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:30px;font-size:16px}
+        .hours dt{color:var(--mute)}
+        .hours dd{font-weight:600}
+        .hours small{font-weight:400;color:var(--mute)}
+        .addr{font-size:17px;line-height:1.7;margin-bottom:6px}
+        .subway{font-size:14px;color:var(--sub);margin-bottom:28px}
+        .tel{display:block;font-size:36px;margin-bottom:28px}
+        .visit-btns{display:flex;gap:10px;flex-wrap:wrap}
+        .visit-map{min-height:420px;background:var(--ivory)}
+        .visit-map .root_daum_roughmap{width:100%!important}
+        .map-fallback{display:flex;align-items:center;justify-content:center;height:420px;font-weight:600}
+
+        /* 위키 */
+        .wiki-wrap{padding:20px 24px 90px;background:var(--paper)}
+        details.ahn-wiki>summary{border-color:var(--line)!important;border-radius:2px!important;font-weight:500!important}
+
+        /* 하단 */
+        #ft{background:var(--ink);color:#9C958A;font-size:14px}
+        .ft-in{padding:60px 6vw 50px;display:grid;grid-template-columns:auto 1fr auto;gap:20px 60px;align-items:start}
+        .ft-logo{height:40px;width:auto;opacity:.9}
+        .ft-info p{line-height:1.9}
+        .ft-info i{font-style:normal;margin:0 10px;opacity:.4}
+        .ft-info a{color:#EDE8DF}
+        .ft-link{display:flex;gap:24px}
+        .ft-link a:hover{color:#fff}
+        .copy{grid-column:1/-1;padding-top:30px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:#6E685F}
+        .mbar{display:none}
+
+        @media(max-width:1200px){
+            .gnb{display:none}
+            .hd-cta{margin-left:auto}
+            .hd-menu{display:block}
+            .treat-list a{grid-template-columns:60px 1fr 40px}
+            .treat-list .desc{grid-column:2;grid-row:2;margin-top:-14px}
+            .treat-list .arrow{grid-column:3;grid-row:1/3}
+        }
+        @media(max-width:900px){
+            :root{--hd:68px}
+            section{padding:90px 22px}
+            .hd-in{padding:0 22px;gap:14px}
+            .hd-logo img{height:34px}
+            .hd-cta{display:none}
+            .hd-menu{margin-left:auto}
+            .allmenu-in{grid-template-columns:1fr;padding:24px 22px 36px;gap:24px}
+            .hero{grid-template-columns:1fr;min-height:0;padding-top:calc(var(--hd) + 36px);gap:40px}
+            .hero-img{height:56vw;min-height:240px;order:-1;margin:0 -22px}
+            .hero .lead br{display:none}
+            .hero-meta{gap:20px;flex-wrap:wrap}
+            .hero-btns a{flex:1;padding:0 14px;white-space:nowrap}
+            .philo-in{grid-template-columns:1fr;gap:30px}
+            .philo .hanja{writing-mode:horizontal-tb;font-size:56px}
+            .philo h2,.sec-head h2,.doctor h2,.visit h2{font-size:30px}
+            .stats{margin-top:60px}
+            .stats li+li{padding-left:18px}
+            .stats b{font-size:36px}
+            .stats small{font-size:16px}
+            .treat-list a{grid-template-columns:44px 1fr 24px;padding:24px 4px;gap:12px}
+            .treat-list a:hover{padding-left:10px}
+            .treat-list .name{font-size:20px}
+            .treat-list .desc{font-size:14px;margin-top:-8px}
+            .doctor{grid-template-columns:1fr;gap:40px}
+            .doc-img{justify-self:start;max-width:none;aspect-ratio:4/4}
+            .column-grid{grid-template-columns:1fr;gap:36px}
+            .visit{grid-template-columns:1fr;gap:40px}
+            .visit-map,.map-fallback{min-height:320px;height:320px}
+            .tel{font-size:30px}
+            .ft-in{grid-template-columns:1fr;padding:48px 22px 100px}
+            .ft-info i{display:none}
+            .ft-info p{display:flex;flex-direction:column}
+            .mbar{display:grid;grid-template-columns:1fr 1.3fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:900;background:var(--paper);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+            .mbar a{height:58px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:600}
+            .mbar a.on{background:var(--ink);color:#fff}
+        }
+        @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hero-img img,.hero-txt>*{animation:none}}
+    </style>
+
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
 
 <header id="hd">
     <div class="hd-in">
-        <a href="index.html" class="hd-logo">
-            <img class="logo-w" src="images/logo_ansclinic_white.png" alt="안준석한의원" width="254" height="56">
-            <img class="logo-b" src="images/logo_ansclinic.png" alt="" aria-hidden="true" width="254" height="56">
-        </a>
+        <a href="index.html" class="hd-logo"><img src="images/logo_ansclinic.png" alt="안준석한의원" width="254" height="56"></a>
         <nav class="gnb" aria-label="주 메뉴">
-            <ul>
-                <li><a href="2.html">한의원 소개</a>
-                    <div class="sub"><a href="2.html#section-greeting">인사말</a><a href="2.html#section-doctor">의료진 소개</a><a href="2.html#section-price">치료 금액</a><a href="2.html#section-location">오시는 길</a></div></li>
-                <li><a href="3.html">목·허리 디스크</a></li>
-                <li><a href="4.html">이명/난청</a></li>
-                <li><a href="5.html">여성질환/다이어트</a></li>
-                <li><a href="6.html">교통사고후유증</a></li>
-                <li><a href="7.html">맞춤한약</a></li>
-                <li><a href="column.html">건강칼럼</a></li>
-            </ul>
+            <a href="2.html">한의원 소개</a>
+            <a href="#treat">진료안내</a>
+            <a href="2.html#section-doctor">의료진</a>
+            <a href="column.html">건강칼럼</a>
+            <a href="#visit">오시는 길</a>
         </nav>
-        <button class="hd-menu" type="button" aria-label="전체 메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
+        <a class="hd-cta" href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener">진료 예약</a>
+        <button class="hd-menu" type="button" aria-label="전체 메뉴 열기" aria-expanded="false"><span></span><span></span></button>
     </div>
-    <div class="allmenu" id="allmenu">
+    <div class="allmenu">
         <div class="allmenu-in">
             <div><h3>한의원 소개</h3><a href="2.html#section-greeting">인사말</a><a href="2.html#section-doctor">의료진 소개</a><a href="2.html#section-price">치료 금액</a><a href="2.html#section-location">오시는 길</a></div>
             <div><h3>진료안내</h3><a href="3.html">목·허리 디스크</a><a href="4.html">이명/난청</a><a href="5.html">여성질환/다이어트</a><a href="6.html">교통사고후유증</a><a href="7.html">맞춤한약</a></div>
-            <div><h3>커뮤니티</h3><a href="column.html">건강칼럼</a><a href="notice.html">공지사항</a></div>
-            <div><h3>예약·문의</h3><a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener">네이버 예약</a><a href="tel:02-2069-2500">02-2069-2500</a><a href="https://blog.naver.com/odoc" target="_blank" rel="noopener">네이버 블로그</a></div>
+            <div><h3>소식</h3><a href="column.html">건강칼럼</a><a href="notice.html">공지사항</a><a href="https://blog.naver.com/odoc" target="_blank" rel="noopener">네이버 블로그</a></div>
         </div>
     </div>
 </header>
 
 <main id="main">
-    <!-- 메인 비주얼 -->
-    <section class="visual" aria-label="메인 비주얼">
-        <div class="slides">
-            <div class="slide on" style="background-image:url('images/main/main_visual_01.jpg')">
-                <div class="txtW"><p class="ti"><strong>이침대도</strong> <span class="hanja">以針代刀</span></p><p class="sub">침도를 사용하여 메스를 대신한다</p></div>
+    <!-- 첫 화면 -->
+    <section class="hero">
+        <div class="hero-txt">
+            <p class="eyebrow">Since 2003 · 영등포구청역 4번 출구</p>
+            <h1 class="serif">눈에 보이는 증상 너머,<br>진짜 원인을 찾습니다.</h1>
+            <p class="lead">2003년부터 영등포에서 진료해 온 한의원입니다.<br>통증의 자리를 정확히 살피고, 몸 전체의 흐름을 함께 봅니다.</p>
+            <div class="hero-btns">
+                <a class="btn-dark" href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener">네이버 예약하기 <span aria-hidden="true">→</span></a>
+                <a class="btn-line" href="tel:02-2069-2500">02-2069-2500</a>
             </div>
-            <div class="slide" style="background-image:url('images/main/main_visual_02.jpg')">
-                <div class="txtW"><p class="ti"><strong>추나요법</strong></p><p class="sub">틀어진 척추와 관절의 균형을 살핍니다</p></div>
-            </div>
-            <div class="slide" style="background-image:url('images/main/main_visual_03.jpg')">
-                <div class="txtW"><p class="ti"><strong>개별 맞춤 한약</strong></p><p class="sub">진찰을 통해 체질과 증상에 맞춰 처방합니다</p></div>
-            </div>
-            <div class="slide" style="background-image:url('images/main/main_visual_04.jpg')">
-                <div class="txtW"><p class="ti"><strong>한방 다이어트</strong></p><p class="sub">체질에 맞춘 건강한 체중 관리</p></div>
-            </div>
-            <div class="slide" style="background-image:url('images/main/main_visual_05.jpg')">
-                <div class="txtW"><p class="ti"><strong>이명/구안와사</strong></p><p class="sub">귀 울림과 안면 마비, 증상이 시작되면 빨리 진료받으세요</p></div>
-            </div>
+            <dl class="hero-meta">
+                <div><dt>평일</dt><dd>09:30 – 20:00</dd></div>
+                <div><dt>토·일·공휴일</dt><dd>09:30 – 16:00</dd></div>
+                <div><dt>휴진</dt><dd>없음 · 365일 진료</dd></div>
+            </dl>
         </div>
-        <div class="pager">
-            <button type="button" class="prev" aria-label="이전 슬라이드">&#8249;</button>
-            <span class="cur">01</span><span class="bar"><i></i></span><span class="tot">05</span>
-            <button type="button" class="next" aria-label="다음 슬라이드">&#8250;</button>
-        </div>
+        <figure class="hero-img">
+            <img src="images/main/main_visual_01.jpg" alt="안준석한의원 의료진 세 명이 원내에서 함께 웃고 있는 모습" width="1440" height="600">
+        </figure>
     </section>
 
-    <!-- 주요 진료과목 -->
-    <section class="clinic-wrap">
-        <div class="clinic">
-            <h2 class="ti serif">주요<br>진료과목</h2>
+    <!-- 철학 -->
+    <section class="philo">
+        <div class="philo-in">
+            <p class="hanja serif reveal" aria-hidden="true">以針代刀</p>
+            <div class="philo-txt reveal">
+                <p class="eyebrow light">Philosophy</p>
+                <h2 class="serif">침도로 메스를 대신한다</h2>
+                <p>전통 경락 이론에 현대 해부학의 이해를 더해 신경·근육·인대 같은 연부조직을 세밀하게 살핍니다. 목·허리 디스크와 협착증처럼 오래된 통증은 침도(도침)를 중심으로, 이명·난청·구안와사는 침과 한약을 함께 써서 진료합니다.</p>
+                <a href="2.html#section-greeting" class="link-light">대표원장 인사말 보기 <span aria-hidden="true">→</span></a>
+            </div>
+        </div>
+        <ul class="stats">
+            <li class="reveal"><b class="serif">2003</b><span>영등포 개원</span></li>
+            <li class="reveal"><b class="serif">20<small>년+</small></b><span>한자리 진료</span></li>
+            <li class="reveal"><b class="serif">365<small>일</small></b><span>주말·공휴일 진료</span></li>
+        </ul>
+    </section>
+
+    <!-- 진료안내 -->
+    <section class="treat" id="treat">
+        <div class="sec-head reveal">
+            <p class="eyebrow">Treatment</p>
+            <h2 class="serif">진료안내</h2>
+        </div>
+        <ul class="treat-list">
+            <li class="reveal"><a href="3.html" data-img="waist.jpg"><span class="no">01</span><span class="name serif">목·허리 디스크 · 통증</span><span class="desc">도침(침도) · 추나 · 체형 분석</span><span class="arrow" aria-hidden="true">→</span></a></li>
+            <li class="reveal"><a href="4.html" data-img="tinnitus.jpg"><span class="no">02</span><span class="name serif">이명 · 난청 · 구안와사</span><span class="desc">침 · 뜸 · 원인별 한약</span><span class="arrow" aria-hidden="true">→</span></a></li>
+            <li class="reveal"><a href="5.html" data-img="women.jpg"><span class="no">03</span><span class="name serif">여성질환 · 한방 다이어트</span><span class="desc">생리통 · 산후 · 갱년기 · 체중 관리</span><span class="arrow" aria-hidden="true">→</span></a></li>
+            <li class="reveal"><a href="6.html" data-img="aftereffect.jpg"><span class="no">04</span><span class="name serif">교통사고 후유증</span><span class="desc">자동차보험 적용 · 침 · 약침 · 추나</span><span class="arrow" aria-hidden="true">→</span></a></li>
+            <li class="reveal"><a href="7.html" data-img="herbal.jpg"><span class="no">05</span><span class="name serif">개별 맞춤 한약 · 공진단</span><span class="desc">진찰 후 체질과 증상에 맞춘 처방</span><span class="arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+        <div class="treat-float" aria-hidden="true"><img alt="" src="waist.jpg"></div>
+    </section>
+
+    <!-- 의료진 -->
+    <section class="doctor">
+        <figure class="doc-img reveal"><img src="doctor1.jpg" alt="안준석 대표원장" width="400" height="587" loading="lazy"></figure>
+        <div class="doc-txt reveal">
+            <p class="eyebrow">Doctor</p>
+            <h2 class="serif">대표원장 <b>안준석</b></h2>
             <ul>
-                <li><a href="3.html"><img src="images/main/ico_department_01.png" alt="" width="112" height="112"><p>통증클리닉(도침)</p></a></li>
-                <li><a href="3.html"><img src="images/main/ico_department_02.png" alt="" width="112" height="112"><p>추나요법</p></a></li>
-                <li><a href="7.html"><img src="images/main/ico_department_03.png" alt="" width="112" height="112"><p>개별 맞춤 한약</p></a></li>
-                <li><a href="5.html"><img src="images/main/ico_department_04.png" alt="" width="112" height="112"><p>한방 다이어트</p></a></li>
-                <li><a href="4.html"><img src="images/main/ico_department_05.png" alt="" width="112" height="112"><p>이명/구안와사</p></a></li>
+                <li>원광대학교 한의과대학 학사·석사·박사</li>
+                <li>서울대학교 국제경제학과 졸업</li>
+                <li>대한침도의학회 수석부회장, 교육위원장</li>
+                <li>전) 경희대, 현) 원광대 한의대 외래교수</li>
+                <li>영등포구 한의사협회장</li>
+                <li>2019 대한한의학회 학술대상 우수강연상</li>
             </ul>
-        </div>
-    </section>
-
-    <!-- 소개 -->
-    <section class="about">
-        <div class="inner">
-            <div class="imgW"><img src="images/main/main_img_01.jpg" alt="원장님이 환자에게 침 치료를 하는 모습" width="680" height="414" loading="lazy"></div>
-            <div class="txtW">
-                <p class="tag serif">원인을 바로 알고 접근하기에</p>
-                <h1 class="ti">믿음을 주는 진료<br>효과적인 치료</h1>
-                <p class="desc">방문해주시는 모든 환자분들이 건강과 함께 따뜻한 마음까지 <br>함께 가져가시도록 한결같은 마음으로 늘 최선을 다하겠습니다.</p>
-            </div>
-            <svg class="badge" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="circ" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text><textPath href="#circ">AHN JUNSEOK ORIENTAL MEDICINE CLINIC · AHN JUNSEOK ORIENTAL MEDICINE CLINIC ·</textPath></text></svg>
+            <a href="2.html#section-doctor" class="link">의료진 전체 보기 <span aria-hidden="true">→</span></a>
         </div>
     </section>
 
     <!-- 건강칼럼 -->
     <section class="column-section">
-        <div class="sec-head">
-            <span class="ico" aria-hidden="true">&#9998;</span>
-            <h2 class="serif">건강칼럼</h2>
-            <p>안준석 원장이 진료 경험을 바탕으로 알기 쉽게 전하는 한의학 이야기입니다.</p>
+        <div class="sec-head row reveal">
+            <div><p class="eyebrow">Column</p><h2 class="serif">건강칼럼</h2></div>
+            <a href="column.html" class="link">전체 보기 <span aria-hidden="true">→</span></a>
         </div>
         <div class="column-grid" id="latest-columns-grid"></div>
-        <div class="more"><a href="column.html"><b>건강칼럼</b> 더보기</a></div>
     </section>
 
-    <!-- 진료시간 / 문의 -->
-    <section class="info">
-        <div class="inner">
-            <div class="time">
-                <h3 class="serif">진료시간 <em>(365일 진료)</em></h3>
-                <dl>
-                    <dt>평&emsp;&emsp;일</dt><dd>오전 9시 30분 - 오후 8시</dd>
-                    <dt>토·일·공휴일</dt><dd>오전 9시 30분 - 오후 4시 (점심시간 없음)</dd>
-                    <dt>점심시간</dt><dd>오후 1시 - 오후 2시</dd>
-                </dl>
+    <!-- 진료시간·오시는 길 -->
+    <section class="visit" id="visit">
+        <div class="visit-txt reveal">
+            <p class="eyebrow">Visit</p>
+            <h2 class="serif">진료시간 · 오시는 길</h2>
+            <dl class="hours">
+                <dt>평일</dt><dd>오전 9:30 – 오후 8:00</dd>
+                <dt>토·일·공휴일</dt><dd>오전 9:30 – 오후 4:00 <small>(점심시간 없음)</small></dd>
+                <dt>점심시간</dt><dd>오후 1:00 – 2:00 <small>(평일)</small></dd>
+            </dl>
+            <p class="addr">서울특별시 영등포구 당산로 83<br>한화포레나당산 1층 108호</p>
+            <p class="subway">영등포구청역 2·5호선 4번 출구 도보 5분</p>
+            <a href="tel:02-2069-2500" class="tel serif">02-2069-2500</a>
+            <div class="visit-btns">
+                <a class="btn-dark" href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener">네이버 예약하기</a>
+                <a class="btn-line" href="https://blog.naver.com/odoc" target="_blank" rel="noopener">네이버 블로그</a>
             </div>
-            <div class="tel">
-                <h3 class="serif">문의전화</h3>
-                <a href="tel:02-2069-2500" class="num">02.2069.2500</a>
-                <p>친절 상담 도와드리겠습니다.<br>한결같은 마음으로 늘 최선을 다하겠습니다.</p>
-            </div>
-            <div class="btns">
-                <a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener" class="b-book"><b>네이버 예약</b> 바로가기</a>
-                <a href="https://blog.naver.com/odoc" target="_blank" rel="noopener" class="b-blog"><b>네이버 블로그</b> 바로가기</a>
-            </div>
+        </div>
+        <div class="visit-map reveal">
+            <div id="daumRoughmapContainer1793067385069" class="root_daum_roughmap root_daum_roughmap_landing"></div>
         </div>
     </section>
 </main>
@@ -660,46 +650,45 @@
     <div class="aw-foot"><p>이 문서는 환자들의 이해를 돕기 위해 안준석한의원의 진료 과목과 일반적인 한의학 건강 정보를 정리한 것입니다. 제시된 정보가 개별 질환에 대한 절대적인 진단이나 완치를 보장하지 않으며, 체질과 증상에 따라 치료 결과나 비용은 달라질 수 있습니다. 정확한 진단과 치료 방향은 예약 후 내원하시어 원장님의 진료를 통해 확인하시기 바랍니다. (예약 및 문의: 02-2069-2500)</p></div></article></details></section>
 
 <footer id="ft">
-    <div class="inner">
-        <img src="images/logo_ansclinic_white.png" alt="안준석한의원" class="ft-logo" width="254" height="56" loading="lazy">
+    <div class="ft-in">
+        <img src="images/logo_ansclinic_white.png" alt="안준석한의원" width="254" height="56" class="ft-logo">
         <div class="ft-info">
-            <p><span>주소 : 서울특별시 영등포구 당산로 83 한화포레나당산 108호 안준석한의원</span><span>전화번호 : <a href="tel:02-2069-2500">02-2069-2500</a></span></p>
-            <p><span>대표 : 안준석</span><span>사업자등록번호 : 775-96-01784</span></p>
-            <p class="copy">© 2026 Ahn Junseok Oriental Medical Clinic. All Rights Reserved.</p>
+            <p>주소 서울특별시 영등포구 당산로 83 한화포레나당산 108호 <i>|</i> 전화 <a href="tel:02-2069-2500">02-2069-2500</a></p>
+            <p>대표 안준석 <i>|</i> 사업자등록번호 775-96-01784</p>
         </div>
-        <ul class="ft-link">
-            <li><a href="2.html#section-price">치료금액</a></li>
-            <li><a href="7.html">공진단</a></li>
-            <li><a href="2.html#section-location">오시는 길</a></li>
-        </ul>
+        <nav class="ft-link"><a href="2.html#section-price">치료 금액</a><a href="7.html">공진단</a><a href="notice.html">공지사항</a></nav>
+        <p class="copy">© 2026 Ahn Junseok Oriental Medical Clinic</p>
     </div>
 </footer>
 
-<aside class="quick" aria-label="빠른 메뉴">
-    <a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener"><i class="fa-regular fa-calendar-check"></i><span>네이버<br>예약</span></a>
-    <a href="https://blog.naver.com/odoc" target="_blank" rel="noopener"><i class="fa-solid fa-n"></i><span>네이버<br>블로그</span></a>
-    <a href="tel:02-2069-2500" class="q-tel"><i class="fa-solid fa-phone"></i><span>전화</span></a>
-    <a href="2.html#section-location"><i class="fa-solid fa-location-arrow"></i><span>오시는길</span></a>
-    <button type="button" class="q-top" aria-label="맨 위로">&#8963;</button>
-</aside>
+<nav class="mbar" aria-label="빠른 메뉴">
+    <a href="tel:02-2069-2500">전화 문의</a>
+    <a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener" class="on">네이버 예약</a>
+    <a href="#visit">오시는 길</a>
+</nav>
 
 <script>
 (function(){
-    // 헤더: 스크롤 시 흰 배경
-    var hd=document.getElementById('hd');
-    function onScroll(){hd.classList.toggle('fixed',window.scrollY>40||hd.classList.contains('open'));}
+    var hd=document.getElementById('hd'),btn=hd.querySelector('.hd-menu');
+    function onScroll(){hd.classList.toggle('scrolled',window.scrollY>20)}
     window.addEventListener('scroll',onScroll,{passive:true});onScroll();
-    // 전체 메뉴
-    var btn=hd.querySelector('.hd-menu');
-    btn.addEventListener('click',function(){var o=hd.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.setAttribute('aria-label',o?'전체 메뉴 닫기':'전체 메뉴 열기');document.body.classList.toggle('noscroll',o);onScroll();});
-    // 메인 슬라이드
-    var slides=[].slice.call(document.querySelectorAll('.visual .slide')),cur=document.querySelector('.pager .cur'),idx=0,timer;
-    function go(n){slides[idx].classList.remove('on');idx=(n+slides.length)%slides.length;slides[idx].classList.add('on');cur.textContent=('0'+(idx+1)).slice(-2);restart();}
-    function restart(){clearInterval(timer);var bar=document.querySelector('.pager .bar i');bar.style.animation='none';bar.offsetWidth;bar.style.animation='';timer=setInterval(function(){go(idx+1)},5000);}
-    document.querySelector('.pager .prev').addEventListener('click',function(){go(idx-1)});
-    document.querySelector('.pager .next').addEventListener('click',function(){go(idx+1)});
-    if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)restart();
-    document.querySelector('.q-top').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+    btn.addEventListener('click',function(){var o=hd.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.setAttribute('aria-label',o?'전체 메뉴 닫기':'전체 메뉴 열기')});
+    hd.querySelectorAll('.allmenu a,.gnb a').forEach(function(a){a.addEventListener('click',function(){hd.classList.remove('open');btn.setAttribute('aria-expanded',false)})});
+    // 스크롤 등장 효과
+    var els=document.querySelectorAll('.reveal');
+    if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+        var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+        els.forEach(function(el){io.observe(el)});
+    }else{els.forEach(function(el){el.classList.add('in')})}
+    // 진료안내: 마우스를 올리면 사진 표시
+    var fl=document.querySelector('.treat-float'),fi=fl.querySelector('img');
+    if(matchMedia('(hover: hover) and (min-width: 1025px)').matches){
+        document.querySelectorAll('.treat-list a').forEach(function(a){
+            a.addEventListener('mouseenter',function(){fi.src=a.dataset.img;fl.classList.add('on')});
+            a.addEventListener('mouseleave',function(){fl.classList.remove('on')});
+            a.addEventListener('mousemove',function(e){fl.style.transform='translate('+(e.clientX+30)+'px,'+(e.clientY-120)+'px)'});
+        });
+    }
 })();
 
 async function loadLatestColumns(){
@@ -707,16 +696,14 @@ async function loadLatestColumns(){
     function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
     try{
         var posts=await (await fetch('/api/posts')).json();
-        var list=posts.filter(function(p){return p.is_published===1}).slice(0,6);
+        var list=posts.filter(function(p){return p.is_published===1}).slice(0,3);
         if(!list.length){grid.innerHTML='<p class="empty">등록된 칼럼이 없습니다.</p>';return;}
         grid.innerHTML=list.map(function(post){
             var t=document.createElement('div');t.innerHTML=post.content||'';
             var img=t.querySelector('img'),imgUrl=img?img.src:'images/main/main_img_01.jpg';
-            var text=(t.textContent||'').replace(/\s+/g,' ').trim();
-            var ex=text.length>70?text.slice(0,70)+'…':text;
             var d=post.created_at?new Date(post.created_at):new Date();
-            var date=d.getFullYear()+'.'+String(d.getMonth()+1).padStart(2,'0')+'.'+String(d.getDate()).padStart(2,'0');
-            return '<a href="column-view.html?id='+encodeURIComponent(post.id)+'" class="column-card"><div class="column-img" style="background-image:url(\''+esc(imgUrl)+'\')"></div><div class="column-info"><h3>'+esc(post.title)+'</h3><p>'+esc(ex)+'</p><span class="date">'+date+'</span></div></a>';
+            var date=d.getFullYear()+'. '+String(d.getMonth()+1).padStart(2,'0')+'. '+String(d.getDate()).padStart(2,'0');
+            return '<a href="column-view.html?id='+encodeURIComponent(post.id)+'" class="column-card"><div class="column-img"><img src="'+esc(imgUrl)+'" alt="" loading="lazy"></div><span class="date">'+date+'</span><h3>'+esc(post.title)+'</h3></a>';
         }).join('');
     }catch(e){
         console.error('칼럼 로드 실패:',e);
@@ -724,6 +711,10 @@ async function loadLatestColumns(){
     }
 }
 document.addEventListener('DOMContentLoaded',loadLatestColumns);
+</script>
+<script charset="UTF-8" class="daum_roughmap_loader_script" src="https://t1.kakaocdn.net/kakaomapweb/roughmap/loader/prod/roughmapLoader.js"></script>
+<script charset="UTF-8">
+try{new daum.roughmap.Lander({"timestamp":"1793067385069","key":"3ydy57iftdk","mapWidth":"100%","mapHeight":"420"}).render();}catch(e){document.getElementById('daumRoughmapContainer1793067385069').innerHTML='<a class="map-fallback" href="https://map.kakao.com/?q=%EC%95%88%EC%A4%80%EC%84%9D%ED%95%9C%EC%9D%98%EC%9B%90" target="_blank" rel="noopener">카카오맵에서 위치 보기 →</a>';}
 </script>
 </body>
 </html>
