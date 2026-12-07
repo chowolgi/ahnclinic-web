@@ -3,7 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>안준석한의원</title>
+    <title>안준석한의원 | 영등포구청역 한의원 · 목허리디스크 · 이명 · 교통사고</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232c2c2c'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23B69A7B' font-family='serif'%3E%E5%AE%89%3C/text%3E%3C/svg%3E">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="안준석한의원">
+    <meta property="og:title" content="안준석한의원 | 영등포구청역 한의원">
+    <meta property="og:url" content="https://ahnclinic-web.pages.dev/">
+    <meta property="og:image" content="https://ahnclinic-web.pages.dev/main-bg.jpg">
+    <link rel="canonical" href="https://ahnclinic-web.pages.dev/">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"안준석한의원","telephone":"+82-2-2069-2500","url":"https://ahnclinic-web.pages.dev/","image":"https://ahnclinic-web.pages.dev/main-bg.jpg","address":{"@type":"PostalAddress","streetAddress":"당산로 83, 1층 108호","addressLocality":"영등포구","addressRegion":"서울특별시","addressCountry":"KR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:30","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"09:30","closes":"16:00"}]}</script>
     
     <!-- 추가된 안준석한의원 SEO 메타태그 (영등포한의원 키워드 집중) -->
     <meta name='description' content='대표적인 영등포한의원 안준석한의원은 허리 목 디스크, 이명/난청, 여성질환/다이어트, 교통사고후유증 맞춤한약을 환자의 증상과 체질에 맞춰 집중 치료합니다. 꼭 필요한 치료만 권하는 정직한 진료, 지금 상담받아 보세요.' />
@@ -205,12 +213,12 @@
 
         /* Floating Quick Menu */
         .floating-bar {
-            position: fixed; right: 30px; top: 50%; transform: translateY(-50%);
+            position: fixed; right: 24px; bottom: 24px;
             background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border-radius: 12px;
             display: flex; flex-direction: column; z-index: 999; overflow: hidden; border: 1px solid #EBE7D9;
         }
         .floating-item {
-            width: 80px; height: 80px; display: flex; flex-direction: column; align-items: center;
+            width: 64px; height: 64px; display: flex; flex-direction: column; align-items: center;
             justify-content: center; gap: 6px; font-size: 12px; font-weight: 500; color: #555;
             border-bottom: 1px solid #f9f9f9; transition: all 0.3s;
         }
@@ -261,7 +269,7 @@
 
         .treatments { background-color: #fff; position: relative; z-index: 10; }
         .treatment-container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
-        .treatment-tabs { display: flex; justify-content: center; gap: 20px; border-bottom: 2px solid #EBE7D9; margin-bottom: 50px; overflow-x: auto; padding-bottom: 0; }
+        .treatment-tabs { display: flex; justify-content: safe center; gap: 20px; border-bottom: 2px solid #EBE7D9; margin-bottom: 50px; overflow-x: auto; padding-bottom: 0; }
         .tab-btn {
             background: none; border: none; font-size: 18px; font-weight: 600; color: #999;
             padding: 15px 25px; cursor: pointer; position: relative; white-space: nowrap; transition: color 0.3s;
@@ -312,13 +320,31 @@
         .footer-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid #333; padding-bottom: 50px; margin-bottom: 40px; }
         .footer-info h3 { color: #FDFCF0; font-size: 20px; font-weight: 700; margin-bottom: 20px; }
         .footer-info p { line-height: 1.8; margin-bottom: 5px; }
+        .footer-info a { color: #ccc; text-decoration: none; }
+        .footer-info a:hover, .footer-tel { color: #FDFCF0; }
+        .footer-links { margin-top: 12px; }
+        .footer-hours h4 { color: #FDFCF0; font-size: 16px; margin-bottom: 16px; }
+        .footer-hours h4 span { color: #B69A7B; font-size: 13px; font-weight: 500; margin-left: 6px; }
+        .footer-hours dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 20px; line-height: 1.6; }
+        .footer-hours dt { color: #aaa; }
+        @media (max-width: 768px) { .footer-container { flex-direction: column; gap: 36px; } }
         .footer-copyright { max-width: 1200px; margin: 0 auto; text-align: center; font-size: 13px; color: #555; }
 
+        .menu-toggle { display: none; width: 44px; height: 44px; align-items: center; justify-content: center; background: none; border: 0; font-size: 22px; color: #2c2c2c; cursor: pointer; }
         @media(max-width: 1024px) {
             .tab-panel.active { grid-template-columns: 1fr; gap: 30px; }
             .column-grid { grid-template-columns: 1fr; }
             header { padding: 0 20px; }
             .nav-menu { display: none; }
+            .menu-toggle { display: flex; }
+            header.open .nav-menu { display: flex; flex-direction: column; align-items: stretch; gap: 0; position: absolute; top: 100%; left: 0; width: 100%; background: #fff; border-top: 1px solid #EBE7D9; box-shadow: 0 10px 25px rgba(0,0,0,0.08); padding: 10px 20px 20px; max-height: calc(100vh - 70px); overflow-y: auto; }
+            header.open .nav-item { height: auto; display: block; }
+            header.open .nav-item > a { padding: 14px 4px; display: block; border-bottom: 1px solid #f3f0e6; }
+            header.open .nav-item > a i { display: none; }
+            header.open .dropdown { position: static; transform: none; opacity: 1; visibility: visible; box-shadow: none; border: 0; padding: 0 0 6px 12px; width: auto; }
+            header.open .dropdown a { text-align: left; padding: 10px 4px; }
+            header.open .nav-reserve-btn { margin-top: 14px; text-align: center; display: block; }
+            .floating-item { width: 56px; height: 56px; font-size: 11px; }
         }
     </style>
 </head>
@@ -327,11 +353,14 @@
     <style>
     /* 안준석한의원 위키형 본문 — 영등포한의원 키워드 17회 전략적 배치 */
     details.ahn-wiki,details.ahn-wiki *{box-sizing:border-box}
-    details.ahn-wiki{display:block!important;width:100%!important;height:0!important;max-height:0!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important;overflow:hidden!important}
-    details.ahn-wiki[open]{height:auto!important;max-height:none!important;overflow:visible!important}
-    details.ahn-wiki>summary{display:block!important;list-style:none!important;width:100%!important;height:0!important;min-height:0!important;max-height:0!important;margin:0!important;padding:0!important;border:0!important;line-height:0!important;font-size:0!important}
+    details.ahn-wiki{display:block;width:100%;max-width:1100px;margin:0 auto}
+    .ahn-wiki section{padding:14px 0 0}
+    .wiki-wrap{padding:40px 24px 70px;background:#fff}
+    details.ahn-wiki>summary{display:block;list-style:none;cursor:pointer;text-align:center;font-size:15px;font-weight:600;color:#555;padding:16px 24px;border:1px solid #EBE7D9;border-radius:30px;max-width:360px;margin:0 auto;transition:all .2s}
+    details.ahn-wiki>summary:hover{background:#FDFCF0;color:#2c2c2c}
+    details.ahn-wiki[open]>summary{margin-bottom:20px}
     details.ahn-wiki>summary::-webkit-details-marker,details.ahn-wiki>summary::marker{display:none!important;content:""!important}
-    details.ahn-wiki>summary:before,details.ahn-wiki>summary:after{content:none!important;display:none!important}
+    
     .ahn-wiki .aw-content{max-width:1100px;margin:0 auto;padding:30px 24px;background:#fff;color:#2c2c2c;font:400 15px/1.95 'Pretendard','Noto Sans KR',-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;letter-spacing:-.024em;word-break:keep-all;overflow-wrap:anywhere}
     .ahn-wiki .aw-content h2,.ahn-wiki .aw-content h3,.ahn-wiki .aw-content h4{color:#1a1a1a;letter-spacing:-.037em;line-height:1.5}
     .ahn-wiki .aw-content h2{font-size:27px;margin:0 0 22px;font-weight:800}
@@ -375,12 +404,190 @@
     .ahn-wiki .aw-links li{margin:7px 0}
     @media(max-width:767px){.ahn-wiki .aw-content{padding:22px 15px;font-size:14px}.ahn-wiki .aw-content h2{font-size:23px}.ahn-wiki .aw-content h3{font-size:20px}.ahn-wiki .aw-content h4{font-size:17px}.ahn-wiki .aw-toc{padding:18px 15px}.ahn-wiki .aw-carousel>li{flex-basis:185px}.ahn-wiki .aw-tile{min-height:235px}.ahn-wiki .aw-tile-media,.ahn-wiki .aw-tile-placeholder{height:119px}.ahn-wiki .aw-box{padding:16px}}
     </style>
-    
-    <details class="ahn-wiki" id="ahn-wiki-main"><summary></summary><article class="aw-content" aria-label="영등포한의원 진료 및 의학 정보 안내">
-    <header><h2>영등포한의원</h2>
+
+    <!-- Header -->
+    <header>
+        <a href="index.html" class="logo-container">
+            <div class="logo-box" role="img" aria-label="安漢浚醫哲院 로고">
+                <div aria-hidden="true">安漢</div><div aria-hidden="true">浚醫</div><div aria-hidden="true">哲院</div>
+            </div>
+            <div class="logo-text">
+                <span class="logo-title">안준석 한의원</span>
+                <span class="logo-subtitle">Ahn Junseok Oriental Clinic</span>
+            </div>
+        </a>
+
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a>한의원 소개 <i class="fa-solid fa-chevron-down"></i></a>
+                <div class="dropdown">
+                    <a href="2.html#section-greeting">인사말</a>
+                    <a href="2.html#section-doctor">의료진 소개</a>
+                    <a href="2.html#section-price">치료 금액</a>
+                    <a href="2.html#section-location">오시는 길</a>
+                </div>
+            </li>
+            
+            <li class="nav-item">
+                <a>진료안내 <i class="fa-solid fa-chevron-down"></i></a>
+                <div class="dropdown">
+                    <a href="3.html">목·허리 디스크</a>
+                    <a href="4.html">이명/난청</a>
+                    <a href="5.html">여성/다이어트</a>
+                    <a href="6.html">교통사고후유증</a>
+                    <a href="7.html">맞춤한약</a>
+                </div>
+            </li>
+            
+            <li class="nav-item">
+                <a href="column.html">건강칼럼</a>
+            </li>
+            
+            <li class="nav-item" style="height: auto;">
+                <a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" class="nav-reserve-btn">예약하기</a>
+            </li>
+        </ul>
+        <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" onclick="const h=this.closest('header');const o=h.classList.toggle('open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');this.innerHTML=o?'&#10005;':'&#9776;';">&#9776;</button>
+    </header>
+
+    <!-- Floating Quick Menu -->
+    <div class="floating-bar">
+        <a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" class="floating-item">
+            <i class="fa-regular fa-calendar-check"></i>
+            <span>예약</span>
+        </a>
+        <a href="tel:02-2069-2500" class="floating-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>전화</span>
+        </a>
+        <a href="column.html" class="floating-item">
+            <i class="fa-solid fa-pen-nib"></i>
+            <span>칼럼</span>
+        </a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        
+        <div class="hero-content">
+            <span class="hero-subtitle">Ahn Junseok Oriental Clinic</span>
+            <h1 class="hero-title">눈에 보이는 증상 너머,<br>진짜 원인을 찾습니다.</h1>
+            <p class="hero-desc">20년 임상 노하우와 올바른 진료 기준으로<br>환자분들의 편안한 일상을 되찾아 드립니다.</p>
+        </div>
+    </section>
+
+    <!-- Interactive Treatment Section -->
+    <section class="treatments" id="treatments-section">
+        <div class="section-header">
+            <h2>안준석한의원 진료 안내</h2>
+            <p>원하시는 진료 과목을 선택하시면 상세한 치료 내용을 확인하실 수 있습니다.</p>
+        </div>
+        
+        <div class="treatment-container">
+            <div class="treatment-tabs">
+                <button class="tab-btn active" onclick="switchTab(event, 'tab-1')">목·허리 디스크</button>
+                <button class="tab-btn" onclick="switchTab(event, 'tab-2')">이명/난청</button>
+                <button class="tab-btn" onclick="switchTab(event, 'tab-3')">여성/다이어트</button>
+                <button class="tab-btn" onclick="switchTab(event, 'tab-4')">교통사고후유증</button>
+                <button class="tab-btn" onclick="switchTab(event, 'tab-5')">맞춤한약</button>
+            </div>
+
+            <div class="tab-content-wrap">
+                <!-- Panel 1 -->
+                <div id="tab-1" class="tab-panel active">
+                    <div class="panel-info">
+                        <h3>목·허리 디스크 / 통증 클리닉</h3>
+                        <p>정밀한 체형 분석과 도침·추나 요법을 병행하여 통증의 근본적인 원인을 바로잡고 척추의 건강한 정렬을 되찾아 드립니다. 불필요한 시술 없이 신체 자생력을 높이는 안전한 치료를 지향합니다.</p>
+                        <div class="panel-features">
+                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 골반 및 척추 틀어짐 1:1 체형 분석</div>
+                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 도침(침도) 요법을 통한 급·만성 통증 완화</div>
+                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 추나 요법으로 근본적인 구조 개선</div>
+                        </div>
+                        <a href="3.html" class="panel-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="panel-img" role="img" aria-label="목·허리 디스크 진료" style="background-image: url('waist.jpg');"></div>
+                </div>
+
+                <!-- Panel 2 -->
+                <div id="tab-2" class="tab-panel">
+                    <div class="panel-info">
+                        <h3>이명 / 난청 / 구안와사 클리닉</h3>
+                        <p>귀 울림, 청력 저하, 갑작스러운 안면 마비 증상은 초기 대응이 매우 중요합니다. 원인별 맞춤 한약 처방과 정교한 침구 치료를 통해 신경 회복과 기혈 순환을 집중적으로 돕습니다.</p>
+                        <div class="panel-features">
+                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 맑고 정교한 원인별 맞춤 한약 처방</div>
+                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 기혈 순환을 돕는 침·뜸 복합 치료</div>
+                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 구안와사 골든타임 집중 케어</div>
+                        </div>
+                        <a href="4.html" class="panel-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="panel-img" role="img" aria-label="이명·난청 진료" style="background-image: url('tinnitus.jpg');"></div>
+                </div>
+
+                <!-- Panel 3 -->
+                <div id="tab-3" class="tab-panel">
+                    <div class="panel-info">
+                        <h3>여성질환 / 한방 다이어트</h3>
+                        <p>생리통, 생리불순, 산후 회복 및 갱년기 증상부터 건강한 체중 감량까지 여성의 몸을 깊이 이해하고 따뜻하게 다스리는 맞춤형 프로그램을 제공합니다.</p>
+                        <div class="panel-features">
+                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 개인 체질에 맞춘 1:1 청정 한약</div>
+                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 호르몬 밸런스 및 산후·갱년기 조리</div>
+                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 무리 없는 요요 방지 다이어트</div>
+                        </div>
+                        <a href="5.html" class="panel-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="panel-img" role="img" aria-label="여성질환 진료" style="background-image: url('women.jpg');"></div>
+                </div>
+
+                <!-- Panel 4 -->
+                <div id="tab-4" class="tab-panel">
+                    <div class="panel-info">
+                        <h3>교통사고 후유증 클리닉</h3>
+                        <p>사고 직후의 미세한 통증부터 목·허리 충격, 어혈 제거까지 자동차보험 적용을 통해 본인 부담 없이 편안하고 집중적인 회복 치료를 받으실 수 있습니다.</p>
+                        <div class="panel-features">
+                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 통증을 유발하는 체내 어혈 제거</div>
+                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 침, 약침, 추나, 맞춤 한약 종합 치료</div>
+                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 자동차보험 적용으로 비용 부담 최소화</div>
+                        </div>
+                        <a href="6.html" class="panel-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="panel-img" role="img" aria-label="교통사고후유증 진료" style="background-image: url('aftereffect.jpg');"></div>
+                </div>
+
+                <!-- Panel 5 -->
+                <div id="tab-5" class="tab-panel">
+                    <div class="panel-info">
+                        <h3>개별 맞춤 한약 / 공진단</h3>
+                        <p>엄선된 청정 한약재만을 고집하여 환자 개개인의 체질과 건강 상태에 맞춰 정성껏 조제합니다. 지친 체력과 면역력을 회복하는 든든한 보약이 되어드립니다.</p>
+                        <div class="panel-features">
+                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 식약처 인증 청정 한약재 사용</div>
+                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 원내 직접 탕전으로 신뢰성 확보</div>
+                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 체력 증진을 위한 프리미엄 공진단</div>
+                        </div>
+                        <a href="7.html" class="panel-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="panel-img" role="img" aria-label="맞춤한약 진맥" style="background-image: url('herbal.jpg');"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Health Column Section -->
+    <section class="column-section">
+        <div class="section-header">
+            <h2>안준석 원장의 건강 칼럼</h2>
+            <p>풍부한 임상 경험을 바탕으로 알기 쉽게 전해드리는 한의학 이야기입니다.</p>
+        </div>
+        <div class="column-grid" id="latest-columns-grid">
+            <!-- 자바스크립트가 데이터를 불러와 이곳에 자동으로 카드를 생성합니다 -->
+        </div>
+    </section>
+
+    <section class="wiki-wrap"><details class="ahn-wiki" id="ahn-wiki-main"><summary>영등포한의원 진료 정보 자세히 보기</summary><article class="aw-content" aria-label="영등포한의원 진료 및 의학 정보 안내">
+    <div class="aw-head"><h2>영등포한의원</h2>
     <p>영등포한의원은 서울 영등포 일대의 한의원 진료기관을 찾거나 디스크, 교통사고, 이명, 다이어트 등 질환 정보와 한방 시술을 확인할 때 주로 사용하는 지역 검색어다. 환자들은 통증의 일시적 완화를 원하는 경우와 만성적인 체질 개선 및 구조적 교정을 원하는 경우 등 방문 목적이 다양하다. 따라서 현재 겪고 있는 증상의 원인을 먼저 살피고, 의료진의 전문분야, 진료 범위, 부작용 안내, 실제 비용 등을 함께 검토해야 한다.</p>
     <p>이 문서는 안준석한의원 공식 홈페이지에 안내된 주요 진료 분야를 바탕으로, 한방 진료의 원리, 추나 및 침구 치료, 맞춤 한약 처방의 과정 등을 일반적인 의학·한의학 정보로 설명한다. 개인별 치료 가능 여부와 구체적인 치료 기간, 비용 등은 실제 진맥과 상담을 통해 결정되어야 한다.</p>
-    <div class="aw-box"><p><strong>먼저 확인하실 사항</strong></p><p>단순한 근육통인지 신경을 압박하는 디스크 질환인지, 혹은 구조적 문제가 아닌 내부 장부의 기혈 순환 저하인지 감별하는 것이 우선이다. 통증을 억제하는 시술보다 자신의 체형과 체질 상태를 정확히 파악하고, 장기적인 회복과 재발 방지를 목표로 치료 계획을 세우는 것이 중요하다.</p></div></header>
+    <div class="aw-box"><p><strong>먼저 확인하실 사항</strong></p><p>단순한 근육통인지 신경을 압박하는 디스크 질환인지, 혹은 구조적 문제가 아닌 내부 장부의 기혈 순환 저하인지 감별하는 것이 우선이다. 통증을 억제하는 시술보다 자신의 체형과 체질 상태를 정확히 파악하고, 장기적인 회복과 재발 방지를 목표로 치료 계획을 세우는 것이 중요하다.</p></div></div>
     
     <nav class="aw-toc" id="aw-wiki-toc" aria-label="영등포한의원 전체 목차"><strong>목차</strong><ol>
     <li><a href="#aw-wiki-s1">1. 영등포한의원의 개요와 의료기관 선택</a><ol class="aw-sub">
@@ -580,7 +787,7 @@
     <p>침을 맞은 부위가 묵직하거나(득기 반응) 드물게 미세한 멍이 들 수 있으며 며칠 내로 자연스럽게 사라진다. 추나요법을 받은 당일이나 다음 날은 평소 쓰지 않던 근육이 교정되면서 일시적인 몸살 기운이나 뻐근함이 있을 수 있다. 시술 당일 무거운 물건을 들거나 과격한 운동은 피해야 한다.</p>
     </div>
     <div class="aw-subsection" id="aw-wiki-s7-4"><h4>7.4. 진료시간·위치 및 주차 안내</h4>
-    <p>안준석한의원은 영등포(영등포로 200)에 위치해 있으며, 직장인들의 편의를 위해 야간 진료나 주말 진료를 병행할 수 있다. 방문 전 네이버 예약이나 전화를 통해 변동될 수 있는 최신 진료 시간과 주차 가능 여부를 확인하고 내원하는 것을 권장한다.</p>
+    <p>안준석한의원은 서울특별시 영등포구 당산로 83, 한화포레나당산 1층 108호(영등포구청역 2·5호선 4번 출구 도보 5분)에 있으며, 365일 진료한다. 평일은 오전 9시 30분부터 오후 8시까지(점심시간 오후 1시~2시), 토·일·공휴일은 오전 9시 30분부터 오후 4시까지(점심시간 없음) 진료한다. 방문 전 네이버 예약이나 전화를 통해 변동될 수 있는 최신 진료 시간과 주차 가능 여부를 확인하고 내원하는 것을 권장한다.</p>
     </div>
     <a class="aw-return" href="#aw-wiki-toc">목차로 돌아가기</a></section>
     
@@ -618,189 +825,25 @@
     </ul></div>
     <a class="aw-return" href="#aw-wiki-toc">목차로 돌아가기</a></section>
     
-    <footer class="aw-foot"><p>이 문서는 환자들의 이해를 돕기 위해 안준석한의원의 진료 과목과 일반적인 한의학 건강 정보를 정리한 것입니다. 제시된 정보가 개별 질환에 대한 절대적인 진단이나 완치를 보장하지 않으며, 체질과 증상에 따라 치료 결과나 비용은 달라질 수 있습니다. 정확한 진단과 치료 방향은 예약 후 내원하시어 원장님의 진료를 통해 확인하시기 바랍니다. (예약 및 문의: 02-123-4567)</p></footer></article></details>
-
-    <!-- Header -->
-    <header>
-        <a href="index.html" class="logo-container">
-            <div class="logo-box">
-                <div>安漢</div><div>浚醫</div><div>哲院</div>
-            </div>
-            <div class="logo-text">
-                <span class="logo-title">안준석 한의원</span>
-                <span class="logo-subtitle">Ahn Junseok Oriental Clinic</span>
-            </div>
-        </a>
-
-        <ul class="nav-menu">
-            <li class="nav-item">
-                <a>한의원 소개 <i class="fa-solid fa-chevron-down"></i></a>
-                <div class="dropdown">
-                    <a href="2.html#section-greeting">인사말</a>
-                    <a href="2.html#section-doctor">의료진 소개</a>
-                    <a href="2.html#section-price">치료 금액</a>
-                    <a href="2.html#section-location">오시는 길</a>
-                </div>
-            </li>
-            
-            <li class="nav-item">
-                <a>진료안내 <i class="fa-solid fa-chevron-down"></i></a>
-                <div class="dropdown">
-                    <a href="3.html">목·허리 디스크</a>
-                    <a href="4.html">이명/난청</a>
-                    <a href="5.html">여성/다이어트</a>
-                    <a href="6.html">교통사고후유증</a>
-                    <a href="7.html">맞춤한약</a>
-                </div>
-            </li>
-            
-            <li class="nav-item">
-                <a href="column.html">건강칼럼</a>
-            </li>
-            
-            <li class="nav-item" style="height: auto;">
-                <a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" class="nav-reserve-btn">예약하기</a>
-            </li>
-        </ul>
-    </header>
-
-    <!-- Floating Quick Menu -->
-    <div class="floating-bar">
-        <a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" class="floating-item">
-            <i class="fa-regular fa-calendar-check"></i>
-            <span>예약</span>
-        </a>
-        <a href="column.html" class="floating-item">
-            <i class="fa-solid fa-pen-nib"></i>
-            <span>칼럼</span>
-        </a>
-    </div>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-bg"></div>
-        
-        <div class="hero-content">
-            <span class="hero-subtitle">Ahn Junseok Oriental Clinic</span>
-            <h1 class="hero-title">눈에 보이는 증상 너머,<br>진짜 원인을 찾습니다.</h1>
-            <p class="hero-desc">20년 임상 노하우와 올바른 진료 기준으로<br>환자분들의 편안한 일상을 되찾아 드립니다.</p>
-        </div>
-    </section>
-
-    <!-- Interactive Treatment Section -->
-    <section class="treatments" id="treatments-section">
-        <div class="section-header">
-            <h2>안준석한의원 진료 안내</h2>
-            <p>원하시는 진료 과목을 선택하시면 상세한 치료 내용을 확인하실 수 있습니다.</p>
-        </div>
-        
-        <div class="treatment-container">
-            <div class="treatment-tabs">
-                <button class="tab-btn active" onclick="switchTab(event, 'tab-1')">목·허리 디스크</button>
-                <button class="tab-btn" onclick="switchTab(event, 'tab-2')">이명/난청</button>
-                <button class="tab-btn" onclick="switchTab(event, 'tab-3')">여성/다이어트</button>
-                <button class="tab-btn" onclick="switchTab(event, 'tab-4')">교통사고후유증</button>
-                <button class="tab-btn" onclick="switchTab(event, 'tab-5')">맞춤한약</button>
-            </div>
-
-            <div class="tab-content-wrap">
-                <!-- Panel 1 -->
-                <div id="tab-1" class="tab-panel active">
-                    <div class="panel-info">
-                        <h3>목·허리 디스크 / 통증 클리닉</h3>
-                        <p>정밀한 체형 분석과 도침·추나 요법을 병행하여 통증의 근본적인 원인을 바로잡고 척추의 건강한 정렬을 되찾아 드립니다. 불필요한 시술 없이 신체 자생력을 높이는 안전한 치료를 지향합니다.</p>
-                        <div class="panel-features">
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 골반 및 척추 틀어짐 1:1 체형 분석</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 침도 요법을 통한 급·만성 통증 완화</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 추나 요법으로 근본적인 구조 개선</div>
-                        </div>
-                        <a href="3.html" class="panel-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                    <div class="panel-img" style="background-image: url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=600&q=80');"></div>
-                </div>
-
-                <!-- Panel 2 -->
-                <div id="tab-2" class="tab-panel">
-                    <div class="panel-info">
-                        <h3>이명 / 난청 / 구안와사 클리닉</h3>
-                        <p>귀 울림, 청력 저하, 갑작스러운 안면 마비 증상은 초기 대응이 매우 중요합니다. 원인별 맞춤 한약 처방과 정교한 침구 치료를 통해 신경 회복과 기혈 순환을 집중적으로 돕습니다.</p>
-                        <div class="panel-features">
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 맑고 정교한 원인별 맞춤 한약 처방</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 기혈 순환을 돕는 침·뜸 복합 치료</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 구안와사 골든타임 집중 케어</div>
-                        </div>
-                        <a href="4.html" class="panel-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                    <div class="panel-img" style="background-image: url('https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=600&q=80');"></div>
-                </div>
-
-                <!-- Panel 3 -->
-                <div id="tab-3" class="tab-panel">
-                    <div class="panel-info">
-                        <h3>여성질환 / 한방 다이어트</h3>
-                        <p>생리통, 생리불순, 산후 회복 및 갱년기 증상부터 건강한 체중 감량까지 여성의 몸을 깊이 이해하고 따뜻하게 다스리는 맞춤형 프로그램을 제공합니다.</p>
-                        <div class="panel-features">
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 개인 체질에 맞춘 1:1 청정 한약</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 호르몬 밸런스 및 산후·갱년기 조리</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 무리 없는 요요 방지 다이어트</div>
-                        </div>
-                        <a href="5.html" class="panel-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                    <div class="panel-img" style="background-image: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80');"></div>
-                </div>
-
-                <!-- Panel 4 -->
-                <div id="tab-4" class="tab-panel">
-                    <div class="panel-info">
-                        <h3>교통사고 후유증 클리닉</h3>
-                        <p>사고 직후의 미세한 통증부터 목·허리 충격, 어혈 제거까지 자동차보험 적용을 통해 본인 부담 없이 편안하고 집중적인 회복 치료를 받으실 수 있습니다.</p>
-                        <div class="panel-features">
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 통증을 유발하는 체내 어혈 제거</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 침, 약침, 추나, 맞춤 한약 종합 치료</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 자동차보험 적용으로 비용 부담 최소화</div>
-                        </div>
-                        <a href="6.html" class="panel-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                    <div class="panel-img" style="background-image: url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=600&q=80');"></div>
-                </div>
-
-                <!-- Panel 5 -->
-                <div id="tab-5" class="tab-panel">
-                    <div class="panel-info">
-                        <h3>개별 맞춤 한약 / 공진단</h3>
-                        <p>엄선된 청정 한약재만을 고집하여 환자 개개인의 체질과 건강 상태에 맞춰 정성껏 조제합니다. 지친 체력과 면역력을 회복하는 든든한 보약이 되어드립니다.</p>
-                        <div class="panel-features">
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 식약처 인증 청정 한약재 사용</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 원내 직접 탕전으로 신뢰성 확보</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 체력 증진을 위한 프리미엄 공진단</div>
-                        </div>
-                        <a href="7.html" class="panel-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                    <div class="panel-img" style="background-image: url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=600&q=80');"></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Health Column Section -->
-    <section class="column-section">
-        <div class="section-header">
-            <h2>안준석 원장의 건강 칼럼</h2>
-            <p>풍부한 임상 경험을 바탕으로 알기 쉽게 전해드리는 한의학 이야기입니다.</p>
-        </div>
-        <div class="column-grid" id="latest-columns-grid">
-            <!-- 자바스크립트가 데이터를 불러와 이곳에 자동으로 카드를 생성합니다 -->
-        </div>
-    </section>
+    <div class="aw-foot"><p>이 문서는 환자들의 이해를 돕기 위해 안준석한의원의 진료 과목과 일반적인 한의학 건강 정보를 정리한 것입니다. 제시된 정보가 개별 질환에 대한 절대적인 진단이나 완치를 보장하지 않으며, 체질과 증상에 따라 치료 결과나 비용은 달라질 수 있습니다. 정확한 진단과 치료 방향은 예약 후 내원하시어 원장님의 진료를 통해 확인하시기 바랍니다. (예약 및 문의: 02-2069-2500)</p></div></article></details></section>
 
     <!-- Footer -->
     <footer>
         <div class="footer-container">
             <div class="footer-info">
                 <h3>안준석한의원</h3>
-                <p>주소 : 서울특별시 영등포구 영등포로 200</p>
-                <p>전화번호 : 02-123-4567</p>
-                <p>대표원장 : 안준석 | 사업자등록번호 : 000-00-00000</p>
+                <p>주소 : 서울특별시 영등포구 당산로 83, 한화포레나당산 1층 108호 (영등포구청역 4번 출구 도보 5분)</p>
+                <p>전화번호 : <a href="tel:02-2069-2500" class="footer-tel">02-2069-2500</a></p>
+                <p>대표원장 : 안준석 | 사업자등록번호 : 775-96-01784</p>
+                <p class="footer-links"><a href="2.html#section-location">오시는 길</a> · <a href="2.html#section-price">치료 금액</a> · <a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener">네이버 예약</a></p>
+            </div>
+            <div class="footer-hours">
+                <h4>진료시간 <span>365일 진료</span></h4>
+                <dl>
+                    <dt>평일</dt><dd>오전 9:30 – 오후 8:00</dd>
+                    <dt>토·일·공휴일</dt><dd>오전 9:30 – 오후 4:00 (점심시간 없음)</dd>
+                    <dt>점심시간</dt><dd>오후 1:00 – 2:00 (평일)</dd>
+                </dl>
             </div>
         </div>
         <div class="footer-copyright">
@@ -839,7 +882,7 @@
                     const tempDiv = document.createElement('div');
                     tempDiv.innerHTML = post.content || '';
                     const imgTag = tempDiv.querySelector('img');
-                    const imgUrl = imgTag ? imgTag.src : 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=600&q=80';
+                    const imgUrl = imgTag ? imgTag.src : 'main-bg.jpg';
 
                     const plainText = tempDiv.textContent || tempDiv.innerText || '';
                     const excerpt = plainText.length > 50 ? plainText.substring(0, 50) + '...' : plainText;
