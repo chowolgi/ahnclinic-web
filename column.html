@@ -50,12 +50,7 @@
     </div>
     <div class="cat-tabs" role="tablist" aria-label="칼럼 분류" id="cat-tabs"></div>
     <div class="col-wrap">
-        <div id="feature"></div>
-        <div class="col-grid" id="col-grid">
-            <div class="col-card skeleton"><div class="thumb"></div><h3>불러오는 중</h3><p>불러오는 중입니다</p></div>
-            <div class="col-card skeleton"><div class="thumb"></div><h3>불러오는 중</h3><p>불러오는 중입니다</p></div>
-            <div class="col-card skeleton"><div class="thumb"></div><h3>불러오는 중</h3><p>불러오는 중입니다</p></div>
-        </div>
+        <div class="col-list" id="col-grid" aria-busy="true"><p class="state">칼럼을 불러오는 중입니다…</p></div>
         <nav class="pager" id="pager" aria-label="페이지"></nav>
     </div>
 </main>
@@ -80,16 +75,15 @@
 <script src="assets/site.js"></script>
 <script>
 (async function(){
-    var PER=9,grid=document.getElementById('col-grid'),feat=document.getElementById('feature'),tabs=document.getElementById('cat-tabs'),pager=document.getElementById('pager');
+    var PER=10,grid=document.getElementById('col-grid'),tabs=document.getElementById('cat-tabs'),pager=document.getElementById('pager');
     var qs=new URLSearchParams(location.search),cat=qs.get('cat')||'all',page=Math.max(1,parseInt(qs.get('page')||'1',10)||1),posts=[];
-    function card(p){return '<a class="col-card reveal" href="column-view.html?id='+encodeURIComponent(p.id)+'"><div class="thumb"><img src="'+esc(p.thumb)+'" alt="" loading="lazy"></div><div class="meta"><span class="cat">'+esc(CAT[p.category]||'건강칼럼')+'</span><i></i><span>'+fmtDate(p.created_at)+'</span></div><h3>'+esc(p.title)+'</h3><p>'+esc(p.excerpt)+'</p></a>'}
+    function card(p){var d=fmtDate(p.created_at).split('. ');return '<a href="column-view.html?id='+encodeURIComponent(p.id)+'"><div class="d"><b>'+(d[1]||'')+'.'+(d[2]||'')+'</b><span>'+(d[0]||'')+'</span></div><div><span class="cat">'+esc(CAT[p.category]||'건강칼럼')+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.excerpt)+'</p></div><div class="thumb"><img src="'+esc(p.thumb)+'" alt="" loading="lazy"></div></a>'}
     function render(push){
         var list=cat==='all'?posts:posts.filter(function(p){return p.category===cat});
-        var pages=list.length<=PER+1?1:1+Math.ceil((list.length-PER-1)/PER);if(page>pages)page=pages;
+        var pages=Math.max(1,Math.ceil(list.length/PER));if(page>pages)page=pages;
         tabs.querySelectorAll('button').forEach(function(b){var on=b.dataset.cat===cat;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});
-        if(!list.length){feat.innerHTML='';grid.innerHTML='<p class="state" style="grid-column:1/-1">이 분류에는 아직 칼럼이 없습니다.</p>';pager.innerHTML='';return}
-        var items=page===1?list.slice(0,PER+1):list.slice(PER+1+(page-2)*PER,PER+1+(page-1)*PER);
-        if(page===1){var f=items.shift();feat.innerHTML='<a class="col-feature reveal" href="column-view.html?id='+encodeURIComponent(f.id)+'"><div class="thumb"><img src="'+esc(f.thumb)+'" alt=""></div><div><span class="label">LATEST</span><h2 class="serif">'+esc(f.title)+'</h2><p>'+esc(f.excerpt)+'</p><div class="meta"><span class="cat">'+esc(CAT[f.category]||'건강칼럼')+'</span><i></i><span>'+fmtDate(f.created_at)+'</span></div></div></a>'}else feat.innerHTML='';
+        if(!list.length){grid.innerHTML='<p class="state">이 분류에는 아직 칼럼이 없습니다.</p>';pager.innerHTML='';return}
+        var items=list.slice((page-1)*PER,page*PER);grid.removeAttribute('aria-busy');
         grid.innerHTML=items.map(card).join('');
         var h='<button type="button" data-p="'+(page-1)+'" '+(page===1?'disabled':'')+' aria-label="이전 페이지">‹</button>';
         for(var i=1;i<=pages;i++)h+='<button type="button" data-p="'+i+'" class="'+(i===page?'on':'')+'"'+(i===page?' aria-current="page"':'')+'>'+i+'</button>';
@@ -108,7 +102,7 @@
         tabs.innerHTML=h;
         if(cat!=='all'&&!counts[cat])cat='all';
         render(false);
-    }catch(e){console.error(e);grid.innerHTML='<p class="state" style="grid-column:1/-1">칼럼을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.</p>'}
+    }catch(e){console.error(e);grid.innerHTML='<p class="state">칼럼을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.</p>'}
 })();
 </script>
 </body>
