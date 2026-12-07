@@ -9,346 +9,234 @@
     <meta property="og:site_name" content="안준석한의원">
     <meta property="og:title" content="안준석한의원 | 영등포구청역 한의원">
     <meta property="og:url" content="https://ahnclinic-web.pages.dev/">
-    <meta property="og:image" content="https://ahnclinic-web.pages.dev/main-bg.jpg">
+    <meta property="og:image" content="https://ahnclinic-web.pages.dev/images/main/main_visual_01.jpg">
     <link rel="canonical" href="https://ahnclinic-web.pages.dev/">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"안준석한의원","telephone":"+82-2-2069-2500","url":"https://ahnclinic-web.pages.dev/","image":"https://ahnclinic-web.pages.dev/main-bg.jpg","address":{"@type":"PostalAddress","streetAddress":"당산로 83, 1층 108호","addressLocality":"영등포구","addressRegion":"서울특별시","addressCountry":"KR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:30","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"09:30","closes":"16:00"}]}</script>
-    
-    <!-- 추가된 안준석한의원 SEO 메타태그 (영등포한의원 키워드 집중) -->
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"안준석한의원","telephone":"+82-2-2069-2500","url":"https://ahnclinic-web.pages.dev/","image":"https://ahnclinic-web.pages.dev/images/main/main_visual_01.jpg","address":{"@type":"PostalAddress","streetAddress":"당산로 83, 1층 108호","addressLocality":"영등포구","addressRegion":"서울특별시","addressCountry":"KR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:30","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"09:30","closes":"16:00"}]}</script>
     <meta name='description' content='대표적인 영등포한의원 안준석한의원은 허리 목 디스크, 이명/난청, 여성질환/다이어트, 교통사고후유증 맞춤한약을 환자의 증상과 체질에 맞춰 집중 치료합니다. 꼭 필요한 치료만 권하는 정직한 진료, 지금 상담받아 보세요.' />
     <meta property='og:description' content='대표적인 영등포한의원 안준석한의원은 허리 목 디스크, 이명/난청, 여성질환/다이어트, 교통사고후유증 맞춤한약을 환자의 증상과 체질에 맞춰 집중 치료합니다. 꼭 필요한 치료만 권하는 정직한 진료, 지금 상담받아 보세요.' />
     <meta name='keywords' content='영등포한의원,안준석한의원,영등포 한의원,허리 목 디스크,이명,난청,여성질환,다이어트,교통사고후유증,맞춤한약,영등포 한의원 추천,교통사고 한의원,한의원,허리목디스크이명난청다이어트' />
-
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+    <link rel="preload" as="image" href="images/main/main_visual_01.jpg">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Noto Sans KR', sans-serif;
-            word-break: keep-all;
+        :root{--txt:#3c3c3c;--gold:#B69A7B;--gold2:#c59a5b;--line:#e5e5e5;--bg:#f2f2f2}
+        *{margin:0;padding:0;box-sizing:border-box}
+        html{scroll-behavior:smooth}
+        body{font-family:'SUIT','Noto Sans KR',-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;color:var(--txt);letter-spacing:-0.035em;word-break:keep-all;background:#fff;-webkit-font-smoothing:antialiased}
+        body.noscroll{overflow:hidden}
+        a{color:inherit;text-decoration:none}
+        ul{list-style:none}
+        img{max-width:100%;display:block}
+        button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
+        .serif{font-family:'Noto Serif KR',serif;font-weight:500}
+        .skip{position:absolute;left:-9999px;top:0;z-index:2000;background:#000;color:#fff;padding:10px 16px}
+        .skip:focus{left:0}
+        .inner{max-width:1400px;margin:0 auto;padding:0 40px}
+
+        /* 헤더 */
+        #hd{position:fixed;top:0;left:0;width:100%;z-index:1000;transition:background .3s,box-shadow .3s}
+        .hd-in{max-width:1720px;margin:0 auto;height:96px;padding:0 40px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+        .hd-logo{flex-shrink:0;display:block;position:relative}
+        .hd-logo img{height:48px;width:auto}
+        .hd-logo .logo-b{position:absolute;left:0;top:0;opacity:0}
+        .gnb ul{display:flex;gap:44px}
+        .gnb li{position:relative}
+        .gnb li>a{display:block;font-size:18px;font-weight:500;color:#fff;line-height:96px;transition:color .2s}
+        .gnb li>a:hover{color:var(--gold)}
+        .gnb .sub{position:absolute;top:84px;left:50%;transform:translate(-50%,8px);min-width:150px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 0;box-shadow:0 10px 25px rgba(0,0,0,.08);opacity:0;visibility:hidden;transition:all .25s}
+        .gnb li:hover .sub,.gnb li:focus-within .sub{opacity:1;visibility:visible;transform:translate(-50%,0)}
+        .gnb .sub a{display:block;padding:10px 20px;font-size:15px;color:#555;text-align:center;white-space:nowrap}
+        .gnb .sub a:hover{background:#faf8f3;color:var(--gold)}
+        .hd-menu{width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,.28);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0}
+        .hd-menu span{display:block;width:18px;height:2px;background:#fff;transition:all .3s}
+        #hd.fixed{background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.06)}
+        #hd.fixed .logo-w{opacity:0}
+        #hd.fixed .logo-b{opacity:1}
+        #hd.fixed .gnb li>a{color:var(--txt)}
+        #hd.fixed .gnb li>a:hover{color:var(--gold)}
+        #hd.fixed .hd-menu{background:#999}
+        #hd.open .hd-menu span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+        #hd.open .hd-menu span:nth-child(2){opacity:0}
+        #hd.open .hd-menu span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+        .allmenu{display:none;position:absolute;top:96px;left:0;width:100%;background:#fff;border-top:1px solid var(--line);box-shadow:0 16px 30px rgba(0,0,0,.08);max-height:calc(100vh - 96px);overflow-y:auto}
+        #hd.open .allmenu{display:block}
+        .allmenu-in{max-width:1400px;margin:0 auto;padding:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+        .allmenu h3{font-size:18px;font-weight:700;padding-bottom:12px;margin-bottom:10px;border-bottom:2px solid var(--txt)}
+        .allmenu a{display:block;padding:8px 0;color:#666;font-size:15px}
+        .allmenu a:hover{color:var(--gold)}
+
+        /* 메인 비주얼 */
+        .visual::after{content:"";position:absolute;left:0;right:0;top:0;height:200px;background:linear-gradient(180deg,rgba(0,0,0,.42),rgba(0,0,0,0));z-index:2;pointer-events:none}
+        .visual{position:relative;height:800px;max-height:100vh;min-height:560px;overflow:hidden;background:#ddd}
+        .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1s ease,transform 6s ease;transform:scale(1.04)}
+        .slide.on{opacity:1;transform:scale(1)}
+        .slide::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.18) 45%,rgba(0,0,0,0) 70%)}
+        .slide .txtW{position:absolute;left:0;right:0;top:34%;max-width:1400px;margin:0 auto;padding:0 40px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.25)}
+        .slide .ti{font-size:56px;font-weight:500;line-height:1.5}
+        .slide .ti strong{font-weight:800}
+        .slide .hanja{font-family:'Noto Serif KR',serif;font-weight:400;font-size:.62em;margin-left:6px;opacity:.95}
+        .slide .sub{font-size:32px;font-weight:500;margin-top:6px}
+        .slide.on .txtW{animation:up .9s ease both}
+        @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+        .pager{position:absolute;left:0;right:0;top:calc(34% + 175px);max-width:1400px;margin:0 auto;padding:0 40px;display:flex;align-items:center;gap:14px;color:#fff;font-size:15px;font-weight:600;z-index:5}
+        .pager button{font-size:26px;line-height:1;width:24px;height:30px;color:#fff;opacity:.85}
+        .pager button:hover{opacity:1}
+        .pager .bar{width:110px;height:2px;background:rgba(255,255,255,.35);position:relative;overflow:hidden}
+        .pager .bar i{position:absolute;left:0;top:0;height:100%;width:100%;background:#fff;transform-origin:left;animation:prog 5s linear}
+        @keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+        .pager .tot{opacity:.7}
+
+        /* 주요 진료과목 */
+        .clinic-wrap{position:relative;z-index:10;margin-top:-100px;padding:0 40px}
+        .clinic{max-width:1400px;margin:0 auto;background:var(--bg);border-radius:160px;box-shadow:-4px -4px 20px rgba(60,60,60,.1);display:flex;align-items:center;padding:45px 80px;gap:40px}
+        .clinic>.ti{font-size:28px;line-height:1.5;text-align:center;flex-shrink:0;width:110px}
+        .clinic ul{flex:1;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+        .clinic li a{display:flex;flex-direction:column;align-items:center;gap:14px;transition:transform .25s}
+        .clinic li a:hover{transform:translateY(-6px)}
+        .clinic li img{width:84px;height:84px}
+        .clinic li p{font-size:18px;font-weight:500;text-align:center}
+
+        /* 소개 */
+        .about{padding:140px 0 130px;position:relative;overflow:hidden}
+        .about .inner{display:flex;align-items:center;gap:100px;position:relative}
+        .about .imgW{flex:0 0 680px;max-width:50%;border-radius:4px;overflow:hidden}
+        .about .tag{font-size:28px;margin-bottom:20px}
+        .about .ti{font-size:56px;font-weight:800;line-height:1.4;margin-bottom:36px;letter-spacing:-0.04em}
+        .about .desc{font-size:18px;line-height:1.8;color:#666}
+        .about .badge{position:absolute;right:40px;top:-90px;width:170px;height:170px;animation:spin 24s linear infinite;fill:#c9c9c9;font-size:13.2px;letter-spacing:2.6px;font-family:'Noto Serif KR',serif}
+        @keyframes spin{to{transform:rotate(360deg)}}
+
+        /* 건강칼럼 */
+        .column-section{padding:20px 40px 120px}
+        .sec-head{text-align:center;margin-bottom:50px}
+        .sec-head .ico{display:block;font-size:34px;color:#555;margin-bottom:8px}
+        .sec-head h2{font-size:28px;margin-bottom:14px}
+        .sec-head p{font-size:16px;color:#777}
+        .column-grid{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+        .column-card{display:block;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:box-shadow .3s,transform .3s}
+        .column-card:hover{box-shadow:0 12px 30px rgba(0,0,0,.08);transform:translateY(-4px)}
+        .column-img{aspect-ratio:16/9;background-size:cover;background-position:center;background-color:#f3f3f3}
+        .column-info{padding:26px 28px 24px}
+        .column-info h3{font-size:19px;font-weight:700;line-height:1.45;margin-bottom:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+        .column-info p{font-size:15px;line-height:1.65;color:#777;height:3.3em;overflow:hidden;margin-bottom:14px}
+        .column-info .date{font-size:13px;color:#aaa}
+        .empty{grid-column:1/-1;text-align:center;color:#999;padding:40px 0}
+        .empty a{text-decoration:underline}
+        .more{text-align:center;margin-top:50px}
+        .more a{display:inline-block;padding:16px 44px;border:1px solid var(--txt);border-radius:12px;font-size:16px;color:#777;transition:all .2s}
+        .more a b{color:var(--txt)}
+        .more a:hover{background:var(--txt);color:#fff}
+        .more a:hover b{color:#fff}
+
+        /* 진료시간 */
+        .info{background:var(--bg);padding:70px 0}
+        .info .inner{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;flex-wrap:wrap}
+        .info h3{font-size:24px;margin-bottom:22px}
+        .info h3 em{font-style:normal;color:#4a6fa5}
+        .info dl{display:grid;grid-template-columns:auto 1fr;gap:12px 30px;font-size:16px}
+        .info dt{color:#777}
+        .info dd{font-weight:600}
+        .info .num{display:block;font-size:40px;font-weight:800;margin-bottom:18px;letter-spacing:-0.02em}
+        .info .tel p{font-size:15px;line-height:1.7;color:#666}
+        .info .btns{display:flex;flex-direction:column;gap:10px;align-self:center}
+        .info .btns a{display:block;width:260px;padding:16px;border-radius:12px;border:1px solid var(--txt);background:#fff;text-align:center;font-size:16px;color:#777;transition:all .2s}
+        .info .btns a b{color:var(--txt)}
+        .info .btns .b-blog{border-color:#03c75a}
+        .info .btns .b-blog b{color:#03c75a}
+        .info .btns a:hover{background:var(--txt);color:#fff}
+        .info .btns a:hover b{color:#fff}
+        .info .btns .b-blog:hover{background:#03c75a;border-color:#03c75a}
+
+        /* 하단 */
+        #ft{background:#333;color:#aaa;padding:50px 0 60px;font-size:14px}
+        #ft .inner{display:flex;align-items:flex-start;gap:40px}
+        .ft-logo{width:150px;height:auto;flex-shrink:0;opacity:.85}
+        .ft-info{flex:1}
+        .ft-info p{line-height:1.9}
+        .ft-info span{margin-right:24px;display:inline-block}
+        .ft-info a{color:#ddd}
+        .ft-info .copy{margin-top:14px;color:#777}
+        .ft-link{display:flex;gap:22px}
+        .ft-link a:hover{color:#fff}
+
+        /* 빠른 메뉴 */
+        .quick{position:fixed;right:30px;top:50%;transform:translateY(-50%);z-index:900;background:#fff;border-radius:40px;box-shadow:0 6px 24px rgba(0,0,0,.12);padding:18px 10px;display:flex;flex-direction:column;align-items:center;gap:16px}
+        .quick a{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;line-height:1.3;text-align:center;color:#555;width:56px}
+        .quick a i{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:15px;color:#333;transition:all .2s}
+        .quick a:hover i{background:var(--gold);border-color:var(--gold);color:#fff}
+        .quick .q-tel{display:none}
+        .q-top{width:40px;height:40px;border-radius:50%;background:#999;color:#fff;font-size:20px;line-height:1;padding-top:8px}
+
+        /* 위키 영역 여백 */
+        .wiki-wrap{padding:40px 24px 70px;background:#fff}
+
+        @media(max-width:1400px){
+            .gnb ul{gap:28px}
+            .gnb li>a{font-size:16px}
+            .clinic{padding:40px 50px}
+            .about .inner{gap:60px}
+            .about .ti{font-size:44px}
+            .quick{display:none}
         }
-
-        body {
-            color: #333;
-            background-color: #FDFCF0;
-            line-height: 1.6;
+        @media(max-width:1100px){
+            .gnb{display:none}
+            .allmenu-in{grid-template-columns:repeat(2,1fr)}
+            .clinic{border-radius:40px;flex-direction:column;padding:36px 30px;gap:24px}
+            .clinic>.ti br{display:none}
+            .clinic>.ti{width:auto}
+            .about .inner{flex-direction:column;gap:40px}
+            .about .imgW{flex:none;max-width:100%}
+            .about .badge{display:none}
+            .column-grid{grid-template-columns:repeat(2,1fr)}
+            .quick{display:flex;top:auto;bottom:0;right:0;left:0;transform:none;flex-direction:row;justify-content:space-around;padding:8px 6px calc(8px + env(safe-area-inset-bottom));gap:0;border-radius:16px 16px 0 0;box-shadow:0 -4px 16px rgba(0,0,0,.08)}
+            .quick a{width:auto;flex:1;font-size:11px;gap:3px}
+            .quick a span br{display:none}
+            .quick a i{width:auto;height:22px;border:0;font-size:16px}
+            .quick a:hover i{background:none;color:var(--gold)}
+            body{padding-bottom:64px}
+            .quick .q-tel{display:flex}
+            .q-top{display:none}
         }
-
-        a {
-            text-decoration: none;
-            color: inherit;
+        @media(max-width:768px){
+            .inner,.hd-in{padding:0 20px}
+            .hd-in{height:70px}
+            .hd-logo img{height:38px}
+            .allmenu{top:70px;max-height:calc(100vh - 70px)}
+            .allmenu-in{grid-template-columns:1fr;padding:24px 20px;gap:22px}
+            .visual{height:560px;min-height:0}
+            .slide{background-position:68% center}
+            .slide::before{background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.15) 60%,rgba(0,0,0,.05))}
+            .slide .txtW{top:22%;padding:0 20px}
+            .slide .ti{font-size:34px}
+            .slide .sub{font-size:18px}
+            .pager{top:auto;bottom:130px;padding:0 20px}
+            .clinic-wrap{margin-top:-80px;padding:0 16px}
+            .clinic{padding:28px 16px;border-radius:28px}
+            .clinic>.ti{font-size:22px}
+            .clinic ul{grid-template-columns:repeat(3,1fr);row-gap:22px}
+            .clinic li img{width:64px;height:64px}
+            .clinic li p{font-size:14px}
+            .about{padding:70px 0}
+            .about .tag{font-size:20px}
+            .about .ti{font-size:34px}
+            .about .desc{font-size:16px}
+            .about .desc br{display:none}
+            .column-section{padding:10px 20px 80px}
+            .column-grid{grid-template-columns:1fr;gap:20px}
+            .info{padding:50px 0}
+            .info .inner{flex-direction:column}
+            .info .num{font-size:32px}
+            .info .btns{align-self:stretch}
+            .info .btns a{width:100%}
+            #ft{padding-bottom:50px}
+            #ft .inner{flex-direction:column;gap:20px}
+            .ft-link{flex-wrap:wrap}
         }
-
-        ul, li {
-            list-style: none;
-        }
-
-        /* Header & Dropdown Menu */
-        header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 40px;
-            height: 96px; 
-            background-color: rgba(253, 252, 240, 0.95);
-            backdrop-filter: blur(10px);
-            z-index: 1000;
-            border-bottom: 1px solid #EBE7D9;
-        }
-
-        .logo-container {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            cursor: pointer;
-        }
-
-        .logo-box {
-            width: 40px;
-            height: 40px;
-            border: 1px solid #B69A7B;
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: center;
-            padding: 4px;
-            color: #B69A7B;
-            font-family: 'Nanum Myeongjo', serif;
-            font-size: 10px;
-            line-height: 1;
-            text-align: center;
-        }
-
-        .logo-box div { width: 50%; }
-
-        .logo-text {
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        .logo-title {
-            font-family: 'Nanum Myeongjo', serif;
-            font-size: 24px;
-            font-weight: 700;
-            color: #333;
-            letter-spacing: 2px;
-        }
-
-        .logo-subtitle {
-            font-size: 10px;
-            color: #B69A7B;
-            letter-spacing: 1px;
-            margin-top: 2px;
-            text-transform: uppercase;
-        }
-
-        .nav-menu {
-            display: flex;
-            align-items: center;
-            gap: 50px; 
-        }
-
-        .nav-item {
-            position: relative;
-            height: 96px;
-            display: flex;
-            align-items: center;
-        }
-
-        .nav-item > a {
-            font-size: 16px;
-            font-weight: 500;
-            color: #555;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            transition: color 0.3s;
-            cursor: pointer;
-        }
-
-        .nav-item > a:hover {
-            color: #B69A7B;
-        }
-
-        .nav-item > a i {
-            font-size: 11px;
-            color: #888;
-            transition: transform 0.3s;
-        }
-
-        .nav-item:hover > a i {
-            transform: rotate(180deg);
-            color: #B69A7B;
-        }
-
-        .dropdown {
-            position: absolute;
-            top: 85px; 
-            left: 50%;
-            transform: translateX(-50%) translateY(10px);
-            background: #fff;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.06);
-            border: 1px solid #EBE7D9;
-            border-radius: 8px;
-            width: max-content;
-            min-width: 140px;
-            opacity: 0;
-            visibility: hidden;
-            transition: all 0.3s ease;
-            display: flex;
-            flex-direction: column;
-            padding: 10px 0;
-            z-index: 100;
-        }
-
-        .nav-item:hover .dropdown {
-            opacity: 1;
-            visibility: visible;
-            transform: translateX(-50%) translateY(0);
-        }
-
-        .dropdown a {
-            padding: 12px 20px;
-            font-size: 14px;
-            color: #666;
-            font-weight: 400;
-            transition: all 0.2s;
-            display: block;
-            text-align: center;
-        }
-
-        .dropdown a:hover {
-            background-color: #FDFCF0;
-            color: #B69A7B;
-            font-weight: 500;
-        }
-
-        .nav-reserve-btn {
-            background-color: #2c2c2c;
-            color: #fff !important;
-            padding: 12px 28px !important;
-            border-radius: 30px;
-            font-size: 15px !important;
-            font-weight: 500 !important;
-            transition: all 0.3s ease;
-            letter-spacing: 0.5px;
-        }
-
-        .nav-reserve-btn:hover {
-            background-color: #B69A7B;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(182, 154, 123, 0.3);
-        }
-
-        /* Floating Quick Menu */
-        .floating-bar {
-            position: fixed; right: 24px; bottom: 24px;
-            background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border-radius: 12px;
-            display: flex; flex-direction: column; z-index: 999; overflow: hidden; border: 1px solid #EBE7D9;
-        }
-        .floating-item {
-            width: 64px; height: 64px; display: flex; flex-direction: column; align-items: center;
-            justify-content: center; gap: 6px; font-size: 12px; font-weight: 500; color: #555;
-            border-bottom: 1px solid #f9f9f9; transition: all 0.3s;
-        }
-        .floating-item:last-child { border-bottom: none; }
-        .floating-item i { font-size: 18px; color: #2c2c2c; }
-        .floating-item:hover { background-color: #B59A58; color: #fff; }
-        .floating-item:hover i { color: #fff; }
-
-        /* Hero Section */
-        .hero {
-            position: relative; 
-            height: 100vh;
-            display: flex; 
-            align-items: center; 
-            padding-left: 10%;
-            overflow: hidden;
-        }
-
-        .hero-bg {
-            position: absolute;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url('main-bg.jpg') center/cover no-repeat;
-            z-index: 1;
-            animation: kenBurns 15s ease-in-out infinite alternate;
-        }
-
-        @keyframes kenBurns {
-            0% { transform: scale(1); }
-            100% { transform: scale(1.08); }
-        }
-
-        .hero-content { 
-            position: relative;
-            z-index: 10;
-            color: #fff; 
-            max-width: 700px; 
-        }
-        .hero-subtitle { font-size: 14px; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 20px; color: #E2C77D; font-weight: 600; display: inline-block;}
-        .hero-title { font-size: 52px; font-family: 'Nanum Myeongjo', serif; font-weight: 700; line-height: 1.2; margin-bottom: 25px; letter-spacing: -1px; text-shadow: 0 2px 10px rgba(0,0,0,0.2); }
-        .hero-desc { font-size: 18px; font-weight: 300; line-height: 1.6; color: #eee; margin-bottom: 40px; }
-
-        /* Section Common */
-        section { padding: 120px 0; }
-        .section-header { text-align: center; margin-bottom: 60px; }
-        .section-header h2 { font-size: 38px; font-family: 'Nanum Myeongjo', serif; font-weight: 700; color: #2c2c2c; letter-spacing: -1px; margin-bottom: 15px; }
-        .section-header p { font-size: 16px; color: #666; }
-
-        .treatments { background-color: #fff; position: relative; z-index: 10; }
-        .treatment-container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
-        .treatment-tabs { display: flex; justify-content: safe center; gap: 20px; border-bottom: 2px solid #EBE7D9; margin-bottom: 50px; overflow-x: auto; padding-bottom: 0; }
-        .tab-btn {
-            background: none; border: none; font-size: 18px; font-weight: 600; color: #999;
-            padding: 15px 25px; cursor: pointer; position: relative; white-space: nowrap; transition: color 0.3s;
-        }
-        .tab-btn::after {
-            content: ''; position: absolute; bottom: -2px; left: 0; width: 100%; height: 3px;
-            background-color: transparent; transition: background-color 0.3s;
-        }
-        .tab-btn:hover, .tab-btn.active { color: #2c2c2c; }
-        .tab-btn.active::after { background-color: #B59A58; }
-
-        .tab-content-wrap { background: #FDFCF0; border-radius: 16px; padding: 60px; box-shadow: 0 10px 30px rgba(0,0,0,0.03); border: 1px solid #EBE7D9; }
-        .tab-panel { display: none; animation: fadeIn 0.5s ease forwards; }
-        .tab-panel.active { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
-        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
-
-        .panel-info h3 { font-size: 30px; font-weight: 700; color: #2c2c2c; margin-bottom: 20px; }
-        .panel-info p { font-size: 16px; color: #555; line-height: 1.8; margin-bottom: 30px; }
-        .panel-features { display: flex; flex-direction: column; gap: 12px; margin-bottom: 35px; }
-        .panel-feature-item { display: flex; align-items: center; gap: 10px; font-size: 15px; color: #333; font-weight: 500; }
-        .panel-feature-item i { color: #B59A58; }
-        .panel-btn {
-            display: inline-flex; align-items: center; gap: 10px; background: #2c2c2c; color: #fff;
-            padding: 14px 28px; border-radius: 8px; font-size: 15px; font-weight: 600; transition: background 0.3s;
-        }
-        .panel-btn:hover { background: #B59A58; color: #fff; }
-        .panel-img { width: 100%; height: 350px; background-size: cover; background-position: center; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
-
-        /* Health Column Section */
-        .column-section { background-color: #FDFCF0; position: relative; z-index: 10; border-top: 1px solid #EBE7D9; }
-        .column-grid { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
-        .column-card { background: #fff; border-radius: 12px; overflow: hidden; border: 1px solid #EBE7D9; transition: all 0.3s; }
-        .column-card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.06); border-color: #B59A58; }
-        
-        .column-img { 
-            height: 220px !important; 
-            background-size: cover !important; 
-            background-position: center !important; 
-            background-repeat: no-repeat !important;
-        }
-        
-        .column-info { padding: 30px; }
-        .column-date { font-size: 13px; color: #999; margin-bottom: 10px; }
-        .column-title { font-size: 18px; font-weight: 700; color: #2c2c2c; margin-bottom: 15px; line-height: 1.4; }
-        .column-desc { font-size: 14px; color: #666; line-height: 1.6; }
-
-        footer { background-color: #1a1a1a; color: #888; padding: 80px 50px 40px; font-size: 14px; position: relative; z-index: 10; }
-        .footer-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid #333; padding-bottom: 50px; margin-bottom: 40px; }
-        .footer-info h3 { color: #FDFCF0; font-size: 20px; font-weight: 700; margin-bottom: 20px; }
-        .footer-info p { line-height: 1.8; margin-bottom: 5px; }
-        .footer-info a { color: #ccc; text-decoration: none; }
-        .footer-info a:hover, .footer-tel { color: #FDFCF0; }
-        .footer-links { margin-top: 12px; }
-        .footer-hours h4 { color: #FDFCF0; font-size: 16px; margin-bottom: 16px; }
-        .footer-hours h4 span { color: #B69A7B; font-size: 13px; font-weight: 500; margin-left: 6px; }
-        .footer-hours dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 20px; line-height: 1.6; }
-        .footer-hours dt { color: #aaa; }
-        @media (max-width: 768px) { .footer-container { flex-direction: column; gap: 36px; } }
-        .footer-copyright { max-width: 1200px; margin: 0 auto; text-align: center; font-size: 13px; color: #555; }
-
-        .menu-toggle { display: none; width: 44px; height: 44px; align-items: center; justify-content: center; background: none; border: 0; font-size: 22px; color: #2c2c2c; cursor: pointer; }
-        @media(max-width: 1024px) {
-            .tab-panel.active { grid-template-columns: 1fr; gap: 30px; }
-            .column-grid { grid-template-columns: 1fr; }
-            header { padding: 0 20px; }
-            .nav-menu { display: none; }
-            .menu-toggle { display: flex; }
-            header.open .nav-menu { display: flex; flex-direction: column; align-items: stretch; gap: 0; position: absolute; top: 100%; left: 0; width: 100%; background: #fff; border-top: 1px solid #EBE7D9; box-shadow: 0 10px 25px rgba(0,0,0,0.08); padding: 10px 20px 20px; max-height: calc(100vh - 70px); overflow-y: auto; }
-            header.open .nav-item { height: auto; display: block; }
-            header.open .nav-item > a { padding: 14px 4px; display: block; border-bottom: 1px solid #f3f0e6; }
-            header.open .nav-item > a i { display: none; }
-            header.open .dropdown { position: static; transform: none; opacity: 1; visibility: visible; box-shadow: none; border: 0; padding: 0 0 6px 12px; width: auto; }
-            header.open .dropdown a { text-align: left; padding: 10px 4px; }
-            header.open .nav-reserve-btn { margin-top: 14px; text-align: center; display: block; }
-            .floating-item { width: 56px; height: 56px; font-size: 11px; }
-        }
+        @media(prefers-reduced-motion:reduce){.slide,.about .badge,.slide.on .txtW{transition:none;animation:none}}
     </style>
-</head>
-<body>
 
     <style>
     /* 안준석한의원 위키형 본문 — 영등포한의원 키워드 17회 전략적 배치 */
@@ -404,180 +292,130 @@
     .ahn-wiki .aw-links li{margin:7px 0}
     @media(max-width:767px){.ahn-wiki .aw-content{padding:22px 15px;font-size:14px}.ahn-wiki .aw-content h2{font-size:23px}.ahn-wiki .aw-content h3{font-size:20px}.ahn-wiki .aw-content h4{font-size:17px}.ahn-wiki .aw-toc{padding:18px 15px}.ahn-wiki .aw-carousel>li{flex-basis:185px}.ahn-wiki .aw-tile{min-height:235px}.ahn-wiki .aw-tile-media,.ahn-wiki .aw-tile-placeholder{height:119px}.ahn-wiki .aw-box{padding:16px}}
     </style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
 
-    <!-- Header -->
-    <header>
-        <a href="index.html" class="logo-container">
-            <img src="images/logo_ansclinic.png" alt="안준석한의원 Ahn Junseok Oriental Medicine Clinic" width="254" height="56" style="height:48px;width:auto;max-width:60vw;display:block">
+<header id="hd">
+    <div class="hd-in">
+        <a href="index.html" class="hd-logo">
+            <img class="logo-w" src="images/logo_ansclinic_white.png" alt="안준석한의원" width="254" height="56">
+            <img class="logo-b" src="images/logo_ansclinic.png" alt="" aria-hidden="true" width="254" height="56">
         </a>
-
-        <ul class="nav-menu">
-            <li class="nav-item">
-                <a>한의원 소개 <i class="fa-solid fa-chevron-down"></i></a>
-                <div class="dropdown">
-                    <a href="2.html#section-greeting">인사말</a>
-                    <a href="2.html#section-doctor">의료진 소개</a>
-                    <a href="2.html#section-price">치료 금액</a>
-                    <a href="2.html#section-location">오시는 길</a>
-                </div>
-            </li>
-            
-            <li class="nav-item">
-                <a>진료안내 <i class="fa-solid fa-chevron-down"></i></a>
-                <div class="dropdown">
-                    <a href="3.html">목·허리 디스크</a>
-                    <a href="4.html">이명/난청</a>
-                    <a href="5.html">여성/다이어트</a>
-                    <a href="6.html">교통사고후유증</a>
-                    <a href="7.html">맞춤한약</a>
-                </div>
-            </li>
-            
-            <li class="nav-item">
-                <a href="column.html">건강칼럼</a>
-            </li>
-            
-            <li class="nav-item" style="height: auto;">
-                <a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" class="nav-reserve-btn">예약하기</a>
-            </li>
-        </ul>
-        <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" onclick="const h=this.closest('header');const o=h.classList.toggle('open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');this.innerHTML=o?'&#10005;':'&#9776;';">&#9776;</button>
-    </header>
-
-    <!-- Floating Quick Menu -->
-    <div class="floating-bar">
-        <a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" class="floating-item">
-            <i class="fa-regular fa-calendar-check"></i>
-            <span>예약</span>
-        </a>
-        <a href="tel:02-2069-2500" class="floating-item">
-            <i class="fa-solid fa-phone"></i>
-            <span>전화</span>
-        </a>
-        <a href="column.html" class="floating-item">
-            <i class="fa-solid fa-pen-nib"></i>
-            <span>칼럼</span>
-        </a>
+        <nav class="gnb" aria-label="주 메뉴">
+            <ul>
+                <li><a href="2.html">한의원 소개</a>
+                    <div class="sub"><a href="2.html#section-greeting">인사말</a><a href="2.html#section-doctor">의료진 소개</a><a href="2.html#section-price">치료 금액</a><a href="2.html#section-location">오시는 길</a></div></li>
+                <li><a href="3.html">목·허리 디스크</a></li>
+                <li><a href="4.html">이명/난청</a></li>
+                <li><a href="5.html">여성질환/다이어트</a></li>
+                <li><a href="6.html">교통사고후유증</a></li>
+                <li><a href="7.html">맞춤한약</a></li>
+                <li><a href="column.html">건강칼럼</a></li>
+            </ul>
+        </nav>
+        <button class="hd-menu" type="button" aria-label="전체 메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
+    <div class="allmenu" id="allmenu">
+        <div class="allmenu-in">
+            <div><h3>한의원 소개</h3><a href="2.html#section-greeting">인사말</a><a href="2.html#section-doctor">의료진 소개</a><a href="2.html#section-price">치료 금액</a><a href="2.html#section-location">오시는 길</a></div>
+            <div><h3>진료안내</h3><a href="3.html">목·허리 디스크</a><a href="4.html">이명/난청</a><a href="5.html">여성질환/다이어트</a><a href="6.html">교통사고후유증</a><a href="7.html">맞춤한약</a></div>
+            <div><h3>커뮤니티</h3><a href="column.html">건강칼럼</a><a href="notice.html">공지사항</a></div>
+            <div><h3>예약·문의</h3><a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener">네이버 예약</a><a href="tel:02-2069-2500">02-2069-2500</a><a href="https://blog.naver.com/odoc" target="_blank" rel="noopener">네이버 블로그</a></div>
+        </div>
+    </div>
+</header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-bg"></div>
-        
-        <div class="hero-content">
-            <span class="hero-subtitle">Ahn Junseok Oriental Clinic</span>
-            <h1 class="hero-title">눈에 보이는 증상 너머,<br>진짜 원인을 찾습니다.</h1>
-            <p class="hero-desc">20년 임상 노하우와 올바른 진료 기준으로<br>환자분들의 편안한 일상을 되찾아 드립니다.</p>
+<main id="main">
+    <!-- 메인 비주얼 -->
+    <section class="visual" aria-label="메인 비주얼">
+        <div class="slides">
+            <div class="slide on" style="background-image:url('images/main/main_visual_01.jpg')">
+                <div class="txtW"><p class="ti"><strong>이침대도</strong> <span class="hanja">以針代刀</span></p><p class="sub">침도를 사용하여 메스를 대신한다</p></div>
+            </div>
+            <div class="slide" style="background-image:url('images/main/main_visual_02.jpg')">
+                <div class="txtW"><p class="ti"><strong>추나요법</strong></p><p class="sub">틀어진 척추와 관절의 균형을 살핍니다</p></div>
+            </div>
+            <div class="slide" style="background-image:url('images/main/main_visual_03.jpg')">
+                <div class="txtW"><p class="ti"><strong>개별 맞춤 한약</strong></p><p class="sub">진찰을 통해 체질과 증상에 맞춰 처방합니다</p></div>
+            </div>
+            <div class="slide" style="background-image:url('images/main/main_visual_04.jpg')">
+                <div class="txtW"><p class="ti"><strong>한방 다이어트</strong></p><p class="sub">체질에 맞춘 건강한 체중 관리</p></div>
+            </div>
+            <div class="slide" style="background-image:url('images/main/main_visual_05.jpg')">
+                <div class="txtW"><p class="ti"><strong>이명/구안와사</strong></p><p class="sub">귀 울림과 안면 마비, 증상이 시작되면 빨리 진료받으세요</p></div>
+            </div>
+        </div>
+        <div class="pager">
+            <button type="button" class="prev" aria-label="이전 슬라이드">&#8249;</button>
+            <span class="cur">01</span><span class="bar"><i></i></span><span class="tot">05</span>
+            <button type="button" class="next" aria-label="다음 슬라이드">&#8250;</button>
         </div>
     </section>
 
-    <!-- Interactive Treatment Section -->
-    <section class="treatments" id="treatments-section">
-        <div class="section-header">
-            <h2>안준석한의원 진료 안내</h2>
-            <p>원하시는 진료 과목을 선택하시면 상세한 치료 내용을 확인하실 수 있습니다.</p>
-        </div>
-        
-        <div class="treatment-container">
-            <div class="treatment-tabs">
-                <button class="tab-btn active" onclick="switchTab(event, 'tab-1')">목·허리 디스크</button>
-                <button class="tab-btn" onclick="switchTab(event, 'tab-2')">이명/난청</button>
-                <button class="tab-btn" onclick="switchTab(event, 'tab-3')">여성/다이어트</button>
-                <button class="tab-btn" onclick="switchTab(event, 'tab-4')">교통사고후유증</button>
-                <button class="tab-btn" onclick="switchTab(event, 'tab-5')">맞춤한약</button>
-            </div>
-
-            <div class="tab-content-wrap">
-                <!-- Panel 1 -->
-                <div id="tab-1" class="tab-panel active">
-                    <div class="panel-info">
-                        <h3>목·허리 디스크 / 통증 클리닉</h3>
-                        <p>정밀한 체형 분석과 도침·추나 요법을 병행하여 통증의 근본적인 원인을 바로잡고 척추의 건강한 정렬을 되찾아 드립니다. 불필요한 시술 없이 신체 자생력을 높이는 안전한 치료를 지향합니다.</p>
-                        <div class="panel-features">
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 골반 및 척추 틀어짐 1:1 체형 분석</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 도침(침도) 요법을 통한 급·만성 통증 완화</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 추나 요법으로 근본적인 구조 개선</div>
-                        </div>
-                        <a href="3.html" class="panel-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                    <div class="panel-img" role="img" aria-label="목·허리 디스크 진료" style="background-image: url('waist.jpg');"></div>
-                </div>
-
-                <!-- Panel 2 -->
-                <div id="tab-2" class="tab-panel">
-                    <div class="panel-info">
-                        <h3>이명 / 난청 / 구안와사 클리닉</h3>
-                        <p>귀 울림, 청력 저하, 갑작스러운 안면 마비 증상은 초기 대응이 매우 중요합니다. 원인별 맞춤 한약 처방과 정교한 침구 치료를 통해 신경 회복과 기혈 순환을 집중적으로 돕습니다.</p>
-                        <div class="panel-features">
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 맑고 정교한 원인별 맞춤 한약 처방</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 기혈 순환을 돕는 침·뜸 복합 치료</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 구안와사 골든타임 집중 케어</div>
-                        </div>
-                        <a href="4.html" class="panel-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                    <div class="panel-img" role="img" aria-label="이명·난청 진료" style="background-image: url('tinnitus.jpg');"></div>
-                </div>
-
-                <!-- Panel 3 -->
-                <div id="tab-3" class="tab-panel">
-                    <div class="panel-info">
-                        <h3>여성질환 / 한방 다이어트</h3>
-                        <p>생리통, 생리불순, 산후 회복 및 갱년기 증상부터 건강한 체중 감량까지 여성의 몸을 깊이 이해하고 따뜻하게 다스리는 맞춤형 프로그램을 제공합니다.</p>
-                        <div class="panel-features">
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 개인 체질에 맞춘 1:1 청정 한약</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 호르몬 밸런스 및 산후·갱년기 조리</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 무리 없는 요요 방지 다이어트</div>
-                        </div>
-                        <a href="5.html" class="panel-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                    <div class="panel-img" role="img" aria-label="여성질환 진료" style="background-image: url('women.jpg');"></div>
-                </div>
-
-                <!-- Panel 4 -->
-                <div id="tab-4" class="tab-panel">
-                    <div class="panel-info">
-                        <h3>교통사고 후유증 클리닉</h3>
-                        <p>사고 직후의 미세한 통증부터 목·허리 충격, 어혈 제거까지 자동차보험 적용을 통해 본인 부담 없이 편안하고 집중적인 회복 치료를 받으실 수 있습니다.</p>
-                        <div class="panel-features">
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 통증을 유발하는 체내 어혈 제거</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 침, 약침, 추나, 맞춤 한약 종합 치료</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 자동차보험 적용으로 비용 부담 최소화</div>
-                        </div>
-                        <a href="6.html" class="panel-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                    <div class="panel-img" role="img" aria-label="교통사고후유증 진료" style="background-image: url('aftereffect.jpg');"></div>
-                </div>
-
-                <!-- Panel 5 -->
-                <div id="tab-5" class="tab-panel">
-                    <div class="panel-info">
-                        <h3>개별 맞춤 한약 / 공진단</h3>
-                        <p>엄선된 청정 한약재만을 고집하여 환자 개개인의 체질과 건강 상태에 맞춰 정성껏 조제합니다. 지친 체력과 면역력을 회복하는 든든한 보약이 되어드립니다.</p>
-                        <div class="panel-features">
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 식약처 인증 청정 한약재 사용</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 원내 직접 탕전으로 신뢰성 확보</div>
-                            <div class="panel-feature-item"><i class="fa-solid fa-check"></i> 체력 증진을 위한 프리미엄 공진단</div>
-                        </div>
-                        <a href="7.html" class="panel-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                    <div class="panel-img" role="img" aria-label="맞춤한약 진맥" style="background-image: url('herbal.jpg');"></div>
-                </div>
-            </div>
+    <!-- 주요 진료과목 -->
+    <section class="clinic-wrap">
+        <div class="clinic">
+            <h2 class="ti serif">주요<br>진료과목</h2>
+            <ul>
+                <li><a href="3.html"><img src="images/main/ico_department_01.png" alt="" width="112" height="112"><p>통증클리닉(도침)</p></a></li>
+                <li><a href="3.html"><img src="images/main/ico_department_02.png" alt="" width="112" height="112"><p>추나요법</p></a></li>
+                <li><a href="7.html"><img src="images/main/ico_department_03.png" alt="" width="112" height="112"><p>개별 맞춤 한약</p></a></li>
+                <li><a href="5.html"><img src="images/main/ico_department_04.png" alt="" width="112" height="112"><p>한방 다이어트</p></a></li>
+                <li><a href="4.html"><img src="images/main/ico_department_05.png" alt="" width="112" height="112"><p>이명/구안와사</p></a></li>
+            </ul>
         </div>
     </section>
 
-    <!-- Health Column Section -->
+    <!-- 소개 -->
+    <section class="about">
+        <div class="inner">
+            <div class="imgW"><img src="images/main/main_img_01.jpg" alt="원장님이 환자에게 침 치료를 하는 모습" width="680" height="414" loading="lazy"></div>
+            <div class="txtW">
+                <p class="tag serif">원인을 바로 알고 접근하기에</p>
+                <h1 class="ti">믿음을 주는 진료<br>효과적인 치료</h1>
+                <p class="desc">방문해주시는 모든 환자분들이 건강과 함께 따뜻한 마음까지 <br>함께 가져가시도록 한결같은 마음으로 늘 최선을 다하겠습니다.</p>
+            </div>
+            <svg class="badge" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="circ" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text><textPath href="#circ">AHN JUNSEOK ORIENTAL MEDICINE CLINIC · AHN JUNSEOK ORIENTAL MEDICINE CLINIC ·</textPath></text></svg>
+        </div>
+    </section>
+
+    <!-- 건강칼럼 -->
     <section class="column-section">
-        <div class="section-header">
-            <h2>안준석 원장의 건강 칼럼</h2>
-            <p>풍부한 임상 경험을 바탕으로 알기 쉽게 전해드리는 한의학 이야기입니다.</p>
+        <div class="sec-head">
+            <span class="ico" aria-hidden="true">&#9998;</span>
+            <h2 class="serif">건강칼럼</h2>
+            <p>안준석 원장이 진료 경험을 바탕으로 알기 쉽게 전하는 한의학 이야기입니다.</p>
         </div>
-        <div class="column-grid" id="latest-columns-grid">
-            <!-- 자바스크립트가 데이터를 불러와 이곳에 자동으로 카드를 생성합니다 -->
-        </div>
+        <div class="column-grid" id="latest-columns-grid"></div>
+        <div class="more"><a href="column.html"><b>건강칼럼</b> 더보기</a></div>
     </section>
 
-    <section class="wiki-wrap"><details class="ahn-wiki" id="ahn-wiki-main"><summary>영등포한의원 진료 정보 자세히 보기</summary><article class="aw-content" aria-label="영등포한의원 진료 및 의학 정보 안내">
+    <!-- 진료시간 / 문의 -->
+    <section class="info">
+        <div class="inner">
+            <div class="time">
+                <h3 class="serif">진료시간 <em>(365일 진료)</em></h3>
+                <dl>
+                    <dt>평&emsp;&emsp;일</dt><dd>오전 9시 30분 - 오후 8시</dd>
+                    <dt>토·일·공휴일</dt><dd>오전 9시 30분 - 오후 4시 (점심시간 없음)</dd>
+                    <dt>점심시간</dt><dd>오후 1시 - 오후 2시</dd>
+                </dl>
+            </div>
+            <div class="tel">
+                <h3 class="serif">문의전화</h3>
+                <a href="tel:02-2069-2500" class="num">02.2069.2500</a>
+                <p>친절 상담 도와드리겠습니다.<br>한결같은 마음으로 늘 최선을 다하겠습니다.</p>
+            </div>
+            <div class="btns">
+                <a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener" class="b-book"><b>네이버 예약</b> 바로가기</a>
+                <a href="https://blog.naver.com/odoc" target="_blank" rel="noopener" class="b-blog"><b>네이버 블로그</b> 바로가기</a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<section class="wiki-wrap"><details class="ahn-wiki" id="ahn-wiki-main"><summary>영등포한의원 진료 정보 자세히 보기</summary><article class="aw-content" aria-label="영등포한의원 진료 및 의학 정보 안내">
     <div class="aw-head"><h2>영등포한의원</h2>
     <p>영등포한의원은 서울 영등포 일대의 한의원 진료기관을 찾거나 디스크, 교통사고, 이명, 다이어트 등 질환 정보와 한방 시술을 확인할 때 주로 사용하는 지역 검색어다. 환자들은 통증의 일시적 완화를 원하는 경우와 만성적인 체질 개선 및 구조적 교정을 원하는 경우 등 방문 목적이 다양하다. 따라서 현재 겪고 있는 증상의 원인을 먼저 살피고, 의료진의 전문분야, 진료 범위, 부작용 안내, 실제 비용 등을 함께 검토해야 한다.</p>
     <p>이 문서는 안준석한의원 공식 홈페이지에 안내된 주요 진료 분야를 바탕으로, 한방 진료의 원리, 추나 및 침구 치료, 맞춤 한약 처방의 과정 등을 일반적인 의학·한의학 정보로 설명한다. 개인별 치료 가능 여부와 구체적인 치료 기간, 비용 등은 실제 진맥과 상담을 통해 결정되어야 한다.</p>
@@ -821,88 +659,71 @@
     
     <div class="aw-foot"><p>이 문서는 환자들의 이해를 돕기 위해 안준석한의원의 진료 과목과 일반적인 한의학 건강 정보를 정리한 것입니다. 제시된 정보가 개별 질환에 대한 절대적인 진단이나 완치를 보장하지 않으며, 체질과 증상에 따라 치료 결과나 비용은 달라질 수 있습니다. 정확한 진단과 치료 방향은 예약 후 내원하시어 원장님의 진료를 통해 확인하시기 바랍니다. (예약 및 문의: 02-2069-2500)</p></div></article></details></section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="footer-container">
-            <div class="footer-info">
-                <h3>안준석한의원</h3>
-                <p>주소 : 서울특별시 영등포구 당산로 83, 한화포레나당산 1층 108호 (영등포구청역 4번 출구 도보 5분)</p>
-                <p>전화번호 : <a href="tel:02-2069-2500" class="footer-tel">02-2069-2500</a></p>
-                <p>대표원장 : 안준석 | 사업자등록번호 : 775-96-01784</p>
-                <p class="footer-links"><a href="2.html#section-location">오시는 길</a> · <a href="2.html#section-price">치료 금액</a> · <a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener">네이버 예약</a></p>
-            </div>
-            <div class="footer-hours">
-                <h4>진료시간 <span>365일 진료</span></h4>
-                <dl>
-                    <dt>평일</dt><dd>오전 9:30 – 오후 8:00</dd>
-                    <dt>토·일·공휴일</dt><dd>오전 9:30 – 오후 4:00 (점심시간 없음)</dd>
-                    <dt>점심시간</dt><dd>오후 1:00 – 2:00 (평일)</dd>
-                </dl>
-            </div>
+<footer id="ft">
+    <div class="inner">
+        <img src="images/logo_ansclinic_white.png" alt="안준석한의원" class="ft-logo" width="254" height="56" loading="lazy">
+        <div class="ft-info">
+            <p><span>주소 : 서울특별시 영등포구 당산로 83 한화포레나당산 108호 안준석한의원</span><span>전화번호 : <a href="tel:02-2069-2500">02-2069-2500</a></span></p>
+            <p><span>대표 : 안준석</span><span>사업자등록번호 : 775-96-01784</span></p>
+            <p class="copy">© 2026 Ahn Junseok Oriental Medical Clinic. All Rights Reserved.</p>
         </div>
-        <div class="footer-copyright">
-            © 2026 Ahn Junseok Oriental Medical Clinic. All Rights Reserved.
-        </div>
-    </footer>
+        <ul class="ft-link">
+            <li><a href="2.html#section-price">치료금액</a></li>
+            <li><a href="7.html">공진단</a></li>
+            <li><a href="2.html#section-location">오시는 길</a></li>
+        </ul>
+    </div>
+</footer>
 
-    <script>
-        function switchTab(evt, tabId) {
-            const panels = document.querySelectorAll('.tab-panel');
-            panels.forEach(panel => panel.classList.remove('active'));
+<aside class="quick" aria-label="빠른 메뉴">
+    <a href="https://m.booking.naver.com/booking/13/bizes/662272" target="_blank" rel="noopener"><i class="fa-regular fa-calendar-check"></i><span>네이버<br>예약</span></a>
+    <a href="https://blog.naver.com/odoc" target="_blank" rel="noopener"><i class="fa-solid fa-n"></i><span>네이버<br>블로그</span></a>
+    <a href="tel:02-2069-2500" class="q-tel"><i class="fa-solid fa-phone"></i><span>전화</span></a>
+    <a href="2.html#section-location"><i class="fa-solid fa-location-arrow"></i><span>오시는길</span></a>
+    <button type="button" class="q-top" aria-label="맨 위로">&#8963;</button>
+</aside>
 
-            const buttons = document.querySelectorAll('.tab-btn');
-            buttons.forEach(btn => btn.classList.remove('active'));
+<script>
+(function(){
+    // 헤더: 스크롤 시 흰 배경
+    var hd=document.getElementById('hd');
+    function onScroll(){hd.classList.toggle('fixed',window.scrollY>40||hd.classList.contains('open'));}
+    window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+    // 전체 메뉴
+    var btn=hd.querySelector('.hd-menu');
+    btn.addEventListener('click',function(){var o=hd.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.setAttribute('aria-label',o?'전체 메뉴 닫기':'전체 메뉴 열기');document.body.classList.toggle('noscroll',o);onScroll();});
+    // 메인 슬라이드
+    var slides=[].slice.call(document.querySelectorAll('.visual .slide')),cur=document.querySelector('.pager .cur'),idx=0,timer;
+    function go(n){slides[idx].classList.remove('on');idx=(n+slides.length)%slides.length;slides[idx].classList.add('on');cur.textContent=('0'+(idx+1)).slice(-2);restart();}
+    function restart(){clearInterval(timer);var bar=document.querySelector('.pager .bar i');bar.style.animation='none';bar.offsetWidth;bar.style.animation='';timer=setInterval(function(){go(idx+1)},5000);}
+    document.querySelector('.pager .prev').addEventListener('click',function(){go(idx-1)});
+    document.querySelector('.pager .next').addEventListener('click',function(){go(idx+1)});
+    if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)restart();
+    document.querySelector('.q-top').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+})();
 
-            document.getElementById(tabId).classList.add('active');
-            evt.currentTarget.classList.add('active');
-        }
-
-        async function loadLatestColumns() {
-            try {
-                const response = await fetch('/api/posts');
-                const posts = await response.json();
-                
-                const grid = document.getElementById('latest-columns-grid');
-                grid.innerHTML = '';
-
-                const publishedPosts = posts.filter(post => post.is_published === 1).slice(0, 6);
-
-                if (publishedPosts.length === 0) {
-                    grid.innerHTML = '<p style="grid-column: 1 / -1; text-align: center; color: #999; padding: 40px 0;">등록된 칼럼이 없습니다.</p>';
-                    return;
-                }
-
-                publishedPosts.forEach(post => {
-                    const tempDiv = document.createElement('div');
-                    tempDiv.innerHTML = post.content || '';
-                    const imgTag = tempDiv.querySelector('img');
-                    const imgUrl = imgTag ? imgTag.src : 'main-bg.jpg';
-
-                    const plainText = tempDiv.textContent || tempDiv.innerText || '';
-                    const excerpt = plainText.length > 50 ? plainText.substring(0, 50) + '...' : plainText;
-                    
-                    const dateObj = post.created_at ? new Date(post.created_at) : new Date();
-                    const formattedDate = `${dateObj.getFullYear()}.${String(dateObj.getMonth() + 1).padStart(2, '0')}.${String(dateObj.getDate()).padStart(2, '0')}`;
-
-                    const card = `
-                        <a href="column-view.html?id=${post.id}" class="column-card">
-                            <div class="column-img" style="background-image: url('${imgUrl}');"></div>
-                            <div class="column-info">
-                                <div class="column-date">${formattedDate}</div>
-                                <h3 class="column-title" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${post.title}</h3>
-                                <p class="column-desc">${excerpt}</p>
-                            </div>
-                        </a>
-                    `;
-                    grid.insertAdjacentHTML('beforeend', card);
-                });
-            } catch (error) {
-                console.error('칼럼 로드 실패:', error);
-                document.getElementById('latest-columns-grid').innerHTML = '<p style="grid-column: 1 / -1; text-align: center; color: #ff6b6b; padding: 40px 0;">칼럼을 불러오는 중 오류가 발생했습니다.</p>';
-            }
-        }
-
-        document.addEventListener('DOMContentLoaded', loadLatestColumns);
-    </script>
+async function loadLatestColumns(){
+    var grid=document.getElementById('latest-columns-grid');
+    function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+    try{
+        var posts=await (await fetch('/api/posts')).json();
+        var list=posts.filter(function(p){return p.is_published===1}).slice(0,6);
+        if(!list.length){grid.innerHTML='<p class="empty">등록된 칼럼이 없습니다.</p>';return;}
+        grid.innerHTML=list.map(function(post){
+            var t=document.createElement('div');t.innerHTML=post.content||'';
+            var img=t.querySelector('img'),imgUrl=img?img.src:'images/main/main_img_01.jpg';
+            var text=(t.textContent||'').replace(/\s+/g,' ').trim();
+            var ex=text.length>70?text.slice(0,70)+'…':text;
+            var d=post.created_at?new Date(post.created_at):new Date();
+            var date=d.getFullYear()+'.'+String(d.getMonth()+1).padStart(2,'0')+'.'+String(d.getDate()).padStart(2,'0');
+            return '<a href="column-view.html?id='+encodeURIComponent(post.id)+'" class="column-card"><div class="column-img" style="background-image:url(\''+esc(imgUrl)+'\')"></div><div class="column-info"><h3>'+esc(post.title)+'</h3><p>'+esc(ex)+'</p><span class="date">'+date+'</span></div></a>';
+        }).join('');
+    }catch(e){
+        console.error('칼럼 로드 실패:',e);
+        grid.innerHTML='<p class="empty">칼럼을 불러오지 못했습니다. <a href="column.html">건강칼럼 페이지</a>에서 확인해 주세요.</p>';
+    }
+}
+document.addEventListener('DOMContentLoaded',loadLatestColumns);
+</script>
 </body>
 </html>
