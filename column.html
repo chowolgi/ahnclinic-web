@@ -77,7 +77,7 @@
 (async function(){
     var PER=10,grid=document.getElementById('col-grid'),tabs=document.getElementById('cat-tabs'),pager=document.getElementById('pager');
     var qs=new URLSearchParams(location.search),cat=qs.get('cat')||'all',page=Math.max(1,parseInt(qs.get('page')||'1',10)||1),posts=[];
-    function card(p){var d=fmtDate(p.created_at).split('. ');return '<a href="column-view.html?id='+encodeURIComponent(p.id)+'"><div class="d"><b>'+(d[1]||'')+'.'+(d[2]||'')+'</b><span>'+(d[0]||'')+'</span></div><div><span class="cat">'+esc(CAT[p.category]||'건강칼럼')+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.excerpt)+'</p></div><div class="thumb"><img src="'+esc(p.thumb)+'" alt="" loading="lazy"></div></a>'}
+    function card(p){var d=fmtDate(p.created_at).split('. ');return '<a href="column-view.html?id='+encodeURIComponent(p.id)+'"><div><span class="cat">'+esc(CAT[p.category]||'건강칼럼')+'<i>·</i><em>'+fmtDate(p.created_at)+'</em></span><h3>'+esc(p.title)+'</h3><p>'+esc(p.excerpt)+'</p></div><div class="thumb"><img src="'+esc(p.thumb)+'" alt="" loading="lazy"></div></a>'}
     function render(push){
         var list=cat==='all'?posts:posts.filter(function(p){return p.category===cat});
         var pages=Math.max(1,Math.ceil(list.length/PER));if(page>pages)page=pages;

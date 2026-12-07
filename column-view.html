@@ -109,7 +109,7 @@
         $('post-nav').innerHTML=(older?'<a href="column-view.html?id='+older.id+'"><small>이전 글</small><b>'+esc(older.title)+'</b></a>':'<span></span>')+(newer?'<a href="column-view.html?id='+newer.id+'"><small>다음 글</small><b>'+esc(newer.title)+'</b></a>':'<span></span>');
         var rel=list.filter(function(p){return p.category===post.category&&String(p.id)!==String(post.id)}).slice(0,3);
         if(rel.length<3)rel=rel.concat(list.filter(function(p){return p.category!==post.category&&String(p.id)!==String(post.id)}).slice(0,3-rel.length));
-        if(rel.length){$('related-grid').innerHTML=rel.map(function(p){var d=fmtDate(p.created_at).split('. ');return '<a href="column-view.html?id='+encodeURIComponent(p.id)+'"><div class="d"><b>'+(d[1]||'')+'.'+(d[2]||'')+'</b><span>'+(d[0]||'')+'</span></div><div><span class="cat">'+esc(CAT[p.category]||'건강칼럼')+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.excerpt||'')+'</p></div><div class="thumb"><img src="'+esc(p.thumb)+'" alt="" loading="lazy"></div></a>'}).join('');$('related').hidden=false;siteReveal()}
+        if(rel.length){$('related-grid').innerHTML=rel.map(function(p){var d=fmtDate(p.created_at).split('. ');return '<a href="column-view.html?id='+encodeURIComponent(p.id)+'"><div><span class="cat">'+esc(CAT[p.category]||'건강칼럼')+'<i>·</i><em>'+fmtDate(p.created_at)+'</em></span><h3>'+esc(p.title)+'</h3><p>'+esc(p.excerpt||'')+'</p></div><div class="thumb"><img src="'+esc(p.thumb)+'" alt="" loading="lazy"></div></a>'}).join('');$('related').hidden=false;siteReveal()}
     }catch(e){console.error(e);fail('글을 불러오지 못했습니다.')}
 })();
 </script>
