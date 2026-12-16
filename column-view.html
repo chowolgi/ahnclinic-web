@@ -102,7 +102,7 @@
         document.title=post.title+' | 안준석한의원 건강칼럼';
         var plain=($('post-body').textContent||'').replace(/\s+/g,' ').trim().slice(0,150);
         var md=document.querySelector('meta[name="description"]');if(md)md.content=plain;
-        var cn=document.querySelector('link[rel="canonical"]');if(cn)cn.href='https://ahnclinic-web.pages.dev/column-view.html?id='+encodeURIComponent(post.id);
+        var cn=document.querySelector('link[rel="canonical"]');if(cn)cn.href='https://ahnclinic-web.pages.dev/column-view?id='+encodeURIComponent(post.id);
         // 이전·다음 글, 관련 글
         var list=await loadPostList(),i=list.findIndex(function(p){return String(p.id)===String(post.id)});
         var newer=i>0?list[i-1]:null,older=i>=0&&i<list.length-1?list[i+1]:null;
