@@ -48,13 +48,13 @@ export async function onRequestGet(context) {
         if (id) {
             // id가 있으면 (수정 화면): 해당 글 1개만 가져오기
             const post = await context.env.DB.prepare(
-                "SELECT * FROM posts WHERE id = ?"
+                context.data.admin ? "SELECT * FROM posts WHERE id = ?" : "SELECT * FROM posts WHERE id = ? AND is_published = 1"
             ).bind(id).first();
             return new Response(JSON.stringify(post), { headers: { "Content-Type": "application/json" } });
         } else {
             // id가 없으면 (목록 화면): 전체 글 가져오기
             const { results } = await context.env.DB.prepare(
-                "SELECT * FROM posts ORDER BY created_at DESC"
+                context.data.admin ? "SELECT * FROM posts ORDER BY created_at DESC" : "SELECT * FROM posts WHERE is_published = 1 ORDER BY created_at DESC"
             ).all();
             return new Response(JSON.stringify(results), { headers: { "Content-Type": "application/json" } });
         }
