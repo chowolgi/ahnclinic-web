@@ -151,25 +151,25 @@ i.ico { display: inline-block; position: relative; font-family: FontAwesome; }
 #footer .snb ul { }
 #footer .snb ul li { display: inline-block; margin: 0px 2px; }
 #footer .snb ul li a { display: inline-block; width: 12px; height: 16px; text-indent: -999999px; }
-#footer .snb ul li.login a { background: url("https://www.ansclinic.co.kr/images/ico_admin_login.png") center center no-repeat; }
-#footer .snb ul li.logout a { background: url("https://www.ansclinic.co.kr/images/ico_admin_logout.png") center center no-repeat; }
-#footer .snb ul li.admin a { background: url("https://www.ansclinic.co.kr/images/ico_admin_login.png") center center no-repeat; }
+#footer .snb ul li.login a { background: url("https://ahnjunseok.cafe24.com/images/ico_admin_login.png") center center no-repeat; }
+#footer .snb ul li.logout a { background: url("https://ahnjunseok.cafe24.com/images/ico_admin_logout.png") center center no-repeat; }
+#footer .snb ul li.admin a { background: url("https://ahnjunseok.cafe24.com/images/ico_admin_login.png") center center no-repeat; }
 #quick { display: block; position: fixed; width: 80px; height: auto; bottom: 50%; right: 2.5em; padding: 1.75em 1em; background: rgb(255, 255, 255); border-radius: 5em; box-shadow: rgba(60, 60, 60, 0.1) 0px 2px 12px; text-align: center; z-index: 98; transform: translateY(50%); transition: bottom 0.3s, transform 0.3s; }
 #quick ul { }
 #quick ul li { margin: 0px auto 1em; }
 #quick ul li:last-child { margin: 0px auto; }
 #quick ul li a { display: block; border-radius: 16px; text-align: center; }
 #quick ul li a i.ico.quick { display: block; width: 40px; height: 40px; margin: 0px auto 0.5em; background: rgb(255, 255, 255); border: 1px solid rgb(208, 217, 221); border-radius: 16px; transition: 0.3s; }
-#quick ul li a i.ico.quick.naverbooking { background: url("https://www.ansclinic.co.kr/images/ico_quick_naverbooking.png") center center / cover rgb(255, 255, 255); }
-#quick ul li a i.ico.quick.naverblog { background: url("https://www.ansclinic.co.kr/images/ico_quick_naverblog.png") center center / cover rgb(255, 255, 255); }
-#quick ul li a i.ico.quick.contact { background: url("https://www.ansclinic.co.kr/images/ico_quick_contact.png") center center / cover rgb(255, 255, 255); }
+#quick ul li a i.ico.quick.naverbooking { background: url("https://ahnjunseok.cafe24.com/images/ico_quick_naverbooking.png") center center / cover rgb(255, 255, 255); }
+#quick ul li a i.ico.quick.naverblog { background: url("https://ahnjunseok.cafe24.com/images/ico_quick_naverblog.png") center center / cover rgb(255, 255, 255); }
+#quick ul li a i.ico.quick.contact { background: url("https://ahnjunseok.cafe24.com/images/ico_quick_contact.png") center center / cover rgb(255, 255, 255); }
 #quick ul li a span { line-height: 1.3; font-size: 0.813em; font-weight: 500; word-break: keep-all; }
 #quick ul li a:focus i.ico.quick, #quick ul li a:hover i.ico.quick { background-color: rgb(226, 233, 235); border-color: rgb(226, 233, 235); }
 #quick .btn_top { display: flex; width: 40px; height: 0px; margin: 0px auto; border-radius: 50%; visibility: hidden; opacity: 0; transform: scaleX(0); transition: 0.3s 0.3s; }
 #quick .btn_top.show { height: 40px; margin: 2em auto 0px; visibility: visible; opacity: 1; transform: scaleX(1); }
 #quick .btn_top button.back_to_top { display: block; width: 100%; height: 100%; margin: 0px auto; background: rgb(184, 181, 177); border-radius: 16px; text-align: center; transition: all, background 0.3s, opacity 0.3s; cursor: pointer; }
 #quick .btn_top button.back_to_top span { }
-#quick .btn_top button.back_to_top span.arrow { display: inline-block; position: absolute; width: 13px; height: 8px; top: 50%; left: 50%; margin: 0px auto; background: url("https://www.ansclinic.co.kr/images/ico_arrow_top.png") center center / 100% 100% no-repeat; transform: translate(-50%, -50%); }
+#quick .btn_top button.back_to_top span.arrow { display: inline-block; position: absolute; width: 13px; height: 8px; top: 50%; left: 50%; margin: 0px auto; background: url("https://ahnjunseok.cafe24.com/images/ico_arrow_top.png") center center / 100% 100% no-repeat; transform: translate(-50%, -50%); }
 #quick .btn_top button.back_to_top:focus, #quick .btn_top button.back_to_top:hover { background: rgb(160, 155, 150); }
 @media (min-width: 1400px) {
   .inner { width: 1300px; }
@@ -258,14 +258,14 @@ i.ico { display: inline-block; position: relative; font-family: FontAwesome; }
   #header .gnb .navPanel .menuArea .menuList > ul > li > a { line-height: 1.2; padding: 1.2em; background: rgb(255, 255, 255); color: rgb(60, 60, 60); font-size: 1.125em; font-weight: 600; outline-offset: -1px; }
   #header .gnb .navPanel .menuArea .menuList > ul > li.hasSub > a { padding: 1.2em 2em 1.2em 1.2em; }
   #header .gnb .navPanel .menuArea .menuList > ul > li > a:focus, #header .gnb .menuArea .menuList > ul > li > a:hover { color: rgb(73, 92, 101); font-weight: 700; }
-  #header .gnb .navPanel .menuArea .menuList > ul > li.hasSub > a::after { content: ""; display: inline-block; position: absolute; width: 13px; height: 8px; top: 50%; right: 1.2em; margin-top: -4px; background: url("https://www.ansclinic.co.kr/images/ico_arrow_bottom_dark.png") center center / 100% auto no-repeat; opacity: 0.3; z-index: 5; }
+  #header .gnb .navPanel .menuArea .menuList > ul > li.hasSub > a::after { content: ""; display: inline-block; position: absolute; width: 13px; height: 8px; top: 50%; right: 1.2em; margin-top: -4px; background: url("https://ahnjunseok.cafe24.com/images/ico_arrow_bottom_dark.png") center center / 100% auto no-repeat; opacity: 0.3; z-index: 5; }
   #header .gnb .navPanel .menuArea .menuList > ul > li.hasSub.open > a { background: rgb(73, 92, 101); border-radius: 16px 16px 0px 0px; color: rgb(255, 255, 255); font-weight: 700; }
-  #header .gnb .navPanel .menuArea .menuList > ul > li.hasSub.open > a::after { background: url("https://www.ansclinic.co.kr/images/ico_arrow_top.png") center center / 100% auto no-repeat; opacity: 1; }
+  #header .gnb .navPanel .menuArea .menuList > ul > li.hasSub.open > a::after { background: url("https://ahnjunseok.cafe24.com/images/ico_arrow_top.png") center center / 100% auto no-repeat; opacity: 1; }
   #header .gnb .navPanel .menuArea .menuList ul ul { display: none; padding: 8px 4px; background: rgb(226, 233, 235); border-radius: 0px 0px 16px 16px; }
   #header .gnb .navPanel .menuArea .menuList ul ul li a { padding: 0.8em 1em; color: rgb(60, 60, 60); font-size: 1em; }
   #header .gnb .navPanel .menuArea .menuList ul ul li a:focus, #header .gnb .navPanel .menuArea .menuList ul ul li a:hover { color: rgb(73, 149, 186); text-decoration: underline; }
-  #header .gnb .navPanel .menuArea .menuList ul li.new a::after { content: ""; display: inline-block; width: 17.8px; height: 17.8px; margin-top: 2px; margin-left: 8px; background: url("https://www.ansclinic.co.kr/images/ico_newlink_dark.png") center center / 100% auto no-repeat; vertical-align: top; }
-  #header .gnb .navPanel .menuArea .menuList ul ul li.new a::after { width: 14px; height: 14px; margin-top: 0px; margin-left: 6px; background: url("https://www.ansclinic.co.kr/images/ico_newlink_dark.png") center center / 100% auto no-repeat; opacity: 0.8; }
+  #header .gnb .navPanel .menuArea .menuList ul li.new a::after { content: ""; display: inline-block; width: 17.8px; height: 17.8px; margin-top: 2px; margin-left: 8px; background: url("https://ahnjunseok.cafe24.com/images/ico_newlink_dark.png") center center / 100% auto no-repeat; vertical-align: top; }
+  #header .gnb .navPanel .menuArea .menuList ul ul li.new a::after { width: 14px; height: 14px; margin-top: 0px; margin-left: 6px; background: url("https://ahnjunseok.cafe24.com/images/ico_newlink_dark.png") center center / 100% auto no-repeat; opacity: 0.8; }
   #header .gnb .navPanel .menuArea .menuList ul ul ul li.new a::after { width: 12px; height: 12px; margin-top: 2px; }
   #header .gnb .navPanel.open { visibility: inherit; opacity: 1; z-index: 0; }
   #header .gnb .navPanel.open .menuArea { right: 0px; opacity: 1; z-index: 0; }
@@ -374,8 +374,8 @@ i.ico { display: inline-block; position: relative; font-family: FontAwesome; }
 .swiper-pagination-bullet-active { background: rgb(236, 156, 31); opacity: 1; }
 .swiper-pagination-bullet-active:focus, .swiper-pagination-bullet-active:hover { }
 .swiper-button-prev, .swiper-button-next { display: inline-block; position: absolute; width: 40px; height: 40px; top: 50%; left: auto; right: auto; margin: -20px 0px 0px; padding: 0px; border: 2px solid rgb(255, 255, 255); border-radius: 16px; transition: 0.2s; }
-.swiper-button-prev { background: url("https://www.ansclinic.co.kr/images/ico_arrow_left.png") left 48% center / 25% auto no-repeat; }
-.swiper-button-next { background: url("https://www.ansclinic.co.kr/images/ico_arrow_right.png") right 48% center / 25% auto no-repeat; }
+.swiper-button-prev { background: url("https://ahnjunseok.cafe24.com/images/ico_arrow_left.png") left 48% center / 25% auto no-repeat; }
+.swiper-button-next { background: url("https://ahnjunseok.cafe24.com/images/ico_arrow_right.png") right 48% center / 25% auto no-repeat; }
 .swiper-button-prev:focus, .swiper-button-prev:hover { background-color: transparent; opacity: 0.8; }
 .swiper-button-next:focus, .swiper-button-next:hover { background-color: transparent; opacity: 0.8; }
 .swiper-button-prev.swiper-button-disabled, .swiper-button-next.swiper-button-disabled { opacity: 1; background-position: center bottom !important; }
@@ -410,13 +410,13 @@ i.ico { display: inline-block; position: relative; font-family: FontAwesome; }
 #mainContents .area01, #mainContents .area02, #mainContents .area03 { clear: both; position: relative; width: 100%; margin: 0px auto; padding: 7.5em 0px; overflow: hidden; }
 #mainContents .btnBox { clear: both; text-align: center; }
 #mainContents .btnBox a.more { display: inline-block; min-width: 216px; margin: 0px auto; padding: 1em; border: 1px solid rgb(136, 130, 123); border-radius: 16px; color: rgb(136, 130, 123); text-align: center; }
-#mainContents .btnBox a.more span.moreBtn { display: inline-block; width: 11px; height: 10px; margin-left: 1.125em; background: url("https://www.ansclinic.co.kr/images/ico_arrow_right_blue.png"); transition: 0.3s; }
+#mainContents .btnBox a.more span.moreBtn { display: inline-block; width: 11px; height: 10px; margin-left: 1.125em; background: url("https://ahnjunseok.cafe24.com/images/ico_arrow_right_blue.png"); transition: 0.3s; }
 #mainContents .btnBox a.more.white { color: rgb(255, 255, 255); border-color: rgb(255, 255, 255); }
-#mainContents .btnBox a.more.white span.moreBtn { background: url("https://www.ansclinic.co.kr/images/ico_arrow_right.png"); }
+#mainContents .btnBox a.more.white span.moreBtn { background: url("https://ahnjunseok.cafe24.com/images/ico_arrow_right.png"); }
 #mainContents .btnBox a.more:focus, #mainContents .btnBox a.more:hover { background: rgb(136, 130, 123); color: rgb(255, 255, 255); }
-#mainContents .btnBox a.more:focus span.moreBtn, #mainContents .btnBox a.more:hover span.moreBtn { margin-left: 2em; background: url("https://www.ansclinic.co.kr/images/ico_arrow_right.png"); }
+#mainContents .btnBox a.more:focus span.moreBtn, #mainContents .btnBox a.more:hover span.moreBtn { margin-left: 2em; background: url("https://ahnjunseok.cafe24.com/images/ico_arrow_right.png"); }
 #mainContents .btnBox a.more.white:focus, #mainContents .btnBox a.more.white:hover { background: rgb(255, 255, 255); color: rgb(69, 98, 197); }
-#mainContents .btnBox a.more.white:focus span.moreBtn, #mainContents .btnBox a.more.white:hover span.moreBtn { background: url("https://www.ansclinic.co.kr/images/ico_arrow_right_blue.png"); }
+#mainContents .btnBox a.more.white:focus span.moreBtn, #mainContents .btnBox a.more.white:hover span.moreBtn { background: url("https://ahnjunseok.cafe24.com/images/ico_arrow_right_blue.png"); }
 #mainContents .area01 { overflow: visible; padding: 0px !important; }
 #mainContents .area01 .inner.w1400 { width: 100%; max-width: 1400px; padding: 0px; }
 #mainContents .area01 .clinic { display: flex; align-items: center; gap: 6em; width: 100%; margin: -6.25em auto 0px; padding: 1.75em 7.5em 2.125em; background: rgb(242, 242, 242); border-radius: 10em; box-shadow: rgba(60, 60, 60, 0.1) -4px -4px 20px; }
@@ -446,7 +446,7 @@ i.ico { display: inline-block; position: relative; font-family: FontAwesome; }
 #mainContents .area03 { padding: 0px 0px 6.25em; }
 #mainContents .area03 .board.review { text-align: center; }
 #mainContents .area03 .board.review .conTitle { margin: 0px auto 2.222em; }
-#mainContents .area03 .board.review .conTitle i.ico.review { display: inline-block; width: 40px; height: 40px; margin: 0px auto 1em; background: url("https://www.ansclinic.co.kr/images/main/ico_review.png") center center / cover no-repeat; }
+#mainContents .area03 .board.review .conTitle i.ico.review { display: inline-block; width: 40px; height: 40px; margin: 0px auto 1em; background: url("https://ahnjunseok.cafe24.com/images/main/ico_review.png") center center / cover no-repeat; }
 #mainContents .area03 .board.review .conTitle h4 + p { color: rgb(86, 86, 86); font-size: 1.125em; word-break: keep-all; }
 #mainContents .area03 .board.review .reviewW { width: 100%; }
 #mainContents .area03 .board.review .reviewW ul.list.review { display: flex; position: relative; align-items: stretch; gap: 1.75em; margin: 0px auto 3em; animation: 60s linear 0s infinite normal none running reviewLoop; }
@@ -580,14 +580,14 @@ i.ico { display: inline-block; position: relative; font-family: FontAwesome; }
 /* 서브 */
 #subVisual { clear: both; position: relative; width: 100%; height: 360px; margin: 0px auto; padding: 0px; background: rgb(0, 0, 0); overflow: hidden; box-sizing: border-box; transition: 0.8s; z-index: 0; }
 #subVisual .subBg { clear: both; position: relative; width: 100%; height: 100%; background-color: rgb(86, 86, 86); background-repeat: no-repeat; background-size: cover; overflow: hidden; }
-#subVisual .subBg01 { background-image: url("https://www.ansclinic.co.kr/images/sub/sub_visual_01.jpg"); background-position: center center; }
-#subVisual .subBg02 { background-image: url("https://www.ansclinic.co.kr/images/sub/sub_visual_02.jpg"); background-position: center center; }
-#subVisual .subBg03 { background-image: url("https://www.ansclinic.co.kr/images/sub/sub_visual_03.jpg"); background-position: center center; }
-#subVisual .subBg04 { background-image: url("https://www.ansclinic.co.kr/images/sub/sub_visual_04.jpg"); background-position: center center; }
-#subVisual .subBg05 { background-image: url("https://www.ansclinic.co.kr/images/sub/sub_visual_05.jpg"); background-position: center center; }
-#subVisual .subBg06 { background-image: url("https://www.ansclinic.co.kr/images/sub/sub_visual_06.jpg"); background-position: center center; }
-#subVisual .subBg07 { background-image: url("https://www.ansclinic.co.kr/images/sub/sub_visual_07.jpg"); background-position: center center; }
-#subVisual .subBg98, #subVisual .subBg99, #subVisual .subBgetc, #subVisual .subBgbbs { background-image: url("https://www.ansclinic.co.kr/images/sub/sub_visual_etc.jpg"); background-position: center center; }
+#subVisual .subBg01 { background-image: url("https://ahnjunseok.cafe24.com/images/sub/sub_visual_01.jpg"); background-position: center center; }
+#subVisual .subBg02 { background-image: url("https://ahnjunseok.cafe24.com/images/sub/sub_visual_02.jpg"); background-position: center center; }
+#subVisual .subBg03 { background-image: url("https://ahnjunseok.cafe24.com/images/sub/sub_visual_03.jpg"); background-position: center center; }
+#subVisual .subBg04 { background-image: url("https://ahnjunseok.cafe24.com/images/sub/sub_visual_04.jpg"); background-position: center center; }
+#subVisual .subBg05 { background-image: url("https://ahnjunseok.cafe24.com/images/sub/sub_visual_05.jpg"); background-position: center center; }
+#subVisual .subBg06 { background-image: url("https://ahnjunseok.cafe24.com/images/sub/sub_visual_06.jpg"); background-position: center center; }
+#subVisual .subBg07 { background-image: url("https://ahnjunseok.cafe24.com/images/sub/sub_visual_07.jpg"); background-position: center center; }
+#subVisual .subBg98, #subVisual .subBg99, #subVisual .subBgetc, #subVisual .subBgbbs { background-image: url("https://ahnjunseok.cafe24.com/images/sub/sub_visual_etc.jpg"); background-position: center center; }
 #subVisual .inner { height: 100%; }
 #subVisual .title { position: relative; top: 50%; margin-top: 54px; text-align: center; transform: translateY(-50%); z-index: 2; }
 #subVisual .title h2 { margin: 0px auto; color: rgb(255, 255, 255); font-size: 2.5em; font-weight: 400; word-break: keep-all; text-shadow: rgba(0, 0, 0, 0.2) 1px 1px 2px; }
@@ -602,7 +602,7 @@ i.ico { display: inline-block; position: relative; font-family: FontAwesome; }
 #path ul ul li, #path ul ul li:first-child { border-width: medium; border-style: none; border-color: currentcolor; border-image: none; }
 #path ul li::after { display: none; }
 #path ul li.btnHome { width: 52px; height: 52px; }
-#path ul li.btnHome a { display: block; width: 100%; height: 100%; line-height: 52px; padding: 0px; background: url("https://www.ansclinic.co.kr/images/sub/ico_home.png") center center no-repeat rgb(255, 255, 255); color: transparent; font-size: 0px; text-align: center; box-sizing: border-box; }
+#path ul li.btnHome a { display: block; width: 100%; height: 100%; line-height: 52px; padding: 0px; background: url("https://ahnjunseok.cafe24.com/images/sub/ico_home.png") center center no-repeat rgb(255, 255, 255); color: transparent; font-size: 0px; text-align: center; box-sizing: border-box; }
 #path ul li.btnHome a:focus, #path ul li.btnHome a:hover { background-color: rgb(226, 233, 235); }
 #path ul li.pathDepth1, #path ul li.pathDepth2, #path ul li.pathDepth3, #path ul li.pathDepth4 { }
 #path ul li.pathDepth1 button, #path ul li.pathDepth2 button, #path ul li.pathDepth3 button, #path ul li.pathDepth4 button { position: relative; width: auto; min-width: 240px; height: 52px; line-height: 52px; padding: 0px 40px 0px 20px; background: rgb(255, 255, 255); color: rgb(60, 60, 60); text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; z-index: 3; transition: 0.3s; }
@@ -617,8 +617,8 @@ i.ico { display: inline-block; position: relative; font-family: FontAwesome; }
 #path ul li ul li a { display: block; position: relative; color: rgb(86, 86, 86); word-break: keep-all; vertical-align: text-bottom; transition: 0.3s; }
 #path ul li ul li a:focus, #path ul li ul li a:hover { color: rgb(73, 149, 186); text-decoration: underline; }
 #path ul li ul li a:focus span::before, #path ul li ul li a:hover span::before { opacity: 1; left: 2px; }
-#path ul li.new a::after { content: ""; display: inline-block; position: relative; width: 12px; height: 12px; top: 1px; margin-left: 6px; background: url("https://www.ansclinic.co.kr/images/ico_newlink_dark.png") center center / 100% auto no-repeat; opacity: 0.6; }
-#path ul li ul li.new a::after { content: ""; display: inline-block; position: relative; width: 12px; height: 12px; top: 1px; margin-left: 6px; background: url("https://www.ansclinic.co.kr/images/ico_newlink_dark.png") center center / 100% auto no-repeat; opacity: 0.6; }
+#path ul li.new a::after { content: ""; display: inline-block; position: relative; width: 12px; height: 12px; top: 1px; margin-left: 6px; background: url("https://ahnjunseok.cafe24.com/images/ico_newlink_dark.png") center center / 100% auto no-repeat; opacity: 0.6; }
+#path ul li ul li.new a::after { content: ""; display: inline-block; position: relative; width: 12px; height: 12px; top: 1px; margin-left: 6px; background: url("https://ahnjunseok.cafe24.com/images/ico_newlink_dark.png") center center / 100% auto no-repeat; opacity: 0.6; }
 #subContents { position: relative; width: 100%; height: 100%; min-height: 520px; margin: 0px auto; padding: 60px 0px 100px; background: rgb(255, 255, 255); font-family: "SUIT Variable", SUIT, -apple-system, BlinkMacSystemFont, system-ui, "Helvetica Nenu", "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", FontAwesome, sans-serif; font-size: 18px; box-sizing: border-box; }
 #subContents::after { content: ""; display: block; clear: both; }
 #subContents .conTitle { display: block; width: 100%; line-height: 1; box-sizing: border-box; }
@@ -689,7 +689,7 @@ i.ico { display: inline-block; position: relative; font-family: FontAwesome; }
 #subContents .con label.btn.select input.pick.chk:disabled ~ span.checkmark { background: rgb(213, 213, 213); border-color: rgb(187, 187, 187); cursor: not-allowed; }
 #subContents .con label.btn.select input.pick.chk:disabled ~ span.txt { color: rgb(86, 86, 86); cursor: not-allowed; }
 #subContents .con label.btn.select input.pick.chk ~ span.checkmark::after { width: 11px; height: 8px; top: 50%; left: 50%; margin-top: -4px; margin-left: -5.5px; background: none; }
-#subContents .con label.btn.select input.pick.chk:checked ~ span.checkmark::after { background: url("https://www.ansclinic.co.kr/images/sub/ico_check.png") center center no-repeat; }
+#subContents .con label.btn.select input.pick.chk:checked ~ span.checkmark::after { background: url("https://ahnjunseok.cafe24.com/images/sub/ico_check.png") center center no-repeat; }
 #subContents .con label.btn.select input.pick.chk:disabled ~ span.checkmark::after { }
 #subContents .con label.btn.select input.pick.radio { }
 #subContents .con label.btn.select input.pick.radio ~ span.checkmark { vertical-align: text-top; }
@@ -724,7 +724,7 @@ i.ico { display: inline-block; position: relative; font-family: FontAwesome; }
 #subContents .con ul.list.triangle > li::before { content: ""; display: block; position: absolute; width: 0px; height: 0px; top: 10px; left: 0px; border-top: 4px solid transparent; border-bottom: 4px solid transparent; border-left: 4px solid rgb(73, 149, 186); font-size: 0px; line-height: 0; }
 #subContents .con ul.list.star > li::before { content: "*"; top: 3px; color: rgb(73, 149, 186); }
 #subContents .con ul.list.check > li { padding-left: 20px; }
-#subContents .con ul.list.check > li::before { width: 15px; height: 13px; top: 7px; background: url("https://www.ansclinic.co.kr/images/sub/ico_bullet_check.png") no-repeat; }
+#subContents .con ul.list.check > li::before { width: 15px; height: 13px; top: 7px; background: url("https://ahnjunseok.cafe24.com/images/sub/ico_bullet_check.png") no-repeat; }
 #subContents .con ul.list.nobullet > li { padding-left: 0px; }
 #subContents .con ol.number > li { padding-left: 1.25em; }
 #subContents .con ol.number > li::before { display: block; position: absolute; left: 0px; color: rgb(73, 149, 186); font-weight: 500; }
@@ -860,7 +860,7 @@ i.ico { display: inline-block; position: relative; font-family: FontAwesome; }
 #subContents .tabMenu ul li a { display: block; position: relative; width: 100%; line-height: 1; padding: 16px 20px; background: none; border-bottom: 1px solid rgb(172, 172, 172); color: rgb(86, 86, 86); font-size: 1.125rem; font-weight: 500; cursor: pointer; transition: background 0.2s, border-color 0.2s, color 0.2s, transform; }
 #subContents .tabMenu ul li a:focus, #subContents .tabMenu ul li a:hover { border-bottom-color: rgb(35, 35, 35); color: rgb(35, 35, 35); }
 #subContents .tabMenu ul li.active a { padding: 16px 20px 15px; border-bottom: 3px solid rgb(35, 35, 35); color: rgb(35, 35, 35); font-weight: 700; z-index: 1; }
-#subContents .tabMenu ul li.new a::after { content: ""; display: inline-block; position: relative; width: 16px; height: 16px; top: 2px; margin-left: 6px; background: url("https://www.ansclinic.co.kr/images/ico_newlink_dark.png") center center / 100% auto no-repeat; opacity: 0.6; }
+#subContents .tabMenu ul li.new a::after { content: ""; display: inline-block; position: relative; width: 16px; height: 16px; top: 2px; margin-left: 6px; background: url("https://ahnjunseok.cafe24.com/images/ico_newlink_dark.png") center center / 100% auto no-repeat; opacity: 0.6; }
 #subContents .tableW { width: 100%; margin: 0px auto 20px; overflow-x: auto; }
 #subContents .tableW:last-child { margin: 0px auto; }
 #subContents table { width: 100%; background: rgb(255, 255, 255); border-width: 3px 1px 1px; border-style: solid; border-color: rgb(73, 149, 186) rgb(213, 213, 213) rgb(213, 213, 213); border-image: none; text-align: center; }
@@ -995,10 +995,10 @@ i.ico { display: inline-block; position: relative; font-family: FontAwesome; }
 #subContents .sub01_03 .con .flexW .links ul li a:focus, #subContents .sub01_03 .con .flexW .links ul li a:hover { color: rgb(255, 255, 255); }
 #subContents .sub01_03 .con .flexW .links ul li.naverbooking a:focus, #subContents .sub01_03 .con .flexW .links ul li.naverbooking a:hover { background: rgb(73, 92, 101); border-color: rgb(73, 92, 101); }
 #subContents .sub01_03 .con .flexW .links ul li.naverblog a:focus, #subContents .sub01_03 .con .flexW .links ul li.naverblog a:hover { background: rgb(16, 176, 69); border-color: rgb(16, 176, 69); }
-#subContents .sub01_03 .con .flexW .links ul li a i.ico.naverbookingIcon { background: url("https://www.ansclinic.co.kr/images/ico_quick_naverbooking.png") center center / cover rgb(255, 255, 255); width: 40px; height: 40px; border-radius: 16px; transition: 0.2s; }
-#subContents .sub01_03 .con .flexW .links ul li a i.ico.naverblogIcon { background: url("https://www.ansclinic.co.kr/images/ico_quick_naverblog.png") center center / cover rgb(255, 255, 255); width: 40px; height: 40px; border-radius: 16px; transition: 0.2s; }
-#subContents .sub01_03 .con .flexW .links ul li a:hover i.ico.naverbookingIcon { background: url("https://www.ansclinic.co.kr/images/ico_quick_naverbooking.png") center center / cover rgb(255, 255, 255); }
-#subContents .sub01_03 .con .flexW .links ul li a:hover i.ico.naverblogIcon { background: url("https://www.ansclinic.co.kr/images/ico_quick_naverblog.png") center center / cover rgb(255, 255, 255); }
+#subContents .sub01_03 .con .flexW .links ul li a i.ico.naverbookingIcon { background: url("https://ahnjunseok.cafe24.com/images/ico_quick_naverbooking.png") center center / cover rgb(255, 255, 255); width: 40px; height: 40px; border-radius: 16px; transition: 0.2s; }
+#subContents .sub01_03 .con .flexW .links ul li a i.ico.naverblogIcon { background: url("https://ahnjunseok.cafe24.com/images/ico_quick_naverblog.png") center center / cover rgb(255, 255, 255); width: 40px; height: 40px; border-radius: 16px; transition: 0.2s; }
+#subContents .sub01_03 .con .flexW .links ul li a:hover i.ico.naverbookingIcon { background: url("https://ahnjunseok.cafe24.com/images/ico_quick_naverbooking.png") center center / cover rgb(255, 255, 255); }
+#subContents .sub01_03 .con .flexW .links ul li a:hover i.ico.naverblogIcon { background: url("https://ahnjunseok.cafe24.com/images/ico_quick_naverblog.png") center center / cover rgb(255, 255, 255); }
 #subContents .sub01_04 .con li:last-child p:last-child { margin-bottom: 1.6em; }
 #subContents .sub01_05 .con .address .conTitle h6 { }
 #subContents .sub01_05 .con .address ol { display: flex; gap: 1em; flex-wrap: wrap; }
@@ -1143,7 +1143,7 @@ i.ico { display: inline-block; position: relative; font-family: FontAwesome; }
 #subContents .sub05_03 .con .box { display: flex; flex-wrap: wrap; align-items: center; margin: 0px auto 1.6em; }
 #subContents .sub05_03 .con .box ol.flexChart { display: flex; gap: 5em; justify-content: center; align-items: center; flex-wrap: wrap; width: 100%; }
 #subContents .sub05_03 .con .box ol.flexChart li.pie-chart { position: relative; display: inline-block; width: 200px; aspect-ratio: 1 / 1; border-radius: 50%; transition: 0.3s; }
-#subContents .sub05_03 .con .box ol.flexChart li.pie-chart::after { content: ""; position: absolute; top: 50%; right: -3em; width: 15px; height: 15px; margin-top: -7.5px; background: url("https://www.ansclinic.co.kr/images/ico_arrow_right_dark.png") center center no-repeat; }
+#subContents .sub05_03 .con .box ol.flexChart li.pie-chart::after { content: ""; position: absolute; top: 50%; right: -3em; width: 15px; height: 15px; margin-top: -7.5px; background: url("https://ahnjunseok.cafe24.com/images/ico_arrow_right_dark.png") center center no-repeat; }
 #subContents .sub05_03 .con .box ol.flexChart li.pie-chart:last-child::after { display: none; }
 #subContents .sub05_03 .con .box ol.flexChart .pie-arrow { position: relative; }
 #subContents .sub05_03 .con .box ol.flexChart li.pie-chart div { }
@@ -1183,7 +1183,7 @@ i.ico { display: inline-block; position: relative; font-family: FontAwesome; }
 #subContents .sub_etc_sitemap .con .depth01_lists ul li:last-child { margin: 0px !important; }
 #subContents .sub_etc_sitemap .con .depth01_lists ul li a { display: inline-block; position: relative; padding: 1px 0px; color: rgb(60, 60, 60); }
 #subContents .sub_etc_sitemap .con .depth01_lists ul li a:focus, #subContents .sub_etc_sitemap .con .depth01_lists ul li a:hover { color: rgb(73, 92, 101); text-decoration: underline; }
-#subContents .sub_etc_sitemap .con .depth01_lists ul li.new a::after { content: ""; display: inline-block; position: absolute; width: 14px; height: 14px; top: 3px; right: -20px; background: url("https://www.ansclinic.co.kr/images/ico_newlink.png") center center / 100% auto no-repeat; opacity: 0.8; }
+#subContents .sub_etc_sitemap .con .depth01_lists ul li.new a::after { content: ""; display: inline-block; position: absolute; width: 14px; height: 14px; top: 3px; right: -20px; background: url("https://ahnjunseok.cafe24.com/images/ico_newlink.png") center center / 100% auto no-repeat; opacity: 0.8; }
 #subContents .sub_etc_privacy-policy .con.title { padding: 24px 28px; background: rgb(249, 249, 249); border: 1px dotted rgb(187, 187, 187); border-radius: 2px; }
 #subContents .sub_etc_privacy-policy .con dl { }
 #subContents .sub_etc_privacy-policy .con dl dt { margin: 1.6em auto 0px; }
