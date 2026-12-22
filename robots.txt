@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin
 Disallow: /api/
 
-Sitemap: https://ahnclinic-web.pages.dev/sitemap.xml
+Sitemap: https://www.ansclinic.co.kr/sitemap.xml

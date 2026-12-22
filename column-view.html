@@ -10,8 +10,8 @@
     <meta property="og:site_name" content="안준석한의원">
     <meta property="og:title" content="건강칼럼 | 안준석한의원">
     <meta property="og:description" content="안준석한의원 건강칼럼">
-    <meta property="og:image" content="https://ahnclinic-web.pages.dev/images/main/main_visual_01.jpg">
-    <link rel="canonical" href="https://ahnclinic-web.pages.dev/column.html">
+    <meta property="og:image" content="https://www.ansclinic.co.kr/images/main/main_visual_01.jpg">
+    <link rel="canonical" href="https://www.ansclinic.co.kr/column.html">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -102,7 +102,7 @@
         document.title=post.title+' | 안준석한의원 건강칼럼';
         var plain=($('post-body').textContent||'').replace(/\s+/g,' ').trim().slice(0,150);
         var md=document.querySelector('meta[name="description"]');if(md)md.content=plain;
-        var cn=document.querySelector('link[rel="canonical"]');if(cn)cn.href='https://ahnclinic-web.pages.dev/column-view?id='+encodeURIComponent(post.id);
+        var cn=document.querySelector('link[rel="canonical"]');if(cn)cn.href='https://www.ansclinic.co.kr/column-view?id='+encodeURIComponent(post.id);
         // 이전·다음 글, 관련 글
         var list=await loadPostList(),i=list.findIndex(function(p){return String(p.id)===String(post.id)});
         var newer=i>0?list[i-1]:null,older=i>=0&&i<list.length-1?list[i+1]:null;
