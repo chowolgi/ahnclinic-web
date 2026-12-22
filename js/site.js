@@ -45,6 +45,8 @@
     var small = new Swiper('.gallery-small', { slidesPerView: 6, spaceBetween: 8, watchSlidesProgress: true });
     new Swiper('.gallery-large', { loop: true, autoHeight: true, speed: 600, navigation: { prevEl: '.gallery-large .swiper-button-prev', nextEl: '.gallery-large .swiper-button-next' }, thumbs: { swiper: small } });
   }
+  // 오늘 요일 표시
+  $$('.drs .week tr').forEach(function (tr) { var c = tr.children[(new Date().getDay() + 6) % 7 + 1]; if (c) c.classList.add('today'); });
   // 메인 최신 칼럼
   var grid = $('#latest-columns');
   if (grid && window.loadPostList) loadPostList().then(function (list) {
