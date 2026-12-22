@@ -1,5 +1,5 @@
 // /rss.xml — 공개된 건강칼럼 최신 글을 RSS 2.0으로 제공 (네이버 서치어드바이저 RSS 제출용)
-const SITE = "https://ahnclinic-web.pages.dev";
+const SITE = "https://www.ansclinic.co.kr";
 const CAT = { spine: "척추·관절", tinnitus: "이명·난청", diet: "여성·다이어트", traffic: "교통사고 후유증" };
 
 export async function onRequestGet(context) {

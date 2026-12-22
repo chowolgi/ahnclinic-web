@@ -1,6 +1,6 @@
 // /sitemap.xml — 기존 sitemap.xml(고정 페이지)에 공개된 칼럼 주소를 자동으로 덧붙여 제공
 // 고정 페이지를 추가·수정할 때는 저장소의 sitemap.xml 파일만 고치면 됩니다.
-const SITE = "https://ahnclinic-web.pages.dev";
+const SITE = "https://www.ansclinic.co.kr";
 
 export async function onRequestGet(context) {
     const base = await context.next(); // 저장소의 sitemap.xml

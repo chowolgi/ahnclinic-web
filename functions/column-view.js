@@ -1,7 +1,7 @@
 // /column-view?id=N — 칼럼 본문을 서버에서 미리 HTML에 넣어 보냄 (검색로봇이 본문을 바로 읽을 수 있도록)
 // /column-view.html?id=N 요청은 Cloudflare Pages가 /column-view?id=N 으로 자동 이동시키므로 이 함수가 처리합니다.
 // 화면의 기존 스크립트는 그대로 동작합니다(같은 내용을 다시 채우고 이전·다음 글, 관련 글을 붙임).
-const SITE = "https://ahnclinic-web.pages.dev";
+const SITE = "https://www.ansclinic.co.kr";
 const CAT = { spine: "척추·관절", tinnitus: "이명·난청", diet: "여성·다이어트", traffic: "교통사고 후유증" };
 
 export async function onRequestGet(context) {
