@@ -1600,7 +1600,7 @@ li.pie-chart4 { background: #495c65; }
 .drs .ph img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; transition: scale .6s cubic-bezier(.2,.7,.2,1); }
 .drs .ph-ahn img { object-position: 50% 60%; }
 .drs .ph-park img { transform: scale(2.05); transform-origin: 48% 38%; }
-.drs .ph-lee img { object-position: 50% 30%; }
+.drs .ph-lee img { object-position: 50% 0; }
 .drs .team { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75em; }
 .drs .team a { display: block; }
 .drs .team a:hover img { scale: 1.03; }
