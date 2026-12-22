@@ -1579,3 +1579,12 @@ i.ico { display: inline-block; position: relative; font-family: FontAwesome; }
 @media (max-width: 1023px) { .columnGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .videoList { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .columnGrid { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { * { animation-duration: .01s !important; } }
+#mainVisual .bgBox .pager .swiper-pagination { display: block; width: 100%; top: auto; bottom: auto; left: auto; }
+#mainVisual .swiper-slide a::before { content: ""; position: absolute; inset: 0 0 auto; height: 180px; background: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,0)); z-index: 1; }
+#mainVisual .swiper-container .txtW { text-shadow: rgba(0,0,0,.3) 0 1px 10px; }
+#subContents .videoList .th { position: relative; width: 100%; }
+#subContents .con .videoList .th img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+li.pie-chart1 { background: conic-gradient(#a9a694 25%, #f2f2f2 0); }
+li.pie-chart2 { background: conic-gradient(#849284 50%, #f2f2f2 0); }
+li.pie-chart3 { background: conic-gradient(#77919d 75%, #f2f2f2 0); }
+li.pie-chart4 { background: #495c65; }
