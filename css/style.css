@@ -1588,3 +1588,5 @@ li.pie-chart1 { background: conic-gradient(#a9a694 25%, #f2f2f2 0); }
 li.pie-chart2 { background: conic-gradient(#849284 50%, #f2f2f2 0); }
 li.pie-chart3 { background: conic-gradient(#77919d 75%, #f2f2f2 0); }
 li.pie-chart4 { background: #495c65; }
+#subContents .con .videoList a { display: block; padding: 0; }
+#subContents .sub01_06 .con .gallery .gallery-large ul { background: none; }

@@ -43,7 +43,7 @@
   // 둘러보기
   if (window.Swiper && $('.gallery-large')) {
     var small = new Swiper('.gallery-small', { slidesPerView: 6, spaceBetween: 8, watchSlidesProgress: true });
-    new Swiper('.gallery-large', { loop: true, speed: 600, navigation: { prevEl: '.gallery-large .swiper-button-prev', nextEl: '.gallery-large .swiper-button-next' }, thumbs: { swiper: small } });
+    new Swiper('.gallery-large', { loop: true, autoHeight: true, speed: 600, navigation: { prevEl: '.gallery-large .swiper-button-prev', nextEl: '.gallery-large .swiper-button-next' }, thumbs: { swiper: small } });
   }
   // 메인 최신 칼럼
   var grid = $('#latest-columns');
